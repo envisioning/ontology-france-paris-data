@@ -1,7 +1,7 @@
 {
   "slug": "france-paris",
   "repo_dir": "",
-  "registry_count": 1563,
+  "registry_count": 2016,
   "org": {
     "id": "org:france-paris",
     "name": "City of Paris (Ville de Paris)",
@@ -2363,7 +2363,26 @@
       "canonical_summary": "Infrastructure engineered for dynamic climate shifts and extreme weather resilience",
       "collection_label": null,
       "metric1": 6,
-      "adjacent_neighbors": []
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:geoengineering-governance-regimes-efa7bd04-3c2e-477c-8766-458df0e433a3",
+          "title": "Geoengineering Governance Regimes",
+          "summary": "Multilateral frameworks for regulating climate intervention technologies and their deployment",
+          "score": 0.705857
+        },
+        {
+          "tech_id": "tech:autonomous-infrastructure-maintenance-09173313-8133-4951-bfae-c9e09a4644d8",
+          "title": "Autonomous Infrastructure Maintenance",
+          "summary": "Robotic systems for continuous monitoring and repair of roads, bridges, and utilities",
+          "score": 0.671878
+        },
+        {
+          "tech_id": "tech:rare-earth-alternatives-a5467b46-1e7e-4151-a61c-717897ea7c8d",
+          "title": "Rare Earth Alternatives",
+          "summary": "Rare earth alternatives for magnets and motors to reduce supply chain risks",
+          "score": 0.667128
+        }
+      ]
     },
     {
       "tech_id": "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70",
@@ -2390,22 +2409,22 @@
       "metric1": 9,
       "adjacent_neighbors": [
         {
-          "tech_id": "tech:physical-ai-650bab47-c489-4705-9a42-5709b8137006",
-          "title": "Physical AI",
-          "summary": "AI systems interacting with the physical world, integrating robotics and material science",
-          "score": 0.677797
-        },
-        {
-          "tech_id": "tech:quantum-optics-deb0864a-65b2-4516-a899-429727e3d98b",
-          "title": "Quantum Optics",
-          "summary": "Manipulating light's quantum properties for sensing, secure communication, and computing",
-          "score": 0.656061
-        },
-        {
           "tech_id": "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193",
           "title": "Information Operations & Cognitive Security Platforms",
           "summary": "Detects coordinated influence campaigns and designs counter-messaging strategies across media channels",
           "score": 0.710874
+        },
+        {
+          "tech_id": "tech:autonomous-threat-detection-7667681f-4aaa-4735-9e1d-28311880b31a",
+          "title": "Autonomous Threat Detection",
+          "summary": "AI analyzes sensor data for proactive threat identification and response across domains",
+          "score": 0.692652
+        },
+        {
+          "tech_id": "tech:emergency-response-civil-defense-33adc614-fa86-4950-8788-3c930dfbcbdc",
+          "title": "Emergency Response & Civil Defense",
+          "summary": "Robotics & AI for disaster prediction, survivor location, and hazardous zone operations",
+          "score": 0.672729
         }
       ]
     },
@@ -2476,7 +2495,26 @@
       "canonical_summary": "Virtual water networks simulating real-time flow, pressure, and failures",
       "collection_label": null,
       "metric1": 7,
-      "adjacent_neighbors": []
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46",
+          "title": "Network Digital Twin",
+          "summary": "Virtual replica of telecom infrastructure for real-time monitoring and predictive management",
+          "score": 0.84133
+        },
+        {
+          "tech_id": "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9",
+          "title": "Digital Twin Cities & Regions",
+          "summary": "Real-time virtual city replicas mirror physical infrastructure for planning and simulation",
+          "score": 0.805238
+        },
+        {
+          "tech_id": "tech:behavioral-digital-twins-2313459b-e911-4f62-9f8b-3b5ae8390c3b",
+          "title": "Behavioral Digital Twins",
+          "summary": "Dynamic models simulating individual/group behavior with real-time data",
+          "score": 0.748485
+        }
+      ]
     },
     {
       "tech_id": "tech:green-roof-c5085a0a-7062-4994-810b-2c0c631c75c9",
@@ -3561,6 +3599,34 @@
       "grounding_override": null
     },
     {
+      "id": "sig-20261203-hello-paris-poursuit-les-essais-du-cdg-express-a",
+      "pocket": "events",
+      "title": "Hello Paris poursuit les essais du CDG Express avant son lancement du 28 mars 2027",
+      "summary": "L'exploitant Hello Paris va tester les trains sur l'infrastructure dédiée après la fin des essais sur les voies du RER. Le service doit proposer 152 trains directs par jour, à 25 € l'aller simple, avec des tarifs réduits pour les détenteurs du Navigo.",
+      "observed_at": "2026-12-03",
+      "tech_ids": [],
+      "target_node_ids": [
+        "par-cust-visitors",
+        "par-cust-commuters-biz",
+        "par-player-idfm-ratp"
+      ],
+      "sources": [
+        {
+          "url": "https://cities-today.com/cdg-express-moves-ahead-with-train-tests-ahead-of-march-launch/",
+          "title": "Cities Today: CDG Express advances to next testing phase ahead of March launch",
+          "excerpt": "The CDG Express is set to begin operating on 28 March 2027, offering its planned schedule of 152 non-stop trains per day, or a service every 15 minutes from 5am to midnight from the start.",
+          "shows": "seven and eight million passengers in a full year. CDG Express passengers will pay €25 (US$27) for a one-way full fare ticket, while children under 16 years old travel free.",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-27T04:34:14.416Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was found on the page on 2026-12-27. Source: Cities Today, from the watchlist \"Urban heat adaptation, water resilience and cooling\".",
+      "grounding_override": null
+    },
+    {
       "id": "sig-20261204-anssi-pqc-qualification-2027",
       "title": "ANSSI sets 2027 and 2028 dates for post-quantum cryptography qualification",
       "summary": "France's cybersecurity agency ANSSI announced that vendors must address quantum risk in product qualification from 2027 for high-criticality products and 2028 for others, with migration recommended by 2030.",
@@ -3618,6 +3684,35 @@
       ],
       "grounding": "verified",
       "grounding_rationale": "Verified directly against the published 2026 source page.",
+      "grounding_override": null
+    },
+    {
+      "id": "sig-20261209-le-de-france-mobilit-s-la-ligne-18-du-grand-par",
+      "pocket": "tech",
+      "title": "Île-de-France Mobilités: la ligne 18 du Grand Paris Express n'ouvrira pas avant 2027",
+      "summary": "La présidente d'IDFM a jugé l'ouverture en décembre très compromise. Les deux mois d'essais sans voyageurs n'avaient pas commencé, et les étudiants ne pourraient pas emprunter la ligne avant février 2027.",
+      "observed_at": "2026-12-09",
+      "tech_ids": [
+        "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749"
+      ],
+      "target_node_ids": [
+        "par-player-idfm-ratp",
+        "par-cust-commuters-biz"
+      ],
+      "sources": [
+        {
+          "url": "https://lexpress-education.com/actualites/ligne-18-metro-polytechnique-paris-saclay-2027/",
+          "title": "lexpress-education.com: Polytechnique et Paris-Saclay attendront encore leur métro, la ligne 18 n'ouvrira pas avant 2027",
+          "excerpt": "Le 23 novembre, Valérie Pécresse, présidente d’Île-de-France Mobilités (IDFM), a jugé l’ouverture en décembre « très compromise » dans un communiqué relayé par l’AFP.",
+          "shows": "Polytechnique et Paris-Saclay attendront encore leur métro, la ligne 18 n'ouvrira pas avant 2027 Passer au contenu principal Passer au pied de page S’ouvre dans",
+          "reachability": "reachable",
+          "evidence_seen": true,
+          "verdict": "supports",
+          "checked_at": "2026-12-27T04:34:14.416Z"
+        }
+      ],
+      "grounding": "verified",
+      "grounding_rationale": "The quote was found on the page on 2026-12-27. Source: lexpress-education.com, from the watchlist \"Metropolitan transit, active mobility and curb policy\".",
       "grounding_override": null
     },
     {
@@ -3945,7 +4040,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-26T21:24:49.838Z",
+  "built_at": "2026-12-27T05:05:26.081Z",
   "implications": [
     {
       "id": "imp-001-idfm-navigo-90-80",
@@ -4392,6 +4487,56 @@
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
+    },
+    {
+      "id": "imp-20261203-hello-paris-poursuit-les-essais-du-cdg-express-a",
+      "signal_id": "sig-20261203-hello-paris-poursuit-les-essais-du-cdg-express-a",
+      "challenge_id": "chg-005",
+      "target_node_ids": [
+        "par-cust-visitors",
+        "par-cust-commuters-biz",
+        "par-player-idfm-ratp"
+      ],
+      "direction": "operational_shift",
+      "impact_summary": "À partir du 28 mars 2027, une liaison directe de 20 minutes entre Roissy et la gare de l'Est s'ajoute au RER et aux bus pour les visiteurs et les voyageurs franciliens.",
+      "changes": [
+        {
+          "node_id": "par-cust-visitors",
+          "change": "Les arrivants à Roissy peuvent choisir un train direct à 25 € l'aller simple."
+        },
+        {
+          "node_id": "par-cust-commuters-biz",
+          "change": "Les détenteurs du Navigo bénéficient de tarifs réduits sur le CDG Express."
+        }
+      ],
+      "time_horizon": "0-12m",
+      "confidence": "medium",
+      "status": "accepted"
+    },
+    {
+      "id": "imp-20261209-le-de-france-mobilit-s-la-ligne-18-du-grand-par",
+      "signal_id": "sig-20261209-le-de-france-mobilit-s-la-ligne-18-du-grand-par",
+      "tech_id": "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749",
+      "challenge_id": "chg-005",
+      "target_node_ids": [
+        "par-player-idfm-ratp",
+        "par-cust-commuters-biz"
+      ],
+      "direction": "operational_shift",
+      "impact_summary": "L'ouverture de la ligne 18 glisse au plus tt à février 2027, ce qui repousse un maillon du Grand Paris Express avec lequel les liaisons de banlieue à banlieue devaient être alignées.",
+      "changes": [
+        {
+          "node_id": "par-player-idfm-ratp",
+          "change": "Doit faire passer deux mois d'essais sans voyageurs à la ligne 18 avant toute mise en service."
+        },
+        {
+          "node_id": "par-cust-commuters-biz",
+          "change": "Les usagers de Massy-Palaiseau et du plateau de Saclay n'ont pas la ligne 18 avant février 2027."
+        }
+      ],
+      "time_horizon": "0-12m",
+      "confidence": "medium",
+      "status": "accepted"
     }
   ],
   "briefs": [],
@@ -4401,7 +4546,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:france-paris",
-    "checked_at": "2026-12-26T21:24:49.761Z",
+    "checked_at": "2026-12-27T05:05:25.971Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4657,149 +4802,174 @@
     }
   ],
   "research": {
-    "tech:demand-responsive-transit-drt-a4423a87-32b8-4d36-9a22-7f21844f69dd": {
+    "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46": {
       "level": 8,
-      "explainer": "demand-responsive-transit-drt",
+      "explainer": "network-digital-twin",
       "explainer_text": {
-        "headline": "Live requests reshape the route, so a shared vehicle goes where riders are.",
-        "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
+        "headline": "A live virtual copy of a telecom network tests a change before the real network gets it.",
+        "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
       },
       "description": [
-        "Demand-Responsive Transit (DRT) provides flexible public transportation that dynamically adjusts routes and schedules based on real-time passenger requests. It merges the cost-effectiveness of traditional public transit with the convenience of on-demand services. DRT systems employ sophisticated algorithms to process user requests, track vehicle locations, and account for traffic conditions, enabling dynamic routing for shared vehicles. These vehicles adapt their paths in real-time to meet demand, picking up multiple passengers traveling in similar directions. Users typically book rides via mobile applications, receiving estimated pickup times and designated virtual stops.",
-        "For urban and regional mobility planning, DRT significantly enhances service frequency and expands coverage, making public transport a viable option in suburban, rural, and off-peak settings. It is particularly effective in areas with dispersed origins and destinations where fixed-route systems necessitate inconvenient transfers. Furthermore, DRT systems generate granular data on travel patterns, offering valuable insights for infrastructure investment and service optimization.",
-        "As of mid-2026, numerous cities have transitioned DRT services from pilot phases to full operational status. These deployments encompass a range of applications, from serving as feeder services in suburban areas to establishing comprehensive community-wide transit networks. The technology is now demonstrably operational in real-world conditions."
+        "Network Digital Twin technology creates a comprehensive virtual replica of physical telecom infrastructure, mirroring real-world conditions in real-time. It ingests continuous data from sensors and network elements to maintain an accurate representation of network state, traffic patterns, and component health. Advanced modeling captures static topology and dynamic behaviors, providing a risk-free environment for simulating proposed changes before production deployment. Machine learning analyzes historical data for predictive maintenance, preventing outages and optimizing traffic routing for maximum throughput and minimal latency.",
+        "This capability is crucial for managing the exponential complexity of modern networks, especially with the demands of 5G and beyond. It enables automated remediation workflows, significantly reducing the mean time to resolution for network incidents. Early deployments by major telecommunications carriers and cloud service providers demonstrate measurable improvements in network reliability and reductions in unplanned downtime.",
+        "The technology aligns with trends toward autonomous network operations, where AI-driven systems handle routine optimization and troubleshooting. As networks densify with edge computing and IoT connectivity expands, the digital twin approach offers a scalable framework for maintaining operational visibility and control, supporting the transition to software-defined networking architectures."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1971",
-          "event": "MIT Project CARS (Computer Aided Routing System) group reported scheduling algorithms for a dial-a-ride system, programmed and tested in simulation, under UMTA project MASS-MTD-6.",
-          "confidence": "low",
+          "level": 3,
+          "reached_on": "2019-06-30",
+          "event": "Dong, She, Hardjawana and Li submit a paper that uses a digital twin of a 5G mobile edge computing network to train a deep network offline and track changes in the real network. Simulation results show lower energy use.",
+          "confidence": "medium",
           "source": {
-            "url": "https://find.library.upenn.edu/catalog/991173213503681",
-            "title": "Scheduling algorithms for a dial-a-ride system (USL TR 70-13)"
+            "url": "https://arxiv.org/abs/1907.01523v1",
+            "title": "Deep Learning for Hybrid 5G Services in Mobile Edge Computing Systems: Learn from a Digital Twin"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-09-15",
+          "event": "TM Forum Catalyst led by China Mobile with AsiaInfo, Huawei and SI-TECH demonstrates a digital twin network that simulates provisioning, tunes configuration and then applies it to the physical network (sports-broadcast SLA scenario).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/enabling-new-data-driven-5g-services-through-a-digital-network-twin/",
+            "title": "Enabling new data-driven 5G services through a digital network twin"
           }
         },
         {
           "level": 7,
-          "reached_on": "1973-10",
-          "event": "GO Transit launched its dial-a-bus service, first in Bay Ridges, Pickering. Riders phoned ahead and a minibus came to the door within a zone, six days a week until 1976.",
-          "confidence": "low",
+          "reached_on": "2023-05-15",
+          "event": "China Mobile Henan and Zhejiang apply a digital twin network in their core networks, and China Mobile Guangdong with Huawei builds a vehicle-service twin, in a TM Forum Catalyst with Vodafone, ZTE and others.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.metrolinx.com/en/discover/dialing-back-in-time:-go%E2%80%99s%20--dial-a-bus-service",
-            "title": "Dialing back in time: GO's dial-a-bus service"
+            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/digital-twin-network-operations-can-ease-the-burden-of-oam-in-the-5g-era/",
+            "title": "Digital twin network operations can ease the burden of OAM in the 5G era"
           }
         },
         {
           "level": 8,
-          "reached_on": "2017-11-08",
-          "event": "Arlington, Texas and West Sacramento selected Via by competitive procurement for a turnkey app-based on-demand transit service. Arlington's launched in 2017-12 and replaced a single bus route.",
+          "reached_on": "2023-11-10",
+          "event": "China Mobile Fujian and ZTE deploy a service-container-level digital twin network across all of Fujian province, covering more than 10 million subscribers.",
           "confidence": "medium",
           "source": {
-            "url": "https://ridewithvia.com/news/via-tapped-to-launch-first-ever-on-demand-public-transit-system-as-alternative-to-bus-service-in-two-u-s-cities",
-            "title": "Via tapped to launch first-ever on-demand public transit system as alternative to bus service in two U.S. cities"
-          }
-        }
-      ]
-    },
-    "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
-      "level": 8,
-      "explainer": "digital-curb-management",
-      "explainer_text": {
-        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
-        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
-      },
-      "description": [
-        "Urban curb space is a highly contested resource, leading to congestion and safety issues due to competing demands from deliveries, ride-hailing, transit, and parking. Traditional static management methods are inadequate for the dynamic needs of modern cities, especially with the rise of e-commerce and ride-sharing. Digital curb management transforms this fixed asset into a flexible, data-driven resource optimized in real-time.",
-        "The technology integrates data from cameras, sensors, and vehicle GPS to create a real-time view of curb utilization. Computer vision and machine learning predict demand, enabling dynamic pricing and allocation. Users can reserve space via mobile apps, and digital displays replace static signage. Enforcement is streamlined through automated alerts.",
-        "Several cities are piloting these systems, showing reductions in dwell times and illegal parking. These platforms allow for flexible prioritization of curb access, such as for EV charging or commercial loading. As urban logistics evolve, digital curb management provides the adaptable infrastructure needed for emerging transport modes and integrated mobility ecosystems."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2012-09-21",
-          "event": "PARC filed a patent for just-in-time loading zone parking: a delivery driver books a curb space ahead of arrival, an occupancy sensor checks the space, and the space returns to short-term parking after the delivery.",
-          "confidence": "high",
-          "source": {
-            "url": "https://patents.google.com/patent/US9213957",
-            "title": "US9213957B2 - Computer-implemented system and method for providing just-in-time loading zone parking"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-08",
-          "event": "DDOT ran a three-month curbFlow pilot in Washington, DC. Nine commercial loading zones replaced curb parking, and drivers reserved loading time online, on demand or in advance. DDOT reported a 64% drop in double parking.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.smartcitiesdive.com/news/curbflow-pilot-reduced-double-parking-in-dc-by-64/567268/",
-            "title": "curbFlow pilot reduced double parking in DC by 64%"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2024-04-06",
-          "event": "Populus won a Sourcewell cooperative Curb Management Contract, so agencies can buy its Curb Manager platform. The platform digitizes curb regulations, offers APIs to monitor curb activity, and provides analytics for dynamic management and digital permits.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.parking-mobility.org/news/populus-awarded-contract-through-sourcewell-to-support-smart-grant-recipients",
-            "title": "Populus Awarded Parking and Curbside Management Contract through Sourcewell to Support SMART Grant Recipients"
+            "url": "https://www.zte.com.cn/global/about/news/china-mobile-and-zte-deploy-the-industrys-first-service-container-level-digital-twin-network.html",
+            "title": "China Mobile and ZTE deploy the industry's first service container level digital twin network"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2021,
-          "statement": "U.S. cities are embracing “curb management” tech as e-commerce, food delivery, and rideshare services crowd building-front spaces.",
+          "year": 2017,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
+        },
+        {
+          "year": 2018,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
+        },
+        {
+          "year": 2020,
+          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
           "verdict": "faded",
           "about": {
-            "title": "Pricing the Curb",
-            "relation": "same"
+            "title": "Digital Twin",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-249"
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
+        },
+        {
+          "year": 2021,
+          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
+        },
+        {
+          "year": 2021,
+          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
         }
       ]
     },
-    "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
-      "level": 7,
-      "explainer": "digital-twin-mobility",
+    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
+      "level": 8,
+      "explainer": "digital-twin-cities-regions",
       "explainer_text": {
-        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
-        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
+        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
+        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
-        "Digital Twin Mobility constructs dynamic, virtual replicas of entire transportation networks, integrating real-time data from sensors, vehicles, and transit systems. This creates a continuously updated mirror of the physical environment, going beyond simple simulations. Advanced data fusion techniques combine information from IoT, cameras, and mobile devices to build a comprehensive digital representation. The system incorporates predictive algorithms and machine learning to anticipate traffic patterns, identify bottlenecks, and model incident impacts across the network.",
-        "This technology addresses the reactive nature of traditional traffic management by enabling proactive control. It allows transportation authorities to test interventions, such as infrastructure changes or signal timing adjustments, in the virtual environment before real-world implementation. This is crucial for managing complex, multimodal networks and integrating emerging services like ride-sharing and autonomous vehicles without disruption.",
-        "Early implementations in several cities have focused on corridor management and event planning. Transportation agencies are exploring its use for long-term planning, modeling demographic shifts and climate impacts. As computational power and data collection improve, digital twins are expected to move towards more autonomous, real-time optimization, fundamentally changing urban transportation planning and operations."
+        "Digital Twin Cities & Regions create comprehensive virtual replicas of urban areas, synchronizing with physical counterparts in real-time. This is achieved by integrating data from IoT sensors, traffic cameras, GIS, utilities, and weather stations. Advanced algorithms process this multi-layered data stream, enabling planners to observe patterns, test hypotheses, and predict outcomes with greater accuracy. The core mechanism involves continuous data ingestion and processing to maintain a living model where real-world changes are reflected virtually.",
+        "This capability allows for the simulation of complex urban scenarios before physical implementation. City officials can model the impact of new transportation routes, test emergency response protocols, or evaluate building developments' effects on local environments. This addresses the critical gap in urban planning by enabling \"real-world\" experiments without significant cost or disruption. Digital twins also foster cross-departmental collaboration and support climate resilience planning by modeling long-term environmental effects.",
+        "Early implementations demonstrate tangible benefits, but widespread adoption faces hurdles. Substantial telecommunications bandwidth and edge computing infrastructure are required for real-time responsiveness. As 5G networks expand and edge computing becomes more prevalent, the feasibility of synchronized digital twins improves. The technology is progressing from visualization to predictive platforms using machine learning, aligning with smart city initiatives."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1991-10",
-          "event": "Gelernter's book Mirror Worlds describes a constantly updated software model of a real institution such as a city, fed by live data streams. This is the first formulation of the digital-twin idea for cities.",
+          "reached_on": "1991",
+          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
           "confidence": "medium",
           "source": {
-            "url": "https://kirkusreviews.com/book-reviews/david-gelernter/mirror-worlds/print",
-            "title": "Mirror Worlds (Kirkus review)"
+            "url": "https://en.wikipedia.org/wiki/Digital_twin",
+            "title": "Digital twin"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013-12",
+          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
+            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
           }
         },
         {
           "level": 6,
-          "reached_on": "2017-05",
-          "event": "EU Opticities pilot in Lyon: Aimsun Online simulates about 1,400 km of roads on live field data and predicts the next hour. The pilot tests its integration into the city traffic control system. The article is dated 2017-05-26, and the trial was running by then.",
-          "confidence": "low",
+          "reached_on": "2017-03",
+          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.transportxtra.com/publications/transit/news/53572/real-time-traffic-management-for-grand-lyon",
-            "title": "Real-time traffic management for Grand Lyon"
+            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
+            "title": "5 things to know about Virtual Singapore"
           }
         },
         {
-          "level": 7,
-          "reached_on": "2021",
-          "event": "City of Wiesbaden DIGI-V: Aimsun Live traffic forecasting with Siemens Sitraffic Concert, used by traffic control room operators to compare response plans. Project started 2019 and deployed 2021, now under a maintenance contract.",
+          "level": 8,
+          "reached_on": "2021-01",
+          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
           "confidence": "low",
           "source": {
-            "url": "https://www.aimsun.com/uncategorized/wiesbaden-digi-v/",
-            "title": "Wiesbaden: DIGI-V"
+            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
+            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
           }
         }
       ],
@@ -4810,7 +4980,7 @@
           "verdict": "faded",
           "about": {
             "title": "City-Scale Digital Twins",
-            "relation": "narrower"
+            "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
         },
@@ -4823,185 +4993,51 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        }
-      ]
-    },
-    "tech:carbon-accounting-verification-layers-f5f4f8d1-cfda-498f-b0c7-e74fd78b8a22": {
-      "level": 7,
-      "explainer": "carbon-accounting-verification-layers",
-      "explainer_text": {
-        "headline": "Automated checks test carbon measurements for anomalies and double-counting before they reach a tamper-proof record.",
-        "caption": "Auditors can trace each tonne from issuance to retirement."
-      },
-      "description": [
-        "Measurement, reporting, and verification (MRV) stacks integrate ERP data, IoT sensors, drone imagery, and satellite feeds to validate carbon projects and corporate decarbonization claims. Secure data lakes log measurements with cryptographic signatures, while AI checks for anomalies and double-counting. Smart contracts or tamper-proof registries record the chain of custody for offsets, renewable energy certificates, and carbon removal credits, enabling auditors to trace each tonne from issuance to retirement.",
-        "Developers of reforestation, soil carbon, or industrial projects deploy sensor kits and edge devices that stream flux data. Fintech marketplaces integrate MRV APIs to vet credits before listing. Corporations link MRV layers with carbon accounting platforms to prove compliance with regulations like CSRD, SEC, or CBAM. Governments utilize this infrastructure for national greenhouse gas inventories, reducing manual compilation.",
-        "The technology is TRL 6, with data interoperability, privacy, and standardization remaining significant challenges. Initiatives like the Integrity Council for the Voluntary Carbon Market, Puro.earth, and Climate Action Data Trust are converging on digital MRV protocols. As regulations demand audit-ready evidence and buyers insist on high-quality credits, automated verification layers will be foundational to trustworthy carbon markets."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2020-12-08",
-          "event": "IOTA and ClimateCHECK launched a 14-month DigitalMRV pilot at a landfill gas capture site in Chile, with on-site sensors feeding a digital twin and IOTA Streams for cryptographic data security.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.iota.org/iota-and-climatecheck-launch-new-digitalmrv-solution-and-strategic-partnership-e3c4f55c8958/",
-            "title": "IOTA and ClimateCHECK launch new DigitalMRV solution and strategic partnership"
-          }
         },
-        {
-          "level": 6,
-          "reached_on": "2023-11-29",
-          "event": "Gold Standard, ClimateCHECK and IOTA completed digital MRV pilots in Chile (Copiulemu landfill gas, Molina biodigester) using on-site sensors and blockchain. The work predates this release; the pilot report is dated March 2022.",
-          "confidence": "low",
-          "source": {
-            "url": "https://goldstandard.org/news/final-outputs-of-open-collaboration-released",
-            "title": "Final outputs of Open Collaboration released"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-11-05",
-          "event": "Isometric issued its first credits from automated data sharing: 291 credits to Charm Industrial under a CCP-approved protocol, with data flowing from Mangrove Systems' dMRV platform via Isometric's open API.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://isometric.com/writing-articles/isometric-issues-first-verified-carbon-removal-credits-powered-by-automated-data-sharing",
-            "title": "Isometric issues first verified carbon removal credits powered by automated data sharing"
-          }
-        }
-      ],
-      "forecasts": [
         {
           "year": 2025,
-          "statement": "Carbon verification ensures the accuracy and credibility of carbon credits, unlike carbon tracking, which focuses on measuring emissions.",
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
           "verdict": null,
           "about": {
-            "title": "Carbon Verification",
-            "relation": "broader"
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-356"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
         }
       ]
     },
-    "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
-      "level": 5,
-      "explainer": "information-operations-cognitive-security-platforms",
+    "tech:behavioral-digital-twins-2313459b-e911-4f62-9f8b-3b5ae8390c3b": {
+      "level": 3,
+      "explainer": "behavioral-digital-twins",
       "explainer_text": {
-        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
-        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
+        "headline": "A behavioral twin learns from live data, then tries a change on virtual people first.",
+        "caption": "Planners can explore how routines might shift before they commit significant resources."
       },
       "description": [
-        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
-        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
-        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
+        "Behavioral Digital Twins are sophisticated models that simulate individual or group behavior patterns using real-time data streams. They integrate data analytics, machine learning, and simulation to create evolving virtual representations of how people act, interact, and move. Unlike static demographic models, these systems continuously ingest behavioral data from various sources, such as location traces, social media, and transit usage, to capture nuanced routines, preferences, and social dynamics. Advanced algorithms identify patterns in human activity, translating raw data into predictive models that can simulate responses to environmental or situational changes.",
+        "The primary value lies in predicting the impact of interventions before significant resource commitment. This enables urban planners, policymakers, and service designers to test scenarios virtually, evaluating potential outcomes of changes to transit, public spaces, or cultural events. This is particularly useful for culture-aware service design, ensuring solutions align with specific community norms and routines. Early implementations are seen in smart city initiatives and corporate labs, exploring applications from retail optimization to public health interventions.",
+        "As privacy concerns grow, federated learning and differential privacy are becoming crucial for data handling. Future integration with AR and generative AI could enhance human-centered design. However, ethical considerations regarding consent, representation, and bias mitigation remain significant challenges."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "2010-04-26",
-          "event": "At WebSci 2010 (Raleigh), Wellesley researchers Metaxas and Mustafaraj report the first documented Twitter-bomb: a small set of new accounts sent coordinated reply-tweets in the Coakley-Brown Senate race, and they identify account creation and tweet bursts as a signature of the campaign.",
+          "reached_on": "2008-06",
+          "event": "González, Hidalgo and Barabási report from 100,000 mobile-phone users that individual human trajectories are highly regular and return to a few places, a basic principle for modelling individual movement behavior.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.slideshare.net/slideshow/web-science2010-slides/15802663",
-            "title": "Web Science 2010 slides"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2010-09-28",
-          "event": "Indiana University announces the Truthy site, which is designed to detect astroturf, smear tactics and Twitter-bombs before the 2010 midterms. The design combines keyword mining, diffusion-network analysis and crowdsourced labels. The release reports no results.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.sciencedaily.com/releases/2010/09/100928122612.htm",
-            "title": "'Truthy' web site to search, identify smear tactics, Twitter-bombs through election runup"
+            "url": "https://arxiv.org/abs/0806.1256",
+            "title": "Understanding individual human mobility patterns"
           }
         },
         {
           "level": 3,
-          "reached_on": "2010-11-16",
-          "event": "Indiana University researchers post the Truthy framework and web service, which uses diffusion-network features and supervised learning to flag suspicious political memes on Twitter, with preliminary results.",
+          "reached_on": "2009-04",
+          "event": "Eagle and Pentland build per-person behavior models (eigenbehaviors) from 9 months of phone data of 100 people. They predict the rest of a day's behavior with 79% accuracy.",
           "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/abs/1011.3768",
-            "title": "Detecting and Tracking Political Abuse in Social Media"
+            "url": "https://dspace.mit.edu/handle/1721.1/49446",
+            "title": "Eigenbehaviors: Identifying Structure in Routine"
           }
-        },
-        {
-          "level": 4,
-          "reached_on": "2011-03-28",
-          "event": "Indiana University demonstrates the integrated Truthy web service at WWW 2011 (Hyderabad). It joins meme mining, visualization, classification and modelling of Twitter streams to detect political astroturf and smear campaigns.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sciweavers.org/node/322024",
-            "title": "Truthy: mapping the spread of astroturf in microblog streams"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2017",
-          "event": "MIT Lincoln Laboratory runs its Reconnaissance of Influence Operations (RIO) prototype on real-time Twitter data in the 30 days before the 2017 French presidential election. It found disinformation accounts with 96 percent precision.",
-          "confidence": "high",
-          "source": {
-            "url": "https://news.mit.edu/2021/artificial-intelligence-system-could-help-counter-spread-disinformation-0527",
-            "title": "Artificial intelligence system could help counter the spread of disinformation"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749": {
-      "level": 8,
-      "explainer": "autonomous-public-transit",
-      "explainer_text": {
-        "headline": "Without a driver for each vehicle, a city can run smaller shuttles more often.",
-        "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
-      },
-      "description": [
-        "Autonomous public transit involves self-driving buses and shuttles that navigate urban routes using AI and sensor arrays. This technology aims to create more efficient transit networks by integrating autonomous driving capabilities with traditional mass transportation. Vehicles use LiDAR, radar, cameras, and GPS, coupled with AI and machine learning, to operate in urban settings, either on dedicated corridors or in mixed traffic.",
-        "The primary driver for this technology is the high operational cost of human drivers in conventional transit systems. By reducing or eliminating driver requirements, cities can potentially extend service hours, increase frequency, and offer more flexible first-mile/last-mile solutions. It also addresses driver shortages and can improve service reliability. Right-sizing vehicles for demand and integrating electric powertrains further enhance efficiency and sustainability.",
-        "Pilot programs and limited commercial deployments are active in controlled environments like university campuses and airport terminals. Challenges remain in regulatory approval, public acceptance, and navigating complex, unpredictable mixed-traffic scenarios in full urban deployments. A gradual rollout is expected, starting with geofenced routes and expanding as technology and regulations mature."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1997-08",
-          "event": "NAHSC Demo '97 on the I-15 HOV lanes near San Diego showed fully automated buses working on a real roadway segment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staff.washington.edu/jbs/itrans/ahsdemo1.htm",
-            "title": "An Overview of Automated Highway Demonstration '97"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1999-02",
-          "event": "The Rivium ParkShuttle in Capelle aan den IJssel and Rotterdam began carrying daily passengers on a dedicated lane with automated driverless vehicles, run by Connexxion with FROG vehicles.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/ParkShuttle",
-            "title": "ParkShuttle"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2018,
-          "statement": "Self-Driving Bus reaches widespread global use around 2030",
-          "verdict": null,
-          "about": {
-            "title": "Self-Driving Bus",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-115"
         }
       ]
     },
@@ -5684,73 +5720,6 @@
         }
       ]
     },
-    "tech:construction-digital-twins-327e53a3-4a61-41c6-b637-9b1a4f444863": {
-      "level": 7,
-      "explainer": "construction-digital-twins",
-      "explainer_text": {
-        "headline": "A digital twin is a model of the building site that changes as the site does.",
-        "caption": "Live data keeps the replica current, so when a delivery is late the team sees which later work moves and can replan."
-      },
-      "description": [
-        "Dynamic virtual replicas of active construction sites, fed by sensors, drones, and project data, represent a significant shift in project management. Unlike static BIM models, these systems ingest live telemetry from drones, IoT sensors, worker trackers, and project management software to create data-rich, continuously updated replicas. Advanced platforms incorporate physics-based simulations to model structural loads, material curing, and equipment movement, enabling virtual testing of changes before on-site implementation.",
-        "These twins address industry challenges like cost overruns and schedule delays by providing a shared, real-time view of project status to all stakeholders. They enable proactive replanning by immediately calculating downstream impacts of disruptions, such as delayed material deliveries or weather-related rescheduling. Safety is also enhanced by identifying congestion zones, flagging hazards, and ensuring clear equipment paths.",
-        "Early deployments on large infrastructure and commercial projects show notable reductions in schedule variance and material waste, with some reporting double-digit percentage improvements in labor productivity. General contractors are increasingly including digital twin capabilities in bids for complex projects. As sensor costs decrease and connectivity improves, construction digital twins are poised to become standard practice for complex projects, driving the industry's digital transformation."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2020-11-27",
-          "event": "Sacks and colleagues published the Digital Twin Construction concept: an information-system workflow with closed control loops for managing construction.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cambridge.org/core/journals/data-centric-engineering/article/construction-with-digital-twin-information-systems/C88A0AE68BBA09517D7534B9DBE24FEF",
-            "title": "Construction with digital twin information systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021-08",
-          "event": "Buildots, which overlays hardhat-camera 360-degree site captures on a BIM digital twin to track progress, was in commercial use. Build Group became its first US customer and used it on the M2 tower in San Francisco. The vendor had earlier projects in the Middle East, Asia and Europe.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.enr.com/articles/52262-build-group-sees-results-with-site-intelligence-app-buildots",
-            "title": "Build Group Sees Results With Site Intelligence App Buildots"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2024,
-          "statement": "Digital models are not new to the built environment industry.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning and Prevention Monitoring",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-512"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
-        }
-      ]
-    },
     "tech:sponge-city-6a538679-f3d1-46ee-af55-c6c344401826": {
       "level": 8,
       "explainer": "sponge-city",
@@ -5944,140 +5913,6 @@
         }
       ]
     },
-    "tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85": {
-      "level": 8,
-      "explainer": "carbon-accounting-platforms",
-      "explainer_text": {
-        "headline": "Business records become Scope 1–3 emissions figures in near real time.",
-        "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
-      },
-      "description": [
-        "New carbon-accounting platforms plug directly into ERP, procurement, IoT meters, and logistics systems to map Scope 1–3 emissions in near real time. They ingest utility bills, fuel purchases, supplier spend, and even product-level bills of materials, applying emissions factors or requesting primary data via supplier portals. Built-in controls handle CSRD, SEC, and ISSB disclosure formats, generate audit-ready trails, and simulate how efficiency projects, PPAs, or material swaps affect targets.",
-        "Enterprises use these tools to design abatement roadmaps, embed carbon costs into budgeting, and issue sustainability-linked loans with automated KPI tracking. Procurement teams can send surveys or APIs to suppliers, benchmark them, and co-develop reductions. SMEs access simplified workflows and financed services, democratizing access to credible accounting. Integration with carbon marketplaces, offsets, and internal carbon pricing allows smooth execution once reduction opportunities are identified.",
-        "Although TRL 7, challenges remain around data quality, supplier engagement, and assurance. Regulators and investors demand independent verification, pushing platforms to partner with audit firms and adopt open data schemas (WBCSD PACT, OpenFootprint). As supply-chain pressure mounts and digital product passports emerge, next-gen accounting will shift from compliance overhead to a strategic operating system for decarbonization."
-      ],
-      "history": [
-        {
-          "level": 8,
-          "reached_on": "2007-06-05",
-          "event": "Supply Chain Consulting announced the availability of CarbonView, commercial software that tracks supply-chain carbon emissions on top of existing systems.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.industryweek.com/the-economy/environment/article/22007759/supply-chain-carbon-tracking-software-introduced",
-            "title": "Supply Chain Carbon Tracking Software Introduced"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "As businesses feel pressure to adhere to strict environmental, social, and governance (ESG) standards, a host of new tools have become available to help them better track their carbon footprints throughout their value chains.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Comprehensive Carbon Accounting for Businesses",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-622"
-        },
-        {
-          "year": 2024,
-          "statement": "Large, established companies are seeing the value in carbon tracking software, and many are creating their own or expanding their services to cover carbon data.",
-          "verdict": null,
-          "about": {
-            "title": "Tracking Platforms",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-325"
-        },
-        {
-          "year": 2025,
-          "statement": "Carbon tracking technology is evolving as businesses face rising regulatory and investor pressure to disclose and reduce emissions.",
-          "verdict": null,
-          "about": {
-            "title": "Carbon Tracking",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-352"
-        }
-      ]
-    },
-    "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
-      "level": 9,
-      "explainer": "cyber-physical-security-platform",
-      "explainer_text": {
-        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
-        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
-      },
-      "description": [
-        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
-        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
-        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2006-11",
-          "event": "University of Tennessee researchers showed anomaly-based intrusion detection (AAKR with a sequential probability ratio test) detecting common attacks on a simulated SCADA system.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/22030013-anomaly-based-intrusion-detection-scada-systems",
-            "title": "Anomaly-based intrusion detection for SCADA systems"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2010",
-          "event": "SRI International, with Sandia and ArcSight, built and tested the DATES intrusion detection and SIEM system for energy control systems on lab testbeds at SRI and Sandia (signature, model-based and flow anomaly detection, cross-site correlation).",
-          "confidence": "low",
-          "source": {
-            "url": "https://csl.sri.com/projects/dates/",
-            "title": "DATES: Detection and Analysis of Threats to the Energy Sector"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-10-24",
-          "event": "Nozomi Networks released SCADAguardian, an OT network monitoring and anomaly-detection product, as available now, monitoring 50,000+ industrial devices at customer sites including Enel.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.nozominetworks.com/press-release/nozomi-networks-delivers-the-industrys-most-advanced-and-proven-cybersecurity-and-operational-visibility-for-industrial-networks",
-            "title": "Nozomi Networks Delivers the Industry's Most Advanced and Proven Cybersecurity and Operational Visibility for Industrial Networks"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-02-28",
-          "event": "Gartner published its first Magic Quadrant for cyber-physical systems protection platforms, ranking 17 named vendors (Claroty, Nozomi Networks, Armis, Dragos and Microsoft as Leaders), which shows a multi-supplier market.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.bankinfosecurity.com/claroty-nozomi-armis-top-cyber-physical-security-rankings-a-27632",
-            "title": "Claroty, Nozomi, Armis Top Cyber-Physical Security Rankings"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Many of these exponentials will likely create industry disruption in 24 months or more, but there can be competitive opportunities for early adoption.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Cybersecurity",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2014-013"
-        },
-        {
-          "year": 2015,
-          "statement": "Cybercrime has traditionally been a two-dimensional problem: individuals hiding behind computer screens and hacking into the world’s information systems. That’s about to change as cybercrime goes 3D.",
-          "verdict": "faded",
-          "about": {
-            "title": "Cybersecurity",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2015-014"
-        }
-      ]
-    },
     "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
       "level": 7,
       "explainer": "digital-twin-water-networks",
@@ -6213,160 +6048,6 @@
         }
       ]
     },
-    "tech:grid-digital-twins-0cf34342-77f4-462f-808b-a3ce9cf11d2c": {
-      "level": 8,
-      "explainer": "grid-digital-twins",
-      "explainer_text": {
-        "headline": "A live copy of the grid takes the fault first, so operators can test a response safely.",
-        "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
-      },
-      "description": [
-        "Grid digital twins are dynamic virtual replicas of electrical power systems, integrating real-time operational data with advanced simulation and physical modeling. They continuously ingest data from SCADA, AMI, and asset management systems to mirror grid conditions. This fusion of physics-based models and machine learning enables operators to test interventions and predict system responses with high accuracy.",
-        "The increasing complexity of modern grids, driven by variable renewables, distributed generation, and EV charging, challenges traditional planning tools. Digital twins offer a safe virtual environment to test contingency scenarios, evaluate infrastructure investments, validate new control algorithms, and optimize maintenance by predicting equipment degradation. This capability is crucial for maintaining reliability and accommodating cleaner, more flexible power systems.",
-        "Major utilities are deploying these platforms to support planning and operations, with early successes in renewable integration and outage response. As grids become more decentralized, digital twins are vital for stress-testing resilience against extreme weather and coordinating complex interactions across transmission, distribution, and smart devices."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2019-09-11",
-          "event": "ORNL ran a grid digital twin fed by real-time sensor data beside a lab-scale grid. It flagged spoofed values as inconsistent with the model.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ornl.gov/news/seeing-double-digital-twin-secure-resilient-grid/",
-            "title": "Seeing double: Digital twin for a secure, resilient grid"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2020-06-17",
-          "event": "GE Digital released ADMS updates that create a Network Digital Twin of the entire network. Named customers are PPL, UK Power Networks and i-DE.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ge.com/news/press-releases/ge-digitals-adms-updates-drive-operations-visibility-power-restoration-automation",
-            "title": "GE Digital's ADMS updates drive operations visibility, power restoration, automation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The Digital Twin for Hydropower Systems Project, led by the Oak Ridge National Laboratory and Pacific Northwest Laboratory, aims to optimize operations and use real-time data for plant maintenance and cybersecurity.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digitalization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-087"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2024,
-          "statement": "Hydro plants have invested significantly in digital management for their equipment and systems, all with the aim of optimizing energy output and safety.",
-          "verdict": null,
-          "about": {
-            "title": "Digitalization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-278"
-        },
-        {
-          "year": 2025,
-          "statement": "Industrial digital twins are transforming operations across sectors by providing real-time, AI-driven simulations of complex systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
-        }
-      ]
-    },
-    "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407": {
-      "level": 8,
-      "explainer": "mobility-as-a-service-superapps",
-      "explainer_text": {
-        "headline": "One app joins separate transport operators into a single trip with a single payment.",
-        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
-      },
-      "description": [
-        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
-        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
-        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1996",
-          "event": "An 'intelligent information assistant' that integrates travel and tourism services is introduced at the ENTER conference. This is an early formulation of the integration idea. Single secondary source.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Mobility_as_a_service",
-            "title": "Mobility as a service"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2015-05",
-          "event": "SMILE in Vienna, led by Wiener Stadtwerke and ÖBB with 16 mobility partners, presents results of its real-life user test of an integrated mobility app. The page gives May 2015 for the results, not for the trial start.",
-          "confidence": "low",
-          "source": {
-            "url": "https://smartcity.wien.gv.at/en/smile-2",
-            "title": "SMILE"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-10",
-          "event": "MaaS Global launches the Whim app in Helsinki. Subscribers pay a flat fee for unlimited transit, with points for taxi and car rental.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://nyc.streetsblog.org/2016/12/02/beyond-car-ownership-how-finland-set-the-stage-for-mobility-as-service",
-            "title": "Beyond Car Ownership: How Finland Set the Stage for Mobility as a Service"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "As food delivery services increase in popularity, many related companies are expanding the offerings on their platforms.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Mobility Superapps",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-386"
-        },
-        {
-          "year": 2024,
-          "statement": "Superapps are emerging as a powerful force, amalgamating various transportation services into a singular mobile platform, and subtly changing the mobility landscape for governments, businesses, and consumers alike.",
-          "verdict": null,
-          "about": {
-            "title": "Mobility Superapps",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-407"
-        },
-        {
-          "year": 2025,
-          "statement": "Mobility superapps are redefining urban transportation with their integration of ride-hailing, public transit, micromobility, and delivery services onto a single platform.",
-          "verdict": null,
-          "about": {
-            "title": "Mobility Superapps",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
-        }
-      ]
-    },
     "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b": {
       "level": 7,
       "explainer": "participatory-planning-platforms",
@@ -6428,6 +6109,515 @@
           "source": {
             "url": "https://www.maptionnaire.com/customer-stories/helsinki-community-engagement-tool",
             "title": "Helsinki community engagement tool (Maptionnaire customer story)"
+          }
+        }
+      ]
+    },
+    "tech:smart-retrofit-platforms-20f53faa-8004-4b7e-8950-15989efc646c": {
+      "level": 3,
+      "explainer": "smart-retrofit-platforms",
+      "explainer_text": {
+        "headline": "A modular kit gives an older building sensing and control without major construction.",
+        "caption": "Early deployments show 15-30% energy reductions and improved occupant comfort."
+      },
+      "description": [
+        "Smart Retrofit Platforms address the challenge of modernizing vast existing building stock, which was built before current energy management and IoT capabilities. These platforms provide standardized, modular kits that integrate sensors, actuators, and connectivity into older structures without extensive construction. The approach aims to reduce costs and complexity, making upgrades accessible beyond premium properties.",
+        "The value proposition includes integrated hardware, pre-validated control strategies, and automated commissioning. Many platforms offer outcome-based models, financing through energy savings, and performance guarantees, removing capital expenditure and ROI uncertainty for building owners. This makes modernization feasible for mid-market commercial, multifamily, and institutional buildings.",
+        "Early deployments show 15-30% energy reductions and improved occupant comfort. These solutions are crucial for regulatory compliance regarding building emissions and energy disclosure, aligning with decarbonization goals and smart city integration. Maturing wireless, edge AI, and interoperability standards will further enhance their cost-effectiveness and adoption."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2001",
+          "event": "LBNL IBECS program built a first proof-of-concept addressable power switch, then a powerline-carrier wall-switch system that adds network control over the in-place wiring of existing commercial buildings, and demonstrated it in two offices at LBNL Building 90.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://eta-publications.lbl.gov/publications/final-report-internet-addressable",
+            "title": "Final Report on Internet Addressable Light Switch (LBNL-49974)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "As smart home devices become more ubiquitous and affordable, people are working to retrofit old homes with new technologies.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Retrofitting Old Homes With New Technology",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-299"
+        },
+        {
+          "year": 2021,
+          "statement": "As smart home devices become more ubiquitous and affordable, people are working to retrofit old homes with new technologies.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Retrofitting Old Homes With New Technology",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-245"
+        },
+        {
+          "year": 2022,
+          "statement": "As smart home devices become more ubiquitous and affordable, consumers need to retrofit old homes with new technologies.",
+          "verdict": "faded",
+          "about": {
+            "title": "Retrofitting Old Homes With New Technology",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-286"
+        }
+      ]
+    },
+    "tech:urban-irrigation-c4c1244c-0345-4f6a-b3dc-4f8dd5dae19f": {
+      "level": 8,
+      "explainer": "urban-irrigation",
+      "explainer_text": {
+        "headline": "Water sprayed on hot pavement evaporates and takes heat away with it.",
+        "caption": "Sensors time the spray to heat events, and evaporative cooling can lower local temperatures by several degrees."
+      },
+      "description": [
+        "Urban irrigation uses smart, sensor-controlled sprinkler and misting systems across parks, rooftops, roads and building facades. Modern systems integrate IoT, sensors and cloud platforms to monitor and manage irrigation in real time. They use weather data, temperature sensors and soil moisture monitors to optimize water application. Advanced systems can activate during heat events or before predicted rainfall in response to real-time conditions. The approach extends traditional agricultural irrigation techniques to city environments.",
+        "Irrigation cools surfaces through evaporative cooling, and road sprinklers lower the temperature of asphalt surfaces. On rooftops, irrigation creates cooler microclimates via vegetation that absorbs heat. Urban irrigation can reduce local temperatures by several degrees. This addresses the urban heat island effect, where cities are significantly warmer than their surroundings. Cities also face higher temperatures and more frequent, intense rainfall due to climate change. Irrigation suppresses dust, which improves air quality by reducing particulates. It also maintains vegetation that provides additional cooling and air quality benefits. Applications include supporting urban agriculture and green infrastructure.",
+        "Cities worldwide are deploying urban irrigation systems as part of climate adaptation strategies. As of October 2025, the technology was at TRL 7 and commercially deployed in various cities. Challenges include water availability and cost, water quality, waste and maintenance."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1910-07-12",
+          "event": "US patent 964,464 (filed 1909, granted 1910) by W. A. Crawford-Frost describes a device that sprinkles water on a building roof to lower the building temperature by evaporation and reuses the runoff for lawn sprinkling. It is a design for an application. The patent shows no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US964464",
+            "title": "US964464A - House-cooling and lawn-sprinkling device"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1998",
+          "event": "PWRI researchers ran lysimeter experiments on water retention in porous pavement and showed that watering lowers paved surface temperature by latent heat.",
+          "confidence": "low",
+          "source": {
+            "url": "https://studio.m-anage.com/ams/nov98/abstracts/77.htm",
+            "title": "14B.2: Cooling Effect of Watering on Paved Road and Retention in Porous Pavement"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1998",
+          "event": "Field test of road watering in Nagaoka City on about 500 m of the snow-melting pipe network, with a watered and an unwatered site compared.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://studio.m-anage.com/ams/nov98/abstracts/77.htm",
+            "title": "14B.2: Cooling Effect of Watering on Paved Road and Retention in Porous Pavement"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2022",
+          "event": "SIMPaCT pilot of IoT sensor-driven smart irrigation for cooling and water savings at Bicentennial Park, Sydney Olympic Park, with the Park Authority and partners.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.uts.edu.au/case-studies/sydney-olympic-park-pilot-irrigation-system",
+            "title": "Sydney Olympic Park pilot irrigation system"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "verdict": null,
+          "about": {
+            "title": "Cooling & Green Infrastructure",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+        }
+      ]
+    },
+    "tech:demand-responsive-transit-drt-a4423a87-32b8-4d36-9a22-7f21844f69dd": {
+      "level": 8,
+      "explainer": "demand-responsive-transit-drt",
+      "explainer_text": {
+        "headline": "Live requests reshape the route, so a shared vehicle goes where riders are.",
+        "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
+      },
+      "description": [
+        "Demand-Responsive Transit (DRT) provides flexible public transportation that dynamically adjusts routes and schedules based on real-time passenger requests. It merges the cost-effectiveness of traditional public transit with the convenience of on-demand services. DRT systems employ sophisticated algorithms to process user requests, track vehicle locations, and account for traffic conditions, enabling dynamic routing for shared vehicles. These vehicles adapt their paths in real-time to meet demand, picking up multiple passengers traveling in similar directions. Users typically book rides via mobile applications, receiving estimated pickup times and designated virtual stops.",
+        "For urban and regional mobility planning, DRT significantly enhances service frequency and expands coverage, making public transport a viable option in suburban, rural, and off-peak settings. It is particularly effective in areas with dispersed origins and destinations where fixed-route systems necessitate inconvenient transfers. Furthermore, DRT systems generate granular data on travel patterns, offering valuable insights for infrastructure investment and service optimization.",
+        "As of mid-2026, numerous cities have transitioned DRT services from pilot phases to full operational status. These deployments encompass a range of applications, from serving as feeder services in suburban areas to establishing comprehensive community-wide transit networks. The technology is now demonstrably operational in real-world conditions."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1971",
+          "event": "MIT Project CARS (Computer Aided Routing System) group reported scheduling algorithms for a dial-a-ride system, programmed and tested in simulation, under UMTA project MASS-MTD-6.",
+          "confidence": "low",
+          "source": {
+            "url": "https://find.library.upenn.edu/catalog/991173213503681",
+            "title": "Scheduling algorithms for a dial-a-ride system (USL TR 70-13)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1973-10",
+          "event": "GO Transit launched its dial-a-bus service, first in Bay Ridges, Pickering. Riders phoned ahead and a minibus came to the door within a zone, six days a week until 1976.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.metrolinx.com/en/discover/dialing-back-in-time:-go%E2%80%99s%20--dial-a-bus-service",
+            "title": "Dialing back in time: GO's dial-a-bus service"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-08",
+          "event": "Arlington, Texas and West Sacramento selected Via by competitive procurement for a turnkey app-based on-demand transit service. Arlington's launched in 2017-12 and replaced a single bus route.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ridewithvia.com/news/via-tapped-to-launch-first-ever-on-demand-public-transit-system-as-alternative-to-bus-service-in-two-u-s-cities",
+            "title": "Via tapped to launch first-ever on-demand public transit system as alternative to bus service in two U.S. cities"
+          }
+        }
+      ]
+    },
+    "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
+      "level": 9,
+      "explainer": "cyber-physical-security-platform",
+      "explainer_text": {
+        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
+        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
+      },
+      "description": [
+        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
+        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
+        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2006-11",
+          "event": "University of Tennessee researchers showed anomaly-based intrusion detection (AAKR with a sequential probability ratio test) detecting common attacks on a simulated SCADA system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/22030013-anomaly-based-intrusion-detection-scada-systems",
+            "title": "Anomaly-based intrusion detection for SCADA systems"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2010",
+          "event": "SRI International, with Sandia and ArcSight, built and tested the DATES intrusion detection and SIEM system for energy control systems on lab testbeds at SRI and Sandia (signature, model-based and flow anomaly detection, cross-site correlation).",
+          "confidence": "low",
+          "source": {
+            "url": "https://csl.sri.com/projects/dates/",
+            "title": "DATES: Detection and Analysis of Threats to the Energy Sector"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-10-24",
+          "event": "Nozomi Networks released SCADAguardian, an OT network monitoring and anomaly-detection product, as available now, monitoring 50,000+ industrial devices at customer sites including Enel.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.nozominetworks.com/press-release/nozomi-networks-delivers-the-industrys-most-advanced-and-proven-cybersecurity-and-operational-visibility-for-industrial-networks",
+            "title": "Nozomi Networks Delivers the Industry's Most Advanced and Proven Cybersecurity and Operational Visibility for Industrial Networks"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-02-28",
+          "event": "Gartner published its first Magic Quadrant for cyber-physical systems protection platforms, ranking 17 named vendors (Claroty, Nozomi Networks, Armis, Dragos and Microsoft as Leaders), which shows a multi-supplier market.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.bankinfosecurity.com/claroty-nozomi-armis-top-cyber-physical-security-rankings-a-27632",
+            "title": "Claroty, Nozomi, Armis Top Cyber-Physical Security Rankings"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Many of these exponentials will likely create industry disruption in 24 months or more, but there can be competitive opportunities for early adoption.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Cybersecurity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2014-013"
+        },
+        {
+          "year": 2015,
+          "statement": "Cybercrime has traditionally been a two-dimensional problem: individuals hiding behind computer screens and hacking into the world’s information systems. That’s about to change as cybercrime goes 3D.",
+          "verdict": "faded",
+          "about": {
+            "title": "Cybersecurity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2015-014"
+        }
+      ]
+    },
+    "tech:aerial-urban-gondola-73476efe-f349-4744-9739-7a5866566f2b": {
+      "level": 9,
+      "explainer": "aerial-urban-gondola",
+      "explainer_text": {
+        "headline": "Cabins move continuously along a cable, above the traffic that clogs the street.",
+        "caption": "The trip bypasses road congestion, giving a direct and often faster route."
+      },
+      "description": [
+        "Aerial urban gondolas, also known as cable cars or aerial trams, are cable-suspended transit systems that move passengers above street-level traffic. These systems consist of cabins suspended on cables anchored to towers, with stations for boarding. The cabins are typically electrically powered and move continuously along the cable, ensuring a steady flow and minimizing wait times. By utilizing underused airspace, gondolas bypass traffic congestion, offering a direct and often faster transit option.",
+        "These systems address the growing challenges of urban congestion and limited space for new road infrastructure. As of April 2025, cable cars have emerged as a viable alternative to traditional public transit, which frequently suffers from delays and overcrowding. Gondolas significantly reduce travel times, alleviate traffic congestion, and contribute to improved air quality by decreasing reliance on fossil-fuel vehicles, as noted in August 2025.",
+        "By January 2026, urban gondolas are increasingly integrated into existing public transport networks, providing crucial last-mile connectivity. They enhance accessibility, particularly in hilly urban environments, and serve as a compact, electric transit solution for dense city centers."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1616",
+          "event": "Fausto Veranzio's Machinae Novae (Venice, 1615/1616) illustrates a bi-cable passenger ropeway, the first recorded design of a passenger aerial lift.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Cable_transport",
+            "title": "Cable transport"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1885",
+          "event": "Leonardo Torres Quevedo built his first aerial cableway prototype at Portolín (Molledo), about 40 m span, carrying one person in a suspended chair, with a pair of cows as traction. Sources differ on the date (1885 or 1887).",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Leonardo_Torres_Quevedo",
+            "title": "Leonardo Torres Quevedo"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1907-09-30",
+          "event": "The Mount Ulia aerial ropeway in San Sebastián, designed by Leonardo Torres Quevedo, opened to the public on 30 September 1907 and carried passengers until 1917.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Mount_Ulia",
+            "title": "Mount Ulia"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1976-05-17",
+          "event": "Roosevelt Island Tramway opened in New York City as a commuter transit link. The Swiss firm Von Roll supplied and erected it, and it became permanent.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Roosevelt_Island_Tramway",
+            "title": "Roosevelt Island Tramway"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2014-05-30",
+          "event": "Mi Teleférico in La Paz opened Phase One (Doppelmayr, turnkey). It joins Medellín's Metrocable (Poma, 2004) and other cities as routine urban gondola transit from several suppliers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Mi_Telef%C3%A9rico",
+            "title": "Mi Teleférico"
+          }
+        }
+      ]
+    },
+    "tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85": {
+      "level": 8,
+      "explainer": "carbon-accounting-platforms",
+      "explainer_text": {
+        "headline": "Business records become Scope 1–3 emissions figures in near real time.",
+        "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
+      },
+      "description": [
+        "New carbon-accounting platforms plug directly into ERP, procurement, IoT meters, and logistics systems to map Scope 1–3 emissions in near real time. They ingest utility bills, fuel purchases, supplier spend, and even product-level bills of materials, applying emissions factors or requesting primary data via supplier portals. Built-in controls handle CSRD, SEC, and ISSB disclosure formats, generate audit-ready trails, and simulate how efficiency projects, PPAs, or material swaps affect targets.",
+        "Enterprises use these tools to design abatement roadmaps, embed carbon costs into budgeting, and issue sustainability-linked loans with automated KPI tracking. Procurement teams can send surveys or APIs to suppliers, benchmark them, and co-develop reductions. SMEs access simplified workflows and financed services, democratizing access to credible accounting. Integration with carbon marketplaces, offsets, and internal carbon pricing allows smooth execution once reduction opportunities are identified.",
+        "Although TRL 7, challenges remain around data quality, supplier engagement, and assurance. Regulators and investors demand independent verification, pushing platforms to partner with audit firms and adopt open data schemas (WBCSD PACT, OpenFootprint). As supply-chain pressure mounts and digital product passports emerge, next-gen accounting will shift from compliance overhead to a strategic operating system for decarbonization."
+      ],
+      "history": [
+        {
+          "level": 8,
+          "reached_on": "2007-06-05",
+          "event": "Supply Chain Consulting announced the availability of CarbonView, commercial software that tracks supply-chain carbon emissions on top of existing systems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.industryweek.com/the-economy/environment/article/22007759/supply-chain-carbon-tracking-software-introduced",
+            "title": "Supply Chain Carbon Tracking Software Introduced"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "As businesses feel pressure to adhere to strict environmental, social, and governance (ESG) standards, a host of new tools have become available to help them better track their carbon footprints throughout their value chains.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Comprehensive Carbon Accounting for Businesses",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-622"
+        },
+        {
+          "year": 2024,
+          "statement": "Large, established companies are seeing the value in carbon tracking software, and many are creating their own or expanding their services to cover carbon data.",
+          "verdict": null,
+          "about": {
+            "title": "Tracking Platforms",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-325"
+        },
+        {
+          "year": 2025,
+          "statement": "Carbon tracking technology is evolving as businesses face rising regulatory and investor pressure to disclose and reduce emissions.",
+          "verdict": null,
+          "about": {
+            "title": "Carbon Tracking",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-352"
+        }
+      ]
+    },
+    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
+      "level": 9,
+      "explainer": "micromobility",
+      "explainer_text": {
+        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
+        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+      },
+      "description": [
+        "Micromobility refers to compact, usually electrically assisted vehicles designed for short urban journeys, spanning docked and dockless shared e-scooters, e-bikes, and light electric cargo trikes. Connected fleet telematics and swappable batteries have turned micromobility into an established urban transit layer.",
+        "Cities deploy micromobility to cut short car trips, feed rail and bus corridors, and decarbonize urban parcel delivery. Adoption and safety rely heavily on dedicated street infrastructure, clear municipal permitting, and battery fire-safety standards."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1881-04-19",
+          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
+            "title": "Gustave Trouvé"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1965",
+          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
+            "title": "Bicycle-sharing system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993-11-01",
+          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
+          "confidence": "high",
+          "source": {
+            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
+            "title": "Yamaha Motor history: PAS"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2008",
+          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
+            "title": "Electric bicycle"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
+        },
+        {
+          "year": 2024,
+          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
+          "verdict": null,
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
+        }
+      ]
+    },
+    "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
+      "level": 5,
+      "explainer": "information-operations-cognitive-security-platforms",
+      "explainer_text": {
+        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
+        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
+      },
+      "description": [
+        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
+        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
+        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2010-04-26",
+          "event": "At WebSci 2010 (Raleigh), Wellesley researchers Metaxas and Mustafaraj report the first documented Twitter-bomb: a small set of new accounts sent coordinated reply-tweets in the Coakley-Brown Senate race, and they identify account creation and tweet bursts as a signature of the campaign.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.slideshare.net/slideshow/web-science2010-slides/15802663",
+            "title": "Web Science 2010 slides"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2010-09-28",
+          "event": "Indiana University announces the Truthy site, which is designed to detect astroturf, smear tactics and Twitter-bombs before the 2010 midterms. The design combines keyword mining, diffusion-network analysis and crowdsourced labels. The release reports no results.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.sciencedaily.com/releases/2010/09/100928122612.htm",
+            "title": "'Truthy' web site to search, identify smear tactics, Twitter-bombs through election runup"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2010-11-16",
+          "event": "Indiana University researchers post the Truthy framework and web service, which uses diffusion-network features and supervised learning to flag suspicious political memes on Twitter, with preliminary results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1011.3768",
+            "title": "Detecting and Tracking Political Abuse in Social Media"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2011-03-28",
+          "event": "Indiana University demonstrates the integrated Truthy web service at WWW 2011 (Hyderabad). It joins meme mining, visualization, classification and modelling of Twitter streams to detect political astroturf and smear campaigns.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sciweavers.org/node/322024",
+            "title": "Truthy: mapping the spread of astroturf in microblog streams"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2017",
+          "event": "MIT Lincoln Laboratory runs its Reconnaissance of Influence Operations (RIO) prototype on real-time Twitter data in the 30 days before the 2017 French presidential election. It found disinformation accounts with 96 percent precision.",
+          "confidence": "high",
+          "source": {
+            "url": "https://news.mit.edu/2021/artificial-intelligence-system-could-help-counter-spread-disinformation-0527",
+            "title": "Artificial intelligence system could help counter the spread of disinformation"
           }
         }
       ]
@@ -6507,60 +6697,115 @@
         }
       ]
     },
-    "tech:smart-retrofit-platforms-20f53faa-8004-4b7e-8950-15989efc646c": {
-      "level": 3,
-      "explainer": "smart-retrofit-platforms",
+    "tech:geoengineering-governance-regimes-efa7bd04-3c2e-477c-8766-458df0e433a3": {
+      "level": 2,
+      "explainer": "geoengineering-governance-regimes",
       "explainer_text": {
-        "headline": "A modular kit gives an older building sensing and control without major construction.",
-        "caption": "Early deployments show 15-30% energy reductions and improved occupant comfort."
+        "headline": "Governance regimes aim to put a shared decision between one actor and a sky that all nations share.",
+        "caption": "The goal is to stop any one actor from altering global climate patterns alone, though comprehensive global rules do not exist yet."
       },
       "description": [
-        "Smart Retrofit Platforms address the challenge of modernizing vast existing building stock, which was built before current energy management and IoT capabilities. These platforms provide standardized, modular kits that integrate sensors, actuators, and connectivity into older structures without extensive construction. The approach aims to reduce costs and complexity, making upgrades accessible beyond premium properties.",
-        "The value proposition includes integrated hardware, pre-validated control strategies, and automated commissioning. Many platforms offer outcome-based models, financing through energy savings, and performance guarantees, removing capital expenditure and ROI uncertainty for building owners. This makes modernization feasible for mid-market commercial, multifamily, and institutional buildings.",
-        "Early deployments show 15-30% energy reductions and improved occupant comfort. These solutions are crucial for regulatory compliance regarding building emissions and energy disclosure, aligning with decarbonization goals and smart city integration. Maturing wireless, edge AI, and interoperability standards will further enhance their cost-effectiveness and adoption."
+        "Geoengineering Governance Regimes are nascent multilateral structures addressing the profound challenges of deliberately manipulating Earth's climate. These regimes aim to create clear decision-making processes, liability frameworks, and monitoring requirements for climate intervention technologies, particularly solar radiation management and carbon dioxide removal. The core challenge is the transboundary nature of these interventions, where actions in one region can have global climate impacts, potentially leading to international conflict without consensus.",
+        "These governance frameworks operate through treaty mechanisms, international protocols, and coordinating bodies. They define authority for deployment, circumstances for use, and cross-border monitoring. Key provisions include transparent research protocols, mandatory impact assessments, liability for unintended consequences, and procedures for managing \"termination shock.\" The fundamental goal is to prevent unilateral deployment that could alter global climate patterns without international agreement, balancing urgent climate action with the risks of poorly coordinated planetary-scale interventions.",
+        "While comprehensive global governance is aspirational, foundational elements are emerging. The UN Environment Programme and scientific advisory groups are developing research governance principles. Some regional bodies have implemented moratoria, and research consortia adopt voluntary codes of conduct. The trajectory will likely accelerate as climate impacts intensify, but effective governance requires balancing urgency with risk, ensuring inclusive and transparent processes for decisions affecting all nations and future generations."
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "New technologies promise to stabilize climate change, but they could damage international relations.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Geoengineering Policy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-314"
+        },
+        {
+          "year": 2023,
+          "statement": "Geoengineering Policy",
+          "verdict": "faded",
+          "about": {
+            "title": "Geoengineering Policy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-516"
+        }
+      ]
+    },
+    "tech:grid-digital-twins-0cf34342-77f4-462f-808b-a3ce9cf11d2c": {
+      "level": 8,
+      "explainer": "grid-digital-twins",
+      "explainer_text": {
+        "headline": "A live copy of the grid takes the fault first, so operators can test a response safely.",
+        "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
+      },
+      "description": [
+        "Grid digital twins are dynamic virtual replicas of electrical power systems, integrating real-time operational data with advanced simulation and physical modeling. They continuously ingest data from SCADA, AMI, and asset management systems to mirror grid conditions. This fusion of physics-based models and machine learning enables operators to test interventions and predict system responses with high accuracy.",
+        "The increasing complexity of modern grids, driven by variable renewables, distributed generation, and EV charging, challenges traditional planning tools. Digital twins offer a safe virtual environment to test contingency scenarios, evaluate infrastructure investments, validate new control algorithms, and optimize maintenance by predicting equipment degradation. This capability is crucial for maintaining reliability and accommodating cleaner, more flexible power systems.",
+        "Major utilities are deploying these platforms to support planning and operations, with early successes in renewable integration and outage response. As grids become more decentralized, digital twins are vital for stress-testing resilience against extreme weather and coordinating complex interactions across transmission, distribution, and smart devices."
       ],
       "history": [
         {
           "level": 3,
-          "reached_on": "2001",
-          "event": "LBNL IBECS program built a first proof-of-concept addressable power switch, then a powerline-carrier wall-switch system that adds network control over the in-place wiring of existing commercial buildings, and demonstrated it in two offices at LBNL Building 90.",
+          "reached_on": "2019-09-11",
+          "event": "ORNL ran a grid digital twin fed by real-time sensor data beside a lab-scale grid. It flagged spoofed values as inconsistent with the model.",
           "confidence": "medium",
           "source": {
-            "url": "https://eta-publications.lbl.gov/publications/final-report-internet-addressable",
-            "title": "Final Report on Internet Addressable Light Switch (LBNL-49974)"
+            "url": "https://www.ornl.gov/news/seeing-double-digital-twin-secure-resilient-grid/",
+            "title": "Seeing double: Digital twin for a secure, resilient grid"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2020-06-17",
+          "event": "GE Digital released ADMS updates that create a Network Digital Twin of the entire network. Named customers are PPL, UK Power Networks and i-DE.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ge.com/news/press-releases/ge-digitals-adms-updates-drive-operations-visibility-power-restoration-automation",
+            "title": "GE Digital's ADMS updates drive operations visibility, power restoration, automation"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2020,
-          "statement": "As smart home devices become more ubiquitous and affordable, people are working to retrofit old homes with new technologies.",
+          "year": 2023,
+          "statement": "The Digital Twin for Hydropower Systems Project, led by the Oak Ridge National Laboratory and Pacific Northwest Laboratory, aims to optimize operations and use real-time data for plant maintenance and cybersecurity.",
           "verdict": "persisted",
           "about": {
-            "title": "Retrofitting Old Homes With New Technology",
-            "relation": "same"
+            "title": "Digitalization",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-299"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-087"
         },
         {
-          "year": 2021,
-          "statement": "As smart home devices become more ubiquitous and affordable, people are working to retrofit old homes with new technologies.",
-          "verdict": "persisted",
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
           "about": {
-            "title": "Retrofitting Old Homes With New Technology",
-            "relation": "same"
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-245"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
         },
         {
-          "year": 2022,
-          "statement": "As smart home devices become more ubiquitous and affordable, consumers need to retrofit old homes with new technologies.",
-          "verdict": "faded",
+          "year": 2024,
+          "statement": "Hydro plants have invested significantly in digital management for their equipment and systems, all with the aim of optimizing energy output and safety.",
+          "verdict": null,
           "about": {
-            "title": "Retrofitting Old Homes With New Technology",
-            "relation": "same"
+            "title": "Digitalization",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-286"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-278"
+        },
+        {
+          "year": 2025,
+          "statement": "Industrial digital twins are transforming operations across sectors by providing real-time, AI-driven simulations of complex systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
         }
       ]
     },
@@ -6711,70 +6956,80 @@
         }
       ]
     },
-    "tech:urban-irrigation-c4c1244c-0345-4f6a-b3dc-4f8dd5dae19f": {
+    "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407": {
       "level": 8,
-      "explainer": "urban-irrigation",
+      "explainer": "mobility-as-a-service-superapps",
       "explainer_text": {
-        "headline": "Water sprayed on hot pavement evaporates and takes heat away with it.",
-        "caption": "Sensors time the spray to heat events, and evaporative cooling can lower local temperatures by several degrees."
+        "headline": "One app joins separate transport operators into a single trip with a single payment.",
+        "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
-        "Urban irrigation uses smart, sensor-controlled sprinkler and misting systems across parks, rooftops, roads and building facades. Modern systems integrate IoT, sensors and cloud platforms to monitor and manage irrigation in real time. They use weather data, temperature sensors and soil moisture monitors to optimize water application. Advanced systems can activate during heat events or before predicted rainfall in response to real-time conditions. The approach extends traditional agricultural irrigation techniques to city environments.",
-        "Irrigation cools surfaces through evaporative cooling, and road sprinklers lower the temperature of asphalt surfaces. On rooftops, irrigation creates cooler microclimates via vegetation that absorbs heat. Urban irrigation can reduce local temperatures by several degrees. This addresses the urban heat island effect, where cities are significantly warmer than their surroundings. Cities also face higher temperatures and more frequent, intense rainfall due to climate change. Irrigation suppresses dust, which improves air quality by reducing particulates. It also maintains vegetation that provides additional cooling and air quality benefits. Applications include supporting urban agriculture and green infrastructure.",
-        "Cities worldwide are deploying urban irrigation systems as part of climate adaptation strategies. As of October 2025, the technology was at TRL 7 and commercially deployed in various cities. Challenges include water availability and cost, water quality, waste and maintenance."
+        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
+        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
+        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1910-07-12",
-          "event": "US patent 964,464 (filed 1909, granted 1910) by W. A. Crawford-Frost describes a device that sprinkles water on a building roof to lower the building temperature by evaporation and reuses the runoff for lawn sprinkling. It is a design for an application. The patent shows no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US964464",
-            "title": "US964464A - House-cooling and lawn-sprinkling device"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1998",
-          "event": "PWRI researchers ran lysimeter experiments on water retention in porous pavement and showed that watering lowers paved surface temperature by latent heat.",
+          "level": 1,
+          "reached_on": "1996",
+          "event": "An 'intelligent information assistant' that integrates travel and tourism services is introduced at the ENTER conference. This is an early formulation of the integration idea. Single secondary source.",
           "confidence": "low",
           "source": {
-            "url": "https://studio.m-anage.com/ams/nov98/abstracts/77.htm",
-            "title": "14B.2: Cooling Effect of Watering on Paved Road and Retention in Porous Pavement"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1998",
-          "event": "Field test of road watering in Nagaoka City on about 500 m of the snow-melting pipe network, with a watered and an unwatered site compared.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://studio.m-anage.com/ams/nov98/abstracts/77.htm",
-            "title": "14B.2: Cooling Effect of Watering on Paved Road and Retention in Porous Pavement"
+            "url": "https://en.wikipedia.org/wiki/Mobility_as_a_service",
+            "title": "Mobility as a service"
           }
         },
         {
           "level": 7,
-          "reached_on": "2022",
-          "event": "SIMPaCT pilot of IoT sensor-driven smart irrigation for cooling and water savings at Bicentennial Park, Sydney Olympic Park, with the Park Authority and partners.",
+          "reached_on": "2015-05",
+          "event": "SMILE in Vienna, led by Wiener Stadtwerke and ÖBB with 16 mobility partners, presents results of its real-life user test of an integrated mobility app. The page gives May 2015 for the results, not for the trial start.",
+          "confidence": "low",
+          "source": {
+            "url": "https://smartcity.wien.gv.at/en/smile-2",
+            "title": "SMILE"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-10",
+          "event": "MaaS Global launches the Whim app in Helsinki. Subscribers pay a flat fee for unlimited transit, with points for taxi and car rental.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.uts.edu.au/case-studies/sydney-olympic-park-pilot-irrigation-system",
-            "title": "Sydney Olympic Park pilot irrigation system"
+            "url": "https://nyc.streetsblog.org/2016/12/02/beyond-car-ownership-how-finland-set-the-stage-for-mobility-as-service",
+            "title": "Beyond Car Ownership: How Finland Set the Stage for Mobility as a Service"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "year": 2023,
+          "statement": "As food delivery services increase in popularity, many related companies are expanding the offerings on their platforms.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-386"
+        },
+        {
+          "year": 2024,
+          "statement": "Superapps are emerging as a powerful force, amalgamating various transportation services into a singular mobile platform, and subtly changing the mobility landscape for governments, businesses, and consumers alike.",
           "verdict": null,
           "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "narrower"
+            "title": "Mobility Superapps",
+            "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-407"
+        },
+        {
+          "year": 2025,
+          "statement": "Mobility superapps are redefining urban transportation with their integration of ride-hailing, public transit, micromobility, and delivery services onto a single platform.",
+          "verdict": null,
+          "about": {
+            "title": "Mobility Superapps",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
         }
       ]
     },
@@ -6852,6 +7107,244 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
+        }
+      ]
+    },
+    "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
+      "level": 7,
+      "explainer": "digital-twin-mobility",
+      "explainer_text": {
+        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
+        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
+      },
+      "description": [
+        "Digital Twin Mobility constructs dynamic, virtual replicas of entire transportation networks, integrating real-time data from sensors, vehicles, and transit systems. This creates a continuously updated mirror of the physical environment, going beyond simple simulations. Advanced data fusion techniques combine information from IoT, cameras, and mobile devices to build a comprehensive digital representation. The system incorporates predictive algorithms and machine learning to anticipate traffic patterns, identify bottlenecks, and model incident impacts across the network.",
+        "This technology addresses the reactive nature of traditional traffic management by enabling proactive control. It allows transportation authorities to test interventions, such as infrastructure changes or signal timing adjustments, in the virtual environment before real-world implementation. This is crucial for managing complex, multimodal networks and integrating emerging services like ride-sharing and autonomous vehicles without disruption.",
+        "Early implementations in several cities have focused on corridor management and event planning. Transportation agencies are exploring its use for long-term planning, modeling demographic shifts and climate impacts. As computational power and data collection improve, digital twins are expected to move towards more autonomous, real-time optimization, fundamentally changing urban transportation planning and operations."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991-10",
+          "event": "Gelernter's book Mirror Worlds describes a constantly updated software model of a real institution such as a city, fed by live data streams. This is the first formulation of the digital-twin idea for cities.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kirkusreviews.com/book-reviews/david-gelernter/mirror-worlds/print",
+            "title": "Mirror Worlds (Kirkus review)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-05",
+          "event": "EU Opticities pilot in Lyon: Aimsun Online simulates about 1,400 km of roads on live field data and predicts the next hour. The pilot tests its integration into the city traffic control system. The article is dated 2017-05-26, and the trial was running by then.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.transportxtra.com/publications/transit/news/53572/real-time-traffic-management-for-grand-lyon",
+            "title": "Real-time traffic management for Grand Lyon"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021",
+          "event": "City of Wiesbaden DIGI-V: Aimsun Live traffic forecasting with Siemens Sitraffic Concert, used by traffic control room operators to compare response plans. Project started 2019 and deployed 2021, now under a maintenance contract.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.aimsun.com/uncategorized/wiesbaden-digi-v/",
+            "title": "Wiesbaden: DIGI-V"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        }
+      ]
+    },
+    "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
+      "level": 8,
+      "explainer": "digital-curb-management",
+      "explainer_text": {
+        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
+        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
+      },
+      "description": [
+        "Urban curb space is a highly contested resource, leading to congestion and safety issues due to competing demands from deliveries, ride-hailing, transit, and parking. Traditional static management methods are inadequate for the dynamic needs of modern cities, especially with the rise of e-commerce and ride-sharing. Digital curb management transforms this fixed asset into a flexible, data-driven resource optimized in real-time.",
+        "The technology integrates data from cameras, sensors, and vehicle GPS to create a real-time view of curb utilization. Computer vision and machine learning predict demand, enabling dynamic pricing and allocation. Users can reserve space via mobile apps, and digital displays replace static signage. Enforcement is streamlined through automated alerts.",
+        "Several cities are piloting these systems, showing reductions in dwell times and illegal parking. These platforms allow for flexible prioritization of curb access, such as for EV charging or commercial loading. As urban logistics evolve, digital curb management provides the adaptable infrastructure needed for emerging transport modes and integrated mobility ecosystems."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2012-09-21",
+          "event": "PARC filed a patent for just-in-time loading zone parking: a delivery driver books a curb space ahead of arrival, an occupancy sensor checks the space, and the space returns to short-term parking after the delivery.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US9213957",
+            "title": "US9213957B2 - Computer-implemented system and method for providing just-in-time loading zone parking"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-08",
+          "event": "DDOT ran a three-month curbFlow pilot in Washington, DC. Nine commercial loading zones replaced curb parking, and drivers reserved loading time online, on demand or in advance. DDOT reported a 64% drop in double parking.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.smartcitiesdive.com/news/curbflow-pilot-reduced-double-parking-in-dc-by-64/567268/",
+            "title": "curbFlow pilot reduced double parking in DC by 64%"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-04-06",
+          "event": "Populus won a Sourcewell cooperative Curb Management Contract, so agencies can buy its Curb Manager platform. The platform digitizes curb regulations, offers APIs to monitor curb activity, and provides analytics for dynamic management and digital permits.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.parking-mobility.org/news/populus-awarded-contract-through-sourcewell-to-support-smart-grant-recipients",
+            "title": "Populus Awarded Parking and Curbside Management Contract through Sourcewell to Support SMART Grant Recipients"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "U.S. cities are embracing “curb management” tech as e-commerce, food delivery, and rideshare services crowd building-front spaces.",
+          "verdict": "faded",
+          "about": {
+            "title": "Pricing the Curb",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-249"
+        }
+      ]
+    },
+    "tech:carbon-accounting-verification-layers-f5f4f8d1-cfda-498f-b0c7-e74fd78b8a22": {
+      "level": 7,
+      "explainer": "carbon-accounting-verification-layers",
+      "explainer_text": {
+        "headline": "Automated checks test carbon measurements for anomalies and double-counting before they reach a tamper-proof record.",
+        "caption": "Auditors can trace each tonne from issuance to retirement."
+      },
+      "description": [
+        "Measurement, reporting, and verification (MRV) stacks integrate ERP data, IoT sensors, drone imagery, and satellite feeds to validate carbon projects and corporate decarbonization claims. Secure data lakes log measurements with cryptographic signatures, while AI checks for anomalies and double-counting. Smart contracts or tamper-proof registries record the chain of custody for offsets, renewable energy certificates, and carbon removal credits, enabling auditors to trace each tonne from issuance to retirement.",
+        "Developers of reforestation, soil carbon, or industrial projects deploy sensor kits and edge devices that stream flux data. Fintech marketplaces integrate MRV APIs to vet credits before listing. Corporations link MRV layers with carbon accounting platforms to prove compliance with regulations like CSRD, SEC, or CBAM. Governments utilize this infrastructure for national greenhouse gas inventories, reducing manual compilation.",
+        "The technology is TRL 6, with data interoperability, privacy, and standardization remaining significant challenges. Initiatives like the Integrity Council for the Voluntary Carbon Market, Puro.earth, and Climate Action Data Trust are converging on digital MRV protocols. As regulations demand audit-ready evidence and buyers insist on high-quality credits, automated verification layers will be foundational to trustworthy carbon markets."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2020-12-08",
+          "event": "IOTA and ClimateCHECK launched a 14-month DigitalMRV pilot at a landfill gas capture site in Chile, with on-site sensors feeding a digital twin and IOTA Streams for cryptographic data security.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.iota.org/iota-and-climatecheck-launch-new-digitalmrv-solution-and-strategic-partnership-e3c4f55c8958/",
+            "title": "IOTA and ClimateCHECK launch new DigitalMRV solution and strategic partnership"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-11-29",
+          "event": "Gold Standard, ClimateCHECK and IOTA completed digital MRV pilots in Chile (Copiulemu landfill gas, Molina biodigester) using on-site sensors and blockchain. The work predates this release; the pilot report is dated March 2022.",
+          "confidence": "low",
+          "source": {
+            "url": "https://goldstandard.org/news/final-outputs-of-open-collaboration-released",
+            "title": "Final outputs of Open Collaboration released"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-11-05",
+          "event": "Isometric issued its first credits from automated data sharing: 291 credits to Charm Industrial under a CCP-approved protocol, with data flowing from Mangrove Systems' dMRV platform via Isometric's open API.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://isometric.com/writing-articles/isometric-issues-first-verified-carbon-removal-credits-powered-by-automated-data-sharing",
+            "title": "Isometric issues first verified carbon removal credits powered by automated data sharing"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Carbon verification ensures the accuracy and credibility of carbon credits, unlike carbon tracking, which focuses on measuring emissions.",
+          "verdict": null,
+          "about": {
+            "title": "Carbon Verification",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-356"
+        }
+      ]
+    },
+    "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749": {
+      "level": 8,
+      "explainer": "autonomous-public-transit",
+      "explainer_text": {
+        "headline": "Without a driver for each vehicle, a city can run smaller shuttles more often.",
+        "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
+      },
+      "description": [
+        "Autonomous public transit involves self-driving buses and shuttles that navigate urban routes using AI and sensor arrays. This technology aims to create more efficient transit networks by integrating autonomous driving capabilities with traditional mass transportation. Vehicles use LiDAR, radar, cameras, and GPS, coupled with AI and machine learning, to operate in urban settings, either on dedicated corridors or in mixed traffic.",
+        "The primary driver for this technology is the high operational cost of human drivers in conventional transit systems. By reducing or eliminating driver requirements, cities can potentially extend service hours, increase frequency, and offer more flexible first-mile/last-mile solutions. It also addresses driver shortages and can improve service reliability. Right-sizing vehicles for demand and integrating electric powertrains further enhance efficiency and sustainability.",
+        "Pilot programs and limited commercial deployments are active in controlled environments like university campuses and airport terminals. Challenges remain in regulatory approval, public acceptance, and navigating complex, unpredictable mixed-traffic scenarios in full urban deployments. A gradual rollout is expected, starting with geofenced routes and expanding as technology and regulations mature."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1997-08",
+          "event": "NAHSC Demo '97 on the I-15 HOV lanes near San Diego showed fully automated buses working on a real roadway segment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://staff.washington.edu/jbs/itrans/ahsdemo1.htm",
+            "title": "An Overview of Automated Highway Demonstration '97"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1999-02",
+          "event": "The Rivium ParkShuttle in Capelle aan den IJssel and Rotterdam began carrying daily passengers on a dedicated lane with automated driverless vehicles, run by Connexxion with FROG vehicles.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/ParkShuttle",
+            "title": "ParkShuttle"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-05",
+          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
+            "title": "First Autonomous Electric Vehicle Hits The Road"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Driving Bus reaches widespread global use around 2030",
+          "verdict": null,
+          "about": {
+            "title": "Self-Driving Bus",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-115"
         }
       ]
     },
@@ -7002,144 +7495,70 @@
         }
       ]
     },
-    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
-      "level": 9,
-      "explainer": "micromobility",
+    "tech:construction-digital-twins-327e53a3-4a61-41c6-b637-9b1a4f444863": {
+      "level": 7,
+      "explainer": "construction-digital-twins",
       "explainer_text": {
-        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
-        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+        "headline": "A digital twin is a model of the building site that changes as the site does.",
+        "caption": "Live data keeps the replica current, so when a delivery is late the team sees which later work moves and can replan."
       },
       "description": [
-        "Micromobility refers to compact, usually electrically assisted vehicles designed for short urban journeys, spanning docked and dockless shared e-scooters, e-bikes, and light electric cargo trikes. Connected fleet telematics and swappable batteries have turned micromobility into an established urban transit layer.",
-        "Cities deploy micromobility to cut short car trips, feed rail and bus corridors, and decarbonize urban parcel delivery. Adoption and safety rely heavily on dedicated street infrastructure, clear municipal permitting, and battery fire-safety standards."
+        "Dynamic virtual replicas of active construction sites, fed by sensors, drones, and project data, represent a significant shift in project management. Unlike static BIM models, these systems ingest live telemetry from drones, IoT sensors, worker trackers, and project management software to create data-rich, continuously updated replicas. Advanced platforms incorporate physics-based simulations to model structural loads, material curing, and equipment movement, enabling virtual testing of changes before on-site implementation.",
+        "These twins address industry challenges like cost overruns and schedule delays by providing a shared, real-time view of project status to all stakeholders. They enable proactive replanning by immediately calculating downstream impacts of disruptions, such as delayed material deliveries or weather-related rescheduling. Safety is also enhanced by identifying congestion zones, flagging hazards, and ensuring clear equipment paths.",
+        "Early deployments on large infrastructure and commercial projects show notable reductions in schedule variance and material waste, with some reporting double-digit percentage improvements in labor productivity. General contractors are increasingly including digital twin capabilities in bids for complex projects. As sensor costs decrease and connectivity improves, construction digital twins are poised to become standard practice for complex projects, driving the industry's digital transformation."
       ],
       "history": [
         {
-          "level": 6,
-          "reached_on": "1881-04-19",
-          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
+          "level": 2,
+          "reached_on": "2020-11-27",
+          "event": "Sacks and colleagues published the Digital Twin Construction concept: an information-system workflow with closed control loops for managing construction.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
-            "title": "Gustave Trouvé"
+            "url": "https://www.cambridge.org/core/journals/data-centric-engineering/article/construction-with-digital-twin-information-systems/C88A0AE68BBA09517D7534B9DBE24FEF",
+            "title": "Construction with digital twin information systems"
           }
         },
         {
           "level": 7,
-          "reached_on": "1965",
-          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
+          "reached_on": "2021-08",
+          "event": "Buildots, which overlays hardhat-camera 360-degree site captures on a BIM digital twin to track progress, was in commercial use. Build Group became its first US customer and used it on the M2 tower in San Francisco. The vendor had earlier projects in the Middle East, Asia and Europe.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
-            "title": "Bicycle-sharing system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993-11-01",
-          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
-          "confidence": "high",
-          "source": {
-            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
-            "title": "Yamaha Motor history: PAS"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2008",
-          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
-            "title": "Electric bicycle"
+            "url": "https://www.enr.com/articles/52262-build-group-sees-results-with-site-intelligence-app-buildots",
+            "title": "Build Group Sees Results With Site Intelligence App Buildots"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2023,
-          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
-          "verdict": "persisted",
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
           "about": {
-            "title": "Micromobility",
-            "relation": "same"
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
         },
         {
           "year": 2024,
-          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
+          "statement": "Digital models are not new to the built environment industry.",
           "verdict": null,
           "about": {
-            "title": "Micromobility",
-            "relation": "same"
+            "title": "Digital Twin Predictive Planning and Prevention Monitoring",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
-        }
-      ]
-    },
-    "tech:aerial-urban-gondola-73476efe-f349-4744-9739-7a5866566f2b": {
-      "level": 9,
-      "explainer": "aerial-urban-gondola",
-      "explainer_text": {
-        "headline": "Cabins move continuously along a cable, above the traffic that clogs the street.",
-        "caption": "The trip bypasses road congestion, giving a direct and often faster route."
-      },
-      "description": [
-        "Aerial urban gondolas, also known as cable cars or aerial trams, are cable-suspended transit systems that move passengers above street-level traffic. These systems consist of cabins suspended on cables anchored to towers, with stations for boarding. The cabins are typically electrically powered and move continuously along the cable, ensuring a steady flow and minimizing wait times. By utilizing underused airspace, gondolas bypass traffic congestion, offering a direct and often faster transit option.",
-        "These systems address the growing challenges of urban congestion and limited space for new road infrastructure. As of April 2025, cable cars have emerged as a viable alternative to traditional public transit, which frequently suffers from delays and overcrowding. Gondolas significantly reduce travel times, alleviate traffic congestion, and contribute to improved air quality by decreasing reliance on fossil-fuel vehicles, as noted in August 2025.",
-        "By January 2026, urban gondolas are increasingly integrated into existing public transport networks, providing crucial last-mile connectivity. They enhance accessibility, particularly in hilly urban environments, and serve as a compact, electric transit solution for dense city centers."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1616",
-          "event": "Fausto Veranzio's Machinae Novae (Venice, 1615/1616) illustrates a bi-cable passenger ropeway, the first recorded design of a passenger aerial lift.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Cable_transport",
-            "title": "Cable transport"
-          }
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-512"
         },
         {
-          "level": 6,
-          "reached_on": "1885",
-          "event": "Leonardo Torres Quevedo built his first aerial cableway prototype at Portolín (Molledo), about 40 m span, carrying one person in a suspended chair, with a pair of cows as traction. Sources differ on the date (1885 or 1887).",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Leonardo_Torres_Quevedo",
-            "title": "Leonardo Torres Quevedo"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1907-09-30",
-          "event": "The Mount Ulia aerial ropeway in San Sebastián, designed by Leonardo Torres Quevedo, opened to the public on 30 September 1907 and carried passengers until 1917.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Mount_Ulia",
-            "title": "Mount Ulia"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1976-05-17",
-          "event": "Roosevelt Island Tramway opened in New York City as a commuter transit link. The Swiss firm Von Roll supplied and erected it, and it became permanent.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Roosevelt_Island_Tramway",
-            "title": "Roosevelt Island Tramway"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2014-05-30",
-          "event": "Mi Teleférico in La Paz opened Phase One (Doppelmayr, turnkey). It joins Medellín's Metrocable (Poma, 2004) and other cities as routine urban gondola transit from several suppliers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Mi_Telef%C3%A9rico",
-            "title": "Mi Teleférico"
-          }
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
         }
       ]
     },
