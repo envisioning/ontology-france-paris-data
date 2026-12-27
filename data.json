@@ -5028,6 +5028,41 @@
         }
       ]
     },
+    "tech:geoengineering-governance-regimes-efa7bd04-3c2e-477c-8766-458df0e433a3": {
+      "level": 2,
+      "explainer": "geoengineering-governance-regimes",
+      "explainer_text": {
+        "headline": "Governance regimes aim to put a shared decision between one actor and a sky that all nations share.",
+        "caption": "The goal is to stop any one actor from altering global climate patterns alone, though comprehensive global rules do not exist yet."
+      },
+      "description": [
+        "Geoengineering Governance Regimes are nascent multilateral structures addressing the profound challenges of deliberately manipulating Earth's climate. These regimes aim to create clear decision-making processes, liability frameworks, and monitoring requirements for climate intervention technologies, particularly solar radiation management and carbon dioxide removal. The core challenge is the transboundary nature of these interventions, where actions in one region can have global climate impacts, potentially leading to international conflict without consensus.",
+        "These governance frameworks operate through treaty mechanisms, international protocols, and coordinating bodies. They define authority for deployment, circumstances for use, and cross-border monitoring. Key provisions include transparent research protocols, mandatory impact assessments, liability for unintended consequences, and procedures for managing \"termination shock.\" The fundamental goal is to prevent unilateral deployment that could alter global climate patterns without international agreement, balancing urgent climate action with the risks of poorly coordinated planetary-scale interventions.",
+        "While comprehensive global governance is aspirational, foundational elements are emerging. The UN Environment Programme and scientific advisory groups are developing research governance principles. Some regional bodies have implemented moratoria, and research consortia adopt voluntary codes of conduct. The trajectory will likely accelerate as climate impacts intensify, but effective governance requires balancing urgency with risk, ensuring inclusive and transparent processes for decisions affecting all nations and future generations."
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "New technologies promise to stabilize climate change, but they could damage international relations.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Geoengineering Policy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-314"
+        },
+        {
+          "year": 2023,
+          "statement": "Geoengineering Policy",
+          "verdict": "faded",
+          "about": {
+            "title": "Geoengineering Policy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-516"
+        }
+      ]
+    },
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
@@ -5351,6 +5386,41 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
+    "tech:behavioral-digital-twins-2313459b-e911-4f62-9f8b-3b5ae8390c3b": {
+      "level": 3,
+      "explainer": "behavioral-digital-twins",
+      "explainer_text": {
+        "headline": "A behavioral twin learns from live data, then tries a change on virtual people first.",
+        "caption": "Planners can explore how routines might shift before they commit significant resources."
+      },
+      "description": [
+        "Behavioral Digital Twins are sophisticated models that simulate individual or group behavior patterns using real-time data streams. They integrate data analytics, machine learning, and simulation to create evolving virtual representations of how people act, interact, and move. Unlike static demographic models, these systems continuously ingest behavioral data from various sources, such as location traces, social media, and transit usage, to capture nuanced routines, preferences, and social dynamics. Advanced algorithms identify patterns in human activity, translating raw data into predictive models that can simulate responses to environmental or situational changes.",
+        "The primary value lies in predicting the impact of interventions before significant resource commitment. This enables urban planners, policymakers, and service designers to test scenarios virtually, evaluating potential outcomes of changes to transit, public spaces, or cultural events. This is particularly useful for culture-aware service design, ensuring solutions align with specific community norms and routines. Early implementations are seen in smart city initiatives and corporate labs, exploring applications from retail optimization to public health interventions.",
+        "As privacy concerns grow, federated learning and differential privacy are becoming crucial for data handling. Future integration with AR and generative AI could enhance human-centered design. However, ethical considerations regarding consent, representation, and bias mitigation remain significant challenges."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2008-06",
+          "event": "González, Hidalgo and Barabási report from 100,000 mobile-phone users that individual human trajectories are highly regular and return to a few places, a basic principle for modelling individual movement behavior.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/0806.1256",
+            "title": "Understanding individual human mobility patterns"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2009-04",
+          "event": "Eagle and Pentland build per-person behavior models (eigenbehaviors) from 9 months of phone data of 100 people. They predict the rest of a day's behavior with 79% accuracy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dspace.mit.edu/handle/1721.1/49446",
+            "title": "Eigenbehaviors: Identifying Structure in Routine"
+          }
         }
       ]
     },
@@ -6350,6 +6420,63 @@
         }
       ]
     },
+    "tech:climate-adaptation-infrastructure-84b77af2-4b66-489b-8798-24d770fd998f": {
+      "level": 6,
+      "explainer": "climate-adaptation-infrastructure",
+      "explainer_text": {
+        "headline": "Permeable concrete lets rain pass through the pavement instead of holding it on top.",
+        "caption": "It is one of the materials that help infrastructure cope with shifting rainfall and extreme weather."
+      },
+      "description": [
+        "This infrastructure is engineered to accommodate dynamic and unpredictable shifts in temperature, precipitation, sea levels, and extreme weather. It incorporates flexibility and redundancy, such as adaptable coastal defenses, drought-resistant agricultural systems, and resilient energy grids with distributed generation. Advanced materials like permeable concrete and corrosion-resistant alloys, informed by climate modeling and sensor networks, are crucial for longevity and responsiveness.",
+        "The strategic imperative arises from environmental disruption threatening state capacity and stability. Coastal cities, agricultural regions, and energy systems face risks from sea-level rise, water scarcity, and extreme temperatures. Adaptive infrastructure maintains territorial integrity, economic productivity, and avoids climate-driven displacement, reducing reliance on costly disaster recovery.",
+        "Deployment varies across areas such as coastal adaptation (for example in the Netherlands) and water management. Agricultural resilience and grid hardening are also advancing. Integration into planning is becoming standard, with multilateral banks conditioning financing on resilience. As climate impacts intensify, adaptive infrastructure is essential for national security and economic competitiveness."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1990-11",
+          "event": "IPCC Response Strategies Working Group report formulates coastal adaptation options: protection with hard structures (sea walls, dikes), accommodation and retreat, and urges design for sea level rise.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://papers.risingsea.net/IPCC-1990-Strategies-for-Adaption-to-Sea-Level-Rise.html",
+            "title": "IPCC 1990 Strategies for Adaption to Sea Level Rise"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1998",
+          "event": "Boston's Deer Island Wastewater Treatment Plant completes its 1989-1998 redesign and construction, with key portions raised 1.9 feet to allow for sea level rise.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://eri.iu.edu/erit/case-studies/boston-raises-wastewater-facility-avoid-inundation.html",
+            "title": "Boston Raises Wastewater Facility to Avoid Inundation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
+        }
+      ]
+    },
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
@@ -6636,6 +6763,82 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
+        }
+      ]
+    },
+    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
+      "level": 9,
+      "explainer": "micromobility",
+      "explainer_text": {
+        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
+        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+      },
+      "description": [
+        "Micromobility refers to compact, usually electrically assisted vehicles designed for short urban journeys, spanning docked and dockless shared e-scooters, e-bikes, and light electric cargo trikes. Connected fleet telematics and swappable batteries have turned micromobility into an established urban transit layer.",
+        "Cities deploy micromobility to cut short car trips, feed rail and bus corridors, and decarbonize urban parcel delivery. Adoption and safety rely heavily on dedicated street infrastructure, clear municipal permitting, and battery fire-safety standards."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1881-04-19",
+          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
+            "title": "Gustave Trouvé"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1965",
+          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
+            "title": "Bicycle-sharing system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993-11-01",
+          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
+          "confidence": "high",
+          "source": {
+            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
+            "title": "Yamaha Motor history: PAS"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2008",
+          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
+            "title": "Electric bicycle"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
+        },
+        {
+          "year": 2024,
+          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
+          "verdict": null,
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
         }
       ]
     },
@@ -7351,152 +7554,6 @@
         }
       ]
     },
-    "tech:geoengineering-governance-regimes-efa7bd04-3c2e-477c-8766-458df0e433a3": {
-      "level": 2,
-      "explainer": "geoengineering-governance-regimes",
-      "explainer_text": {
-        "headline": "Governance regimes aim to put a shared decision between one actor and a sky that all nations share.",
-        "caption": "The goal is to stop any one actor from altering global climate patterns alone, though comprehensive global rules do not exist yet."
-      },
-      "description": [
-        "Geoengineering Governance Regimes are nascent multilateral structures addressing the profound challenges of deliberately manipulating Earth's climate. These regimes aim to create clear decision-making processes, liability frameworks, and monitoring requirements for climate intervention technologies, particularly solar radiation management and carbon dioxide removal. The core challenge is the transboundary nature of these interventions, where actions in one region can have global climate impacts, potentially leading to international conflict without consensus.",
-        "These governance frameworks operate through treaty mechanisms, international protocols, and coordinating bodies. They define authority for deployment, circumstances for use, and cross-border monitoring. Key provisions include transparent research protocols, mandatory impact assessments, liability for unintended consequences, and procedures for managing \"termination shock.\" The fundamental goal is to prevent unilateral deployment that could alter global climate patterns without international agreement, balancing urgent climate action with the risks of poorly coordinated planetary-scale interventions.",
-        "While comprehensive global governance is aspirational, foundational elements are emerging. The UN Environment Programme and scientific advisory groups are developing research governance principles. Some regional bodies have implemented moratoria, and research consortia adopt voluntary codes of conduct. The trajectory will likely accelerate as climate impacts intensify, but effective governance requires balancing urgency with risk, ensuring inclusive and transparent processes for decisions affecting all nations and future generations."
-      ],
-      "forecasts": [
-        {
-          "year": 2022,
-          "statement": "New technologies promise to stabilize climate change, but they could damage international relations.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Geoengineering Policy",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-314"
-        },
-        {
-          "year": 2023,
-          "statement": "Geoengineering Policy",
-          "verdict": "faded",
-          "about": {
-            "title": "Geoengineering Policy",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-516"
-        }
-      ]
-    },
-    "tech:behavioral-digital-twins-2313459b-e911-4f62-9f8b-3b5ae8390c3b": {
-      "level": 3,
-      "explainer": "behavioral-digital-twins",
-      "explainer_text": {
-        "headline": "A behavioral twin learns from live data, then tries a change on virtual people first.",
-        "caption": "Planners can explore how routines might shift before they commit significant resources."
-      },
-      "description": [
-        "Behavioral Digital Twins are sophisticated models that simulate individual or group behavior patterns using real-time data streams. They integrate data analytics, machine learning, and simulation to create evolving virtual representations of how people act, interact, and move. Unlike static demographic models, these systems continuously ingest behavioral data from various sources, such as location traces, social media, and transit usage, to capture nuanced routines, preferences, and social dynamics. Advanced algorithms identify patterns in human activity, translating raw data into predictive models that can simulate responses to environmental or situational changes.",
-        "The primary value lies in predicting the impact of interventions before significant resource commitment. This enables urban planners, policymakers, and service designers to test scenarios virtually, evaluating potential outcomes of changes to transit, public spaces, or cultural events. This is particularly useful for culture-aware service design, ensuring solutions align with specific community norms and routines. Early implementations are seen in smart city initiatives and corporate labs, exploring applications from retail optimization to public health interventions.",
-        "As privacy concerns grow, federated learning and differential privacy are becoming crucial for data handling. Future integration with AR and generative AI could enhance human-centered design. However, ethical considerations regarding consent, representation, and bias mitigation remain significant challenges."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2008-06",
-          "event": "González, Hidalgo and Barabási report from 100,000 mobile-phone users that individual human trajectories are highly regular and return to a few places, a basic principle for modelling individual movement behavior.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/0806.1256",
-            "title": "Understanding individual human mobility patterns"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2009-04",
-          "event": "Eagle and Pentland build per-person behavior models (eigenbehaviors) from 9 months of phone data of 100 people. They predict the rest of a day's behavior with 79% accuracy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://dspace.mit.edu/handle/1721.1/49446",
-            "title": "Eigenbehaviors: Identifying Structure in Routine"
-          }
-        }
-      ]
-    },
-    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
-      "level": 9,
-      "explainer": "micromobility",
-      "explainer_text": {
-        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
-        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
-      },
-      "description": [
-        "Micromobility refers to compact, usually electrically assisted vehicles designed for short urban journeys, spanning docked and dockless shared e-scooters, e-bikes, and light electric cargo trikes. Connected fleet telematics and swappable batteries have turned micromobility into an established urban transit layer.",
-        "Cities deploy micromobility to cut short car trips, feed rail and bus corridors, and decarbonize urban parcel delivery. Adoption and safety rely heavily on dedicated street infrastructure, clear municipal permitting, and battery fire-safety standards."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1881-04-19",
-          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
-            "title": "Gustave Trouvé"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1965",
-          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
-            "title": "Bicycle-sharing system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993-11-01",
-          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
-          "confidence": "high",
-          "source": {
-            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
-            "title": "Yamaha Motor history: PAS"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2008",
-          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
-            "title": "Electric bicycle"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Micromobility",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
-        },
-        {
-          "year": 2024,
-          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
-          "verdict": null,
-          "about": {
-            "title": "Micromobility",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
-        }
-      ]
-    },
     "tech:aerial-urban-gondola-73476efe-f349-4744-9739-7a5866566f2b": {
       "level": 9,
       "explainer": "aerial-urban-gondola",
@@ -7559,63 +7616,6 @@
             "url": "https://en.wikipedia.org/wiki/Mi_Telef%C3%A9rico",
             "title": "Mi Teleférico"
           }
-        }
-      ]
-    },
-    "tech:climate-adaptation-infrastructure-84b77af2-4b66-489b-8798-24d770fd998f": {
-      "level": 6,
-      "explainer": "climate-adaptation-infrastructure",
-      "explainer_text": {
-        "headline": "Permeable concrete lets rain pass through the pavement instead of holding it on top.",
-        "caption": "It is one of the materials that help infrastructure cope with shifting rainfall and extreme weather."
-      },
-      "description": [
-        "This infrastructure is engineered to accommodate dynamic and unpredictable shifts in temperature, precipitation, sea levels, and extreme weather. It incorporates flexibility and redundancy, such as adaptable coastal defenses, drought-resistant agricultural systems, and resilient energy grids with distributed generation. Advanced materials like permeable concrete and corrosion-resistant alloys, informed by climate modeling and sensor networks, are crucial for longevity and responsiveness.",
-        "The strategic imperative arises from environmental disruption threatening state capacity and stability. Coastal cities, agricultural regions, and energy systems face risks from sea-level rise, water scarcity, and extreme temperatures. Adaptive infrastructure maintains territorial integrity, economic productivity, and avoids climate-driven displacement, reducing reliance on costly disaster recovery.",
-        "Deployment varies across areas such as coastal adaptation (for example in the Netherlands) and water management. Agricultural resilience and grid hardening are also advancing. Integration into planning is becoming standard, with multilateral banks conditioning financing on resilience. As climate impacts intensify, adaptive infrastructure is essential for national security and economic competitiveness."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1990-11",
-          "event": "IPCC Response Strategies Working Group report formulates coastal adaptation options: protection with hard structures (sea walls, dikes), accommodation and retreat, and urges design for sea level rise.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://papers.risingsea.net/IPCC-1990-Strategies-for-Adaption-to-Sea-Level-Rise.html",
-            "title": "IPCC 1990 Strategies for Adaption to Sea Level Rise"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1998",
-          "event": "Boston's Deer Island Wastewater Treatment Plant completes its 1989-1998 redesign and construction, with key portions raised 1.9 feet to allow for sea level rise.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://eri.iu.edu/erit/case-studies/boston-raises-wastewater-facility-avoid-inundation.html",
-            "title": "Boston Raises Wastewater Facility to Avoid Inundation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
         }
       ]
     }
