@@ -1,7 +1,7 @@
 {
   "slug": "france-paris",
   "repo_dir": "",
-  "registry_count": 2016,
+  "registry_count": 2134,
   "org": {
     "id": "org:france-paris",
     "name": "City of Paris (Ville de Paris)",
@@ -1362,7 +1362,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2010-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1374,7 +1374,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2011-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1386,7 +1386,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2012-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1398,7 +1398,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2013-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1410,7 +1410,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2014-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1422,7 +1422,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2015-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1434,7 +1434,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2016-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1446,7 +1446,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2017-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1458,7 +1458,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2018-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1470,7 +1470,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2019-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1482,7 +1482,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2020-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1494,7 +1494,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2021-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1506,7 +1506,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2022-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1518,7 +1518,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2023-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1530,7 +1530,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2024-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1542,7 +1542,7 @@
       "unit": "residents",
       "node_id": "par-cust-residents",
       "as_of": "2025-01-01",
-      "source": "https://www.insee.fr/en/statistiques/serie/001760155",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001760155",
       "visibility": "public"
     },
     {
@@ -1554,7 +1554,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2010-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1566,7 +1566,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2011-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1578,7 +1578,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2012-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1590,7 +1590,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2013-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1602,7 +1602,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2014-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1614,7 +1614,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2015-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1626,7 +1626,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2016-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1638,7 +1638,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2017-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1650,7 +1650,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2018-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1662,7 +1662,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2019-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1674,7 +1674,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2020-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1686,7 +1686,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2021-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1698,7 +1698,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2022-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1710,7 +1710,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2023-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1722,7 +1722,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2024-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1734,7 +1734,7 @@
       "unit": "million nights",
       "node_id": "par-cust-visitors",
       "as_of": "2025-12-31",
-      "source": "https://www.insee.fr/en/statistiques/serie/010607170",
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/010607170",
       "visibility": "public"
     },
     {
@@ -1746,8 +1746,9 @@
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2014-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/sites/default/files/documents/note90_logement_social_2015.pdf",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
@@ -1758,8 +1759,9 @@
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2015-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/fr/nos-travaux/chiffres-logement-social-paris-2015-edition-2016",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
@@ -1770,8 +1772,9 @@
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2017-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/sites/default/files/documents/publication/etudes/note_146_chiffres_log_social_2017.pdf",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
@@ -1782,8 +1785,9 @@
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2018-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/chiffres-logement-social-paris-2018-edition-2019",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
@@ -1794,8 +1798,9 @@
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2019-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/sites/default/files/4p192_chiffres_logement_social_paris_2019.pdf",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
@@ -1806,8 +1811,9 @@
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2020-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/chiffres-logement-social-paris-2020-edition-2021",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
@@ -1818,32 +1824,35 @@
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2021-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/chiffres-logement-social-paris-2021-edition-2022",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
       "label": "SRU social housing share of primary residences",
       "group": "Social housing share in Paris (SRU) per year",
-      "value": 22.8,
+      "value": 23.3,
       "status": "actual",
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2022-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/chiffres-logement-social-paris-2022-edition-2023",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
       "label": "SRU social housing share of primary residences",
       "group": "Social housing share in Paris (SRU) per year",
-      "value": 23,
+      "value": 23.7,
       "status": "actual",
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2023-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/sites/default/files/4p253_chiffres_logement_social_paris_2023.pdf",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
@@ -1854,8 +1863,9 @@
       "unit": "%",
       "node_id": "par-off-social-housing",
       "as_of": "2024-01-01",
-      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "source": "https://www.apur.org/fr/logement-hebergement/parc-social/chiffres-logement-social-paris-2024-edition-2025",
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "social_housing_share_pct",
@@ -1867,7 +1877,8 @@
       "node_id": "par-off-social-housing",
       "as_of": "2025-01-01",
       "source": "https://www.apur.org/fr/logement-hebergement/parc-social/derniers-chiffres-logement-social-paris",
-      "visibility": "public"
+      "visibility": "public",
+      "note": "Official SRU rate at 1 January (Apur). From 2024 the count of main residences uses a new method."
     },
     {
       "metric": "budget_2027_total",
@@ -1889,18 +1900,20 @@
       "node_id": "par-off-social-housing",
       "as_of": "2026-12-15",
       "source": "https://batinfo.com/en/actuality/Paris-adopts-its-2027-budget-with-nearly-%E2%82%AC700-million-for-housing-and-uncertainty-over-property-tax_38332",
-      "visibility": "public"
+      "visibility": "public",
+      "note": "The page says nearly 700 million euros to produce and renovate housing"
     },
     {
       "metric": "municipal_debt_2025",
-      "label": "City of Paris direct municipal debt",
+      "label": "City of Paris debt outstanding",
       "value": 9.4,
       "status": "actual",
       "unit": "B EUR",
       "node_id": "par-cap-fiscal-debt",
       "as_of": "2025-12-31",
-      "source": "https://www.paris.fr/pages/le-budget-de-la-ville-de-paris-2323",
-      "visibility": "public"
+      "source": "https://cdn.paris.fr/paris/2026/07/01/ca-2025-rapport-financier_-gk9Q.pdf",
+      "visibility": "public",
+      "note": "Total debt outstanding at 31 December, 9,377.8 M EUR in the 2025 administrative account"
     },
     {
       "metric": "navigo_monthly_fare",
@@ -1947,7 +1960,7 @@
       "visibility": "public"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 5600,
@@ -1955,11 +1968,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2015-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 3000,
@@ -1967,11 +1981,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2016-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 4800,
@@ -1979,11 +1994,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2017-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 3800,
@@ -1991,11 +2007,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2018-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 2800,
@@ -2003,11 +2020,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2019-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 1800,
@@ -2015,11 +2033,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2020-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 3700,
@@ -2027,11 +2046,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2021-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 2200,
@@ -2039,11 +2059,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2022-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 1600,
@@ -2051,11 +2072,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2023-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 1700,
@@ -2063,11 +2085,12 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2024-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     },
     {
-      "metric": "new_homes_completed",
+      "metric": "new_housing_starts",
       "label": "New housing starts (logements commencés)",
       "group": "New housing starts in Paris per year",
       "value": 2600,
@@ -2075,8 +2098,9 @@
       "unit": "homes",
       "node_id": "par-off-social-housing",
       "as_of": "2025-12-31",
-      "source": "https://www.insee.fr/fr/statistiques/serie/001761889",
-      "visibility": "public"
+      "source": "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/001761889",
+      "visibility": "public",
+      "note": "INSEE: dwellings started in Paris, 12-month total to December, estimated at the date of the start"
     }
   ],
   "challenges": [
@@ -2209,94 +2233,6 @@
   ],
   "technologies": [
     {
-      "tech_id": "tech:aerial-urban-gondola-73476efe-f349-4744-9739-7a5866566f2b",
-      "relevance": "medium",
-      "discovery_hop": "direct",
-      "org_context": "Connects suburban corridors across highway and rail barriers via Île-de-France Mobilités' Câble C1 urban cable car integrated with Metro Line 8.",
-      "status": "active",
-      "posture": "invest",
-      "owner_node_id": "par-res-dvd",
-      "overlaps": [
-        {
-          "node_id": "par-player-idfm-ratp",
-          "kind": "augments"
-        },
-        {
-          "node_id": "par-cap-mobility-orch",
-          "kind": "augments"
-        }
-      ],
-      "last_scanned_at": null,
-      "canonical_title": "Aerial Urban Gondola",
-      "canonical_summary": "Cable-suspended transit systems moving passengers above street-level traffic",
-      "collection_label": "Hardware",
-      "metric1": 9,
-      "adjacent_neighbors": [
-        {
-          "tech_id": "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147",
-          "title": "Micromobility",
-          "summary": "Small electric vehicles for urban trips and last-mile delivery, addressing congestion and pollution",
-          "score": 0.666552
-        },
-        {
-          "tech_id": "tech:active-monitoring-drone-be61cb89-d920-4799-9ebd-f0ce927d0a03",
-          "title": "Active Monitoring Drone",
-          "summary": "Autonomous drones collecting real-time urban infrastructure, traffic, and environmental data",
-          "score": 0.67235
-        },
-        {
-          "tech_id": "tech:urban-agriculture-f44ab1a1-c2c0-42ba-93d4-e3bbd4570bf4",
-          "title": "Urban Agriculture",
-          "summary": "Growing food in cities via vertical farms, rooftop gardens, and hydroponics for local food security",
-          "score": 0.654545
-        }
-      ]
-    },
-    {
-      "tech_id": "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749",
-      "relevance": "high",
-      "discovery_hop": "adjacent_2hop",
-      "org_context": "Powers driverless automatic train control on Grand Paris Express Lines 15, 16, 17 and 18 connecting Paris with inner and outer suburbs.",
-      "status": "active",
-      "posture": "observe",
-      "owner_node_id": "par-res-dvd",
-      "overlaps": [
-        {
-          "node_id": "par-player-idfm-ratp",
-          "kind": "augments"
-        },
-        {
-          "node_id": "par-cust-commuters-biz",
-          "kind": "augments"
-        }
-      ],
-      "last_scanned_at": null,
-      "canonical_title": "Autonomous Public Transit",
-      "canonical_summary": "Self-driving buses and shuttles navigating urban routes with AI and sensors",
-      "collection_label": null,
-      "metric1": 8,
-      "adjacent_neighbors": [
-        {
-          "tech_id": "tech:demand-responsive-transit-drt-a4423a87-32b8-4d36-9a22-7f21844f69dd",
-          "title": "Demand-Responsive Transit (DRT)",
-          "summary": "Flexible public transit adjusting routes and schedules based on real-time passenger requests",
-          "score": 0.732504
-        },
-        {
-          "tech_id": "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8",
-          "title": "Digital Curb Management",
-          "summary": "AI platforms dynamically allocate urban curb space for deliveries, transit, and ride-hailing",
-          "score": 0.705541
-        },
-        {
-          "tech_id": "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f",
-          "title": "Digital Twin Mobility",
-          "summary": "Virtual replicas of transport networks using real-time data for proactive management",
-          "score": 0.71908
-        }
-      ]
-    },
-    {
       "tech_id": "tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85",
       "relevance": "high",
       "discovery_hop": "direct",
@@ -2427,6 +2363,31 @@
           "score": 0.672729
         }
       ]
+    },
+    {
+      "tech_id": "tech:daytime-radiative-cooling-surfaces-e3bb0516-e758-5090-a53f-77d7eb965ffe",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Metal roofs trap heat in top-floor flats, and a surface that sends heat to the sky lowers it without using power.",
+      "status": "active",
+      "posture": "pilot",
+      "owner_node_id": "par-cap-climate-resilience",
+      "overlaps": [
+        {
+          "node_id": "par-ctx-climate-olympic",
+          "kind": "augments"
+        },
+        {
+          "node_id": "par-res-paris-habitat",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Daytime Radiative Cooling Surfaces",
+      "canonical_summary": "Coatings and films that reflect sunlight and shed heat to the sky, cooling below air temperature",
+      "collection_label": null,
+      "metric1": 8,
+      "adjacent_neighbors": []
     },
     {
       "tech_id": "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8",
@@ -2564,7 +2525,7 @@
       "tech_id": "tech:grid-digital-twins-0cf34342-77f4-462f-808b-a3ce9cf11d2c",
       "relevance": "medium",
       "discovery_hop": "adjacent_2hop",
-      "org_context": "Models urban electricity, district cooling and building electrification loads during summer heat peaks and data-center growth.",
+      "org_context": "A grid twin could test how the Fraicheur de Paris cooling pipes and their power supply would cope with 50 degree heat. That could inform where the city protects vulnerable residents first.",
       "status": "active",
       "posture": "observe",
       "owner_node_id": "par-res-dtec",
@@ -2603,6 +2564,31 @@
           "score": 0.691706
         }
       ]
+    },
+    {
+      "tech_id": "tech:low-carbon-cement-b3cd19f2-cafb-45b5-8576-a1d4dc420401",
+      "relevance": "medium",
+      "discovery_hop": "direct",
+      "org_context": "The city buys and renovates a great deal of housing, so asking for low-carbon cement in tenders cuts emissions that no heating upgrade reaches.",
+      "status": "active",
+      "posture": "pilot",
+      "owner_node_id": "par-res-dtec",
+      "overlaps": [
+        {
+          "node_id": "par-off-plan-climat",
+          "kind": "augments"
+        },
+        {
+          "node_id": "par-off-social-housing",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Low-Carbon Cement",
+      "canonical_summary": "Cement recipes and processes that release less carbon dioxide than ordinary Portland cement",
+      "collection_label": "Hardware",
+      "metric1": 9,
+      "adjacent_neighbors": []
     },
     {
       "tech_id": "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147",
@@ -3093,9 +3079,7 @@
       "title": "Grand Paris Express revises opening timetable for Lines 15, 16, 17 and 18",
       "summary": "Following technical delays on automated train control, Grand Paris Express openings shifted to early 2027 for Line 18, autumn 2027 for Line 15 South and 2028 for Lines 16 and 17.",
       "observed_at": "2026-04-20",
-      "tech_ids": [
-        "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749"
-      ],
+      "tech_ids": [],
       "target_node_ids": [
         "par-player-idfm-ratp",
         "par-cust-commuters-biz",
@@ -3570,9 +3554,9 @@
     },
     {
       "id": "sig-20261130-sp-france-negative-outlook",
-      "title": "S&P lowers France's sovereign credit outlook to negative, capping Paris's outlook",
-      "summary": "S&P Global Ratings lowered France's sovereign outlook to negative amid public debt near 119% of GDP and a 5.4% projected 2026 deficit, directly triggering a negative outlook on the City of Paris.",
-      "observed_at": "2026-11-30",
+      "title": "S&P lowers France's sovereign credit outlook to negative",
+      "summary": "S&P Global Ratings lowered France's sovereign outlook to negative amid public debt near 119% of GDP and a 5.4% projected 2026 deficit.",
+      "observed_at": "2026-11-27",
       "tech_ids": [
         "tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85"
       ],
@@ -3601,8 +3585,8 @@
     {
       "id": "sig-20261203-hello-paris-poursuit-les-essais-du-cdg-express-a",
       "pocket": "events",
-      "title": "Hello Paris poursuit les essais du CDG Express avant son lancement du 28 mars 2027",
-      "summary": "L'exploitant Hello Paris va tester les trains sur l'infrastructure dédiée après la fin des essais sur les voies du RER. Le service doit proposer 152 trains directs par jour, à 25 € l'aller simple, avec des tarifs réduits pour les détenteurs du Navigo.",
+      "title": "Hello Paris continues CDG Express tests before the launch on 28 March 2027",
+      "summary": "The operator Hello Paris will test the trains on the dedicated track after the tests on the RER tracks end. The service is to offer 152 direct trains a day at €25 one way, with reduced fares for Navigo holders.",
       "observed_at": "2026-12-03",
       "tech_ids": [],
       "target_node_ids": [
@@ -3689,12 +3673,10 @@
     {
       "id": "sig-20261209-le-de-france-mobilit-s-la-ligne-18-du-grand-par",
       "pocket": "tech",
-      "title": "Île-de-France Mobilités: la ligne 18 du Grand Paris Express n'ouvrira pas avant 2027",
-      "summary": "La présidente d'IDFM a jugé l'ouverture en décembre très compromise. Les deux mois d'essais sans voyageurs n'avaient pas commencé, et les étudiants ne pourraient pas emprunter la ligne avant février 2027.",
+      "title": "Île-de-France Mobilités: Line 18 of the Grand Paris Express will not open before 2027",
+      "summary": "The president of IDFM called the December opening very doubtful. The two months of tests without passengers had not started, and students could not use the line before February 2027.",
       "observed_at": "2026-12-09",
-      "tech_ids": [
-        "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749"
-      ],
+      "tech_ids": [],
       "target_node_ids": [
         "par-player-idfm-ratp",
         "par-cust-commuters-biz"
@@ -4040,7 +4022,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-27T05:05:26.081Z",
+  "built_at": "2026-12-30T23:06:52.552Z",
   "implications": [
     {
       "id": "imp-001-idfm-navigo-90-80",
@@ -4141,7 +4123,6 @@
     {
       "id": "imp-007-gpe-revised-timetable",
       "signal_id": "sig-20260420-gpe-revised-timetable",
-      "tech_id": "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749",
       "challenge_id": "chg-005",
       "target_node_ids": [
         "par-player-idfm-ratp",
@@ -4395,8 +4376,8 @@
         "par-player-french-state"
       ],
       "direction": "threat",
-      "impact_summary": "A negative sovereign outlook raises borrowing-cost sensitivity for Paris's 9.4 billion euro debt stock and tightens state fiscal transfers.",
-      "belief_delta": "Previously viewed Paris bond spreads as largely insulated by strong tax revenues; S&P cutting France to a negative outlook caps Paris credit outlook and raises refinancing sensitivity on its 9.4B-euro debt.",
+      "impact_summary": "France's negative sovereign outlook could make Paris's 9.4 billion euro debt more sensitive to borrowing costs when the City refinances it.",
+      "belief_delta": "Previously viewed Paris bond spreads as largely insulated by strong tax revenues; S&P moving France to a negative outlook may raise refinancing sensitivity on the City's 9.4B-euro debt.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4498,15 +4479,15 @@
         "par-player-idfm-ratp"
       ],
       "direction": "operational_shift",
-      "impact_summary": "À partir du 28 mars 2027, une liaison directe de 20 minutes entre Roissy et la gare de l'Est s'ajoute au RER et aux bus pour les visiteurs et les voyageurs franciliens.",
+      "impact_summary": "From 28 March 2027, a direct 20-minute train between Roissy and Gare de l'Est joins the RER and the buses for visitors and for people who travel in the Paris region.",
       "changes": [
         {
           "node_id": "par-cust-visitors",
-          "change": "Les arrivants à Roissy peuvent choisir un train direct à 25 € l'aller simple."
+          "change": "People who arrive at Roissy can choose a direct train at €25 one way."
         },
         {
           "node_id": "par-cust-commuters-biz",
-          "change": "Les détenteurs du Navigo bénéficient de tarifs réduits sur le CDG Express."
+          "change": "Navigo holders get reduced fares on the CDG Express."
         }
       ],
       "time_horizon": "0-12m",
@@ -4516,22 +4497,21 @@
     {
       "id": "imp-20261209-le-de-france-mobilit-s-la-ligne-18-du-grand-par",
       "signal_id": "sig-20261209-le-de-france-mobilit-s-la-ligne-18-du-grand-par",
-      "tech_id": "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749",
       "challenge_id": "chg-005",
       "target_node_ids": [
         "par-player-idfm-ratp",
         "par-cust-commuters-biz"
       ],
       "direction": "operational_shift",
-      "impact_summary": "L'ouverture de la ligne 18 glisse au plus tt à février 2027, ce qui repousse un maillon du Grand Paris Express avec lequel les liaisons de banlieue à banlieue devaient être alignées.",
+      "impact_summary": "Line 18 now opens in February 2027 at the earliest. That delays a part of the Grand Paris Express that suburb-to-suburb links were meant to align with.",
       "changes": [
         {
           "node_id": "par-player-idfm-ratp",
-          "change": "Doit faire passer deux mois d'essais sans voyageurs à la ligne 18 avant toute mise en service."
+          "change": "Has to run Line 18 for two months without passengers before it can open."
         },
         {
           "node_id": "par-cust-commuters-biz",
-          "change": "Les usagers de Massy-Palaiseau et du plateau de Saclay n'ont pas la ligne 18 avant février 2027."
+          "change": "People who travel to Massy-Palaiseau and the Saclay plateau have no Line 18 before February 2027."
         }
       ],
       "time_horizon": "0-12m",
@@ -4546,7 +4526,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:france-paris",
-    "checked_at": "2026-12-27T05:05:25.971Z",
+    "checked_at": "2026-12-30T23:06:52.501Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4593,12 +4573,6 @@
       {
         "kind": "stale_high_relevance_tech",
         "severity": "high",
-        "entity_id": "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749",
-        "message": "High-relevance technology 'tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749' has never been scanned for signals."
-      },
-      {
-        "kind": "stale_high_relevance_tech",
-        "severity": "high",
         "entity_id": "tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85",
         "message": "High-relevance technology 'tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85' has never been scanned for signals."
       },
@@ -4613,6 +4587,12 @@
         "severity": "high",
         "entity_id": "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70",
         "message": "High-relevance technology 'tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
+        "entity_id": "tech:daytime-radiative-cooling-surfaces-e3bb0516-e758-5090-a53f-77d7eb965ffe",
+        "message": "High-relevance technology 'tech:daytime-radiative-cooling-surfaces-e3bb0516-e758-5090-a53f-77d7eb965ffe' has never been scanned for signals."
       },
       {
         "kind": "stale_high_relevance_tech",
@@ -4695,8 +4675,20 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
+        "entity_id": "budget_2027_total",
+        "message": "Measure 'Adopted initial 2027 municipal budget' (budget_2027_total) is stale (> 14 days since 2026-12-15)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "budget_2027_housing",
+        "message": "Measure '2027 municipal housing investment allocation' (budget_2027_housing) is stale (> 14 days since 2026-12-15)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
         "entity_id": "municipal_debt_2025",
-        "message": "Measure 'City of Paris direct municipal debt' (municipal_debt_2025) is stale (> 14 days since 2025-12-31)."
+        "message": "Measure 'City of Paris debt outstanding' (municipal_debt_2025) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
@@ -4725,8 +4717,8 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "new_homes_completed",
-        "message": "Measure 'New housing starts (logements commencés)' (new_homes_completed) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "new_housing_starts",
+        "message": "Measure 'New housing starts (logements commencés)' (new_housing_starts) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -4799,178 +4791,44 @@
       "country": "Brazil",
       "href": "/compare/france-paris/brazil-rio-de-janeiro",
       "brief_href": "/compare/france-paris/brazil-rio-de-janeiro/brief"
+    },
+    {
+      "slug": "uk-london",
+      "name": "Greater London Authority & Transport for London",
+      "country": "United Kingdom",
+      "href": "/compare/france-paris/uk-london",
+      "brief_href": "/compare/france-paris/uk-london/brief"
+    },
+    {
+      "slug": "switzerland-zurich",
+      "name": "Stadt Zürich",
+      "country": "Switzerland",
+      "href": "/compare/france-paris/switzerland-zurich",
+      "brief_href": "/compare/france-paris/switzerland-zurich/brief"
+    },
+    {
+      "slug": "singapore-city",
+      "name": "Republic of Singapore (Smart Nation & Urban Agencies)",
+      "country": "Singapore",
+      "href": "/compare/france-paris/singapore-city",
+      "brief_href": "/compare/france-paris/singapore-city/brief"
+    },
+    {
+      "slug": "korea-seoul",
+      "name": "Seoul Metropolitan Government (SMG)",
+      "country": "South Korea",
+      "href": "/compare/france-paris/korea-seoul",
+      "brief_href": "/compare/france-paris/korea-seoul/brief"
+    },
+    {
+      "slug": "saudi-riyadh",
+      "name": "Royal Commission for Riyadh City (RCRC)",
+      "country": "Saudi Arabia",
+      "href": "/compare/france-paris/saudi-riyadh",
+      "brief_href": "/compare/france-paris/saudi-riyadh/brief"
     }
   ],
   "research": {
-    "tech:demand-responsive-transit-drt-a4423a87-32b8-4d36-9a22-7f21844f69dd": {
-      "level": 8,
-      "explainer": "demand-responsive-transit-drt",
-      "explainer_text": {
-        "headline": "Live requests reshape the route, so a shared vehicle goes where riders are.",
-        "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
-      },
-      "description": [
-        "Demand-Responsive Transit (DRT) provides flexible public transportation that dynamically adjusts routes and schedules based on real-time passenger requests. It merges the cost-effectiveness of traditional public transit with the convenience of on-demand services. DRT systems employ sophisticated algorithms to process user requests, track vehicle locations, and account for traffic conditions, enabling dynamic routing for shared vehicles. These vehicles adapt their paths in real-time to meet demand, picking up multiple passengers traveling in similar directions. Users typically book rides via mobile applications, receiving estimated pickup times and designated virtual stops.",
-        "For urban and regional mobility planning, DRT significantly enhances service frequency and expands coverage, making public transport a viable option in suburban, rural, and off-peak settings. It is particularly effective in areas with dispersed origins and destinations where fixed-route systems necessitate inconvenient transfers. Furthermore, DRT systems generate granular data on travel patterns, offering valuable insights for infrastructure investment and service optimization.",
-        "As of mid-2026, numerous cities have transitioned DRT services from pilot phases to full operational status. These deployments encompass a range of applications, from serving as feeder services in suburban areas to establishing comprehensive community-wide transit networks. The technology is now demonstrably operational in real-world conditions."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1971",
-          "event": "MIT Project CARS (Computer Aided Routing System) group reported scheduling algorithms for a dial-a-ride system, programmed and tested in simulation, under UMTA project MASS-MTD-6.",
-          "confidence": "low",
-          "source": {
-            "url": "https://find.library.upenn.edu/catalog/991173213503681",
-            "title": "Scheduling algorithms for a dial-a-ride system (USL TR 70-13)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1973-10",
-          "event": "GO Transit launched its dial-a-bus service, first in Bay Ridges, Pickering. Riders phoned ahead and a minibus came to the door within a zone, six days a week until 1976.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.metrolinx.com/en/discover/dialing-back-in-time:-go%E2%80%99s%20--dial-a-bus-service",
-            "title": "Dialing back in time: GO's dial-a-bus service"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2017-11-08",
-          "event": "Arlington, Texas and West Sacramento selected Via by competitive procurement for a turnkey app-based on-demand transit service. Arlington's launched in 2017-12 and replaced a single bus route.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ridewithvia.com/news/via-tapped-to-launch-first-ever-on-demand-public-transit-system-as-alternative-to-bus-service-in-two-u-s-cities",
-            "title": "Via tapped to launch first-ever on-demand public transit system as alternative to bus service in two U.S. cities"
-          }
-        }
-      ]
-    },
-    "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
-      "level": 8,
-      "explainer": "digital-curb-management",
-      "explainer_text": {
-        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
-        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
-      },
-      "description": [
-        "Urban curb space is a highly contested resource, leading to congestion and safety issues due to competing demands from deliveries, ride-hailing, transit, and parking. Traditional static management methods are inadequate for the dynamic needs of modern cities, especially with the rise of e-commerce and ride-sharing. Digital curb management transforms this fixed asset into a flexible, data-driven resource optimized in real-time.",
-        "The technology integrates data from cameras, sensors, and vehicle GPS to create a real-time view of curb utilization. Computer vision and machine learning predict demand, enabling dynamic pricing and allocation. Users can reserve space via mobile apps, and digital displays replace static signage. Enforcement is streamlined through automated alerts.",
-        "Several cities are piloting these systems, showing reductions in dwell times and illegal parking. These platforms allow for flexible prioritization of curb access, such as for EV charging or commercial loading. As urban logistics evolve, digital curb management provides the adaptable infrastructure needed for emerging transport modes and integrated mobility ecosystems."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2012-09-21",
-          "event": "PARC filed a patent for just-in-time loading zone parking: a delivery driver books a curb space ahead of arrival, an occupancy sensor checks the space, and the space returns to short-term parking after the delivery.",
-          "confidence": "high",
-          "source": {
-            "url": "https://patents.google.com/patent/US9213957",
-            "title": "US9213957B2 - Computer-implemented system and method for providing just-in-time loading zone parking"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-08",
-          "event": "DDOT ran a three-month curbFlow pilot in Washington, DC. Nine commercial loading zones replaced curb parking, and drivers reserved loading time online, on demand or in advance. DDOT reported a 64% drop in double parking.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.smartcitiesdive.com/news/curbflow-pilot-reduced-double-parking-in-dc-by-64/567268/",
-            "title": "curbFlow pilot reduced double parking in DC by 64%"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2024-04-06",
-          "event": "Populus won a Sourcewell cooperative Curb Management Contract, so agencies can buy its Curb Manager platform. The platform digitizes curb regulations, offers APIs to monitor curb activity, and provides analytics for dynamic management and digital permits.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.parking-mobility.org/news/populus-awarded-contract-through-sourcewell-to-support-smart-grant-recipients",
-            "title": "Populus Awarded Parking and Curbside Management Contract through Sourcewell to Support SMART Grant Recipients"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "U.S. cities are embracing “curb management” tech as e-commerce, food delivery, and rideshare services crowd building-front spaces.",
-          "verdict": "faded",
-          "about": {
-            "title": "Pricing the Curb",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-249"
-        }
-      ]
-    },
-    "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
-      "level": 7,
-      "explainer": "digital-twin-mobility",
-      "explainer_text": {
-        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
-        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
-      },
-      "description": [
-        "Digital Twin Mobility constructs dynamic, virtual replicas of entire transportation networks, integrating real-time data from sensors, vehicles, and transit systems. This creates a continuously updated mirror of the physical environment, going beyond simple simulations. Advanced data fusion techniques combine information from IoT, cameras, and mobile devices to build a comprehensive digital representation. The system incorporates predictive algorithms and machine learning to anticipate traffic patterns, identify bottlenecks, and model incident impacts across the network.",
-        "This technology addresses the reactive nature of traditional traffic management by enabling proactive control. It allows transportation authorities to test interventions, such as infrastructure changes or signal timing adjustments, in the virtual environment before real-world implementation. This is crucial for managing complex, multimodal networks and integrating emerging services like ride-sharing and autonomous vehicles without disruption.",
-        "Early implementations in several cities have focused on corridor management and event planning. Transportation agencies are exploring its use for long-term planning, modeling demographic shifts and climate impacts. As computational power and data collection improve, digital twins are expected to move towards more autonomous, real-time optimization, fundamentally changing urban transportation planning and operations."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1991-10",
-          "event": "Gelernter's book Mirror Worlds describes a constantly updated software model of a real institution such as a city, fed by live data streams. This is the first formulation of the digital-twin idea for cities.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://kirkusreviews.com/book-reviews/david-gelernter/mirror-worlds/print",
-            "title": "Mirror Worlds (Kirkus review)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-05",
-          "event": "EU Opticities pilot in Lyon: Aimsun Online simulates about 1,400 km of roads on live field data and predicts the next hour. The pilot tests its integration into the city traffic control system. The article is dated 2017-05-26, and the trial was running by then.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.transportxtra.com/publications/transit/news/53572/real-time-traffic-management-for-grand-lyon",
-            "title": "Real-time traffic management for Grand Lyon"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021",
-          "event": "City of Wiesbaden DIGI-V: Aimsun Live traffic forecasting with Siemens Sitraffic Concert, used by traffic control room operators to compare response plans. Project started 2019 and deployed 2021, now under a maintenance contract.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.aimsun.com/uncategorized/wiesbaden-digi-v/",
-            "title": "Wiesbaden: DIGI-V"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        }
-      ]
-    },
     "tech:carbon-accounting-verification-layers-f5f4f8d1-cfda-498f-b0c7-e74fd78b8a22": {
       "level": 7,
       "explainer": "carbon-accounting-verification-layers",
@@ -4979,19 +4837,38 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
-        "Measurement, reporting, and verification (MRV) stacks integrate ERP data, IoT sensors, drone imagery, and satellite feeds to validate carbon projects and corporate decarbonization claims. Secure data lakes log measurements with cryptographic signatures, while AI checks for anomalies and double-counting. Smart contracts or tamper-proof registries record the chain of custody for offsets, renewable energy certificates, and carbon removal credits, enabling auditors to trace each tonne from issuance to retirement.",
-        "Developers of reforestation, soil carbon, or industrial projects deploy sensor kits and edge devices that stream flux data. Fintech marketplaces integrate MRV APIs to vet credits before listing. Corporations link MRV layers with carbon accounting platforms to prove compliance with regulations like CSRD, SEC, or CBAM. Governments utilize this infrastructure for national greenhouse gas inventories, reducing manual compilation.",
-        "The technology is TRL 6, with data interoperability, privacy, and standardization remaining significant challenges. Initiatives like the Integrity Council for the Voluntary Carbon Market, Puro.earth, and Climate Action Data Trust are converging on digital MRV protocols. As regulations demand audit-ready evidence and buyers insist on high-quality credits, automated verification layers will be foundational to trustworthy carbon markets."
+        "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
+        "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
       "history": [
         {
-          "level": 5,
-          "reached_on": "2020-12-08",
-          "event": "IOTA and ClimateCHECK launched a 14-month DigitalMRV pilot at a landfill gas capture site in Chile, with on-site sensors feeding a digital twin and IOTA Streams for cryptographic data security.",
+          "level": 1,
+          "reached_on": "1986-01-16",
+          "event": "Tucker, Fung, Keeling and Gammon reported in Nature that a satellite vegetation index tracks seasonal atmospheric CO2 drawdown, showing that satellites can observe photosynthetic carbon uptake. No crediting use was worked out.",
           "confidence": "medium",
           "source": {
-            "url": "https://blog.iota.org/iota-and-climatecheck-launch-new-digitalmrv-solution-and-strategic-partnership-e3c4f55c8958/",
-            "title": "IOTA and ClimateCHECK launch new DigitalMRV solution and strategic partnership"
+            "url": "https://ntrs.nasa.gov/citations/19860041450",
+            "title": "Relationship between atmospheric CO2 variations and a satellite-derived vegetation index"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1999-03",
+          "event": "Lawrence Berkeley National Laboratory published guidelines for monitoring, verifying and certifying forestry carbon projects, with remote sensing as one of three ways to measure carbon stock changes. Testing the guidelines was left as a next step.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://eta-publications.lbl.gov/publications/guidelines-monitoring-evaluation",
+            "title": "Guidelines for the Monitoring, Evaluation, Reporting, Verification, and Certification of Forestry Projects for Climate Change Mitigation"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2014",
+          "event": "A wireless cookstove sensing system, sending temperature data over cellular networks, was shown in lab and field trials to measure cooking duration and fuel use, the quantities carbon-credit cookstove programs need monitored.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://teriin.org/research-paper/laboratory-demonstration-and-field-verification-wireless-cookstove-sensing-system",
+            "title": "Laboratory demonstration and field verification of a Wireless Cookstove Sensing System (WiCS) for determining cooking duration and fuel consumption"
           }
         },
         {
@@ -5028,41 +4905,6 @@
         }
       ]
     },
-    "tech:geoengineering-governance-regimes-efa7bd04-3c2e-477c-8766-458df0e433a3": {
-      "level": 2,
-      "explainer": "geoengineering-governance-regimes",
-      "explainer_text": {
-        "headline": "Governance regimes aim to put a shared decision between one actor and a sky that all nations share.",
-        "caption": "The goal is to stop any one actor from altering global climate patterns alone, though comprehensive global rules do not exist yet."
-      },
-      "description": [
-        "Geoengineering Governance Regimes are nascent multilateral structures addressing the profound challenges of deliberately manipulating Earth's climate. These regimes aim to create clear decision-making processes, liability frameworks, and monitoring requirements for climate intervention technologies, particularly solar radiation management and carbon dioxide removal. The core challenge is the transboundary nature of these interventions, where actions in one region can have global climate impacts, potentially leading to international conflict without consensus.",
-        "These governance frameworks operate through treaty mechanisms, international protocols, and coordinating bodies. They define authority for deployment, circumstances for use, and cross-border monitoring. Key provisions include transparent research protocols, mandatory impact assessments, liability for unintended consequences, and procedures for managing \"termination shock.\" The fundamental goal is to prevent unilateral deployment that could alter global climate patterns without international agreement, balancing urgent climate action with the risks of poorly coordinated planetary-scale interventions.",
-        "While comprehensive global governance is aspirational, foundational elements are emerging. The UN Environment Programme and scientific advisory groups are developing research governance principles. Some regional bodies have implemented moratoria, and research consortia adopt voluntary codes of conduct. The trajectory will likely accelerate as climate impacts intensify, but effective governance requires balancing urgency with risk, ensuring inclusive and transparent processes for decisions affecting all nations and future generations."
-      ],
-      "forecasts": [
-        {
-          "year": 2022,
-          "statement": "New technologies promise to stabilize climate change, but they could damage international relations.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Geoengineering Policy",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-314"
-        },
-        {
-          "year": 2023,
-          "statement": "Geoengineering Policy",
-          "verdict": "faded",
-          "about": {
-            "title": "Geoengineering Policy",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-516"
-        }
-      ]
-    },
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
@@ -5071,9 +4913,8 @@
         "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
       },
       "description": [
-        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
-        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
-        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
+        "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
+        "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
       ],
       "history": [
         {
@@ -5128,6 +4969,146 @@
         }
       ]
     },
+    "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
+      "level": 7,
+      "explainer": "digital-twin-mobility",
+      "explainer_text": {
+        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
+        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
+      },
+      "description": [
+        "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
+        "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991-10",
+          "event": "Gelernter's book Mirror Worlds describes a constantly updated software model of a real institution such as a city, fed by live data streams. This is the first formulation of the digital-twin idea for cities.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kirkusreviews.com/book-reviews/david-gelernter/mirror-worlds/print",
+            "title": "Mirror Worlds (Kirkus review)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1992-01",
+          "event": "The EU DRIVE II project DYNA starts with a plan for a model system that forecasts traffic flows and travel times on interurban motorways, fed by loop-detector data, to be tested later in a pilot.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/V2036",
+            "title": "A Dynamic Traffic Model for Real-Time Applications (DYNA, V2036)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1994",
+          "event": "DYNA (1992-1994) develops, implements and tests a real-time traffic prediction algorithm for a motorway network.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ercim.eu/publication/Ercim_News/enw21/dyna.html",
+            "title": "DYNA - Routing Control of a Motorway Network"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-05",
+          "event": "EU Opticities pilot in Lyon: Aimsun Online simulates about 1,400 km of roads on live field data and predicts the next hour. The pilot tests its integration into the city traffic control system. The article is dated 2017-05-26, and the trial was running by then.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.transportxtra.com/publications/transit/news/53572/real-time-traffic-management-for-grand-lyon",
+            "title": "Real-time traffic management for Grand Lyon"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021",
+          "event": "City of Wiesbaden DIGI-V: Aimsun Live traffic forecasting with Siemens Sitraffic Concert, used by traffic control room operators to compare response plans. Project started 2019 and deployed 2021, now under a maintenance contract.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.aimsun.com/uncategorized/wiesbaden-digi-v/",
+            "title": "Wiesbaden: DIGI-V"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        }
+      ]
+    },
+    "tech:demand-responsive-transit-drt-a4423a87-32b8-4d36-9a22-7f21844f69dd": {
+      "level": 8,
+      "explainer": "demand-responsive-transit-drt",
+      "explainer_text": {
+        "headline": "Live requests reshape the route, so a shared vehicle goes where riders are.",
+        "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
+      },
+      "description": [
+        "A demand-responsive service takes trip requests, typically through a mobile app, and gives each rider a pickup time and a virtual stop. Routing software weighs requests, vehicle locations and traffic, then adjusts each vehicle's path as demand changes. People heading in similar directions share a vehicle.",
+        "This kind of transit serves suburban, rural and off-peak travel, where scattered starting points and destinations would force awkward transfers between fixed routes."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1971",
+          "event": "MIT Project CARS (Computer Aided Routing System) group reported scheduling algorithms for a dial-a-ride system, programmed and tested in simulation, under UMTA project MASS-MTD-6.",
+          "confidence": "low",
+          "source": {
+            "url": "https://find.library.upenn.edu/catalog/991173213503681",
+            "title": "Scheduling algorithms for a dial-a-ride system (USL TR 70-13)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1971",
+          "event": "The US Transportation Systems Center tested and evaluated MIT Urban Systems Laboratory's Dial-A-Ride operational computer program against its UMTA work statement, using test scenarios and test data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rosap.ntl.bts.gov/view/dot/11819",
+            "title": "Operational Dial-A-Ride Computer Program: Volume 1. Test and Evaluation Report"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1971",
+          "event": "Ann Arbor ran an experimental pilot Dial-A-Ride in one sector of the city, with small buses sent to homes on request, to test a combined dial-a-ride and fixed-route service.",
+          "confidence": "low",
+          "source": {
+            "url": "https://aadl.org/node/86439",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-08",
+          "event": "Arlington, Texas and West Sacramento selected Via by competitive procurement for a turnkey app-based on-demand transit service. Arlington's launched in 2017-12 and replaced a single bus route.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ridewithvia.com/news/via-tapped-to-launch-first-ever-on-demand-public-transit-system-as-alternative-to-bus-service-in-two-u-s-cities",
+            "title": "Via tapped to launch first-ever on-demand public transit system as alternative to bus service in two U.S. cities"
+          }
+        }
+      ]
+    },
     "tech:autonomous-public-transit-cc1df3c5-d8bf-46a5-9231-3c3623006749": {
       "level": 8,
       "explainer": "autonomous-public-transit",
@@ -5136,11 +5117,30 @@
         "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
       },
       "description": [
-        "Autonomous public transit involves self-driving buses and shuttles that navigate urban routes using AI and sensor arrays. This technology aims to create more efficient transit networks by integrating autonomous driving capabilities with traditional mass transportation. Vehicles use LiDAR, radar, cameras, and GPS, coupled with AI and machine learning, to operate in urban settings, either on dedicated corridors or in mixed traffic.",
-        "The primary driver for this technology is the high operational cost of human drivers in conventional transit systems. By reducing or eliminating driver requirements, cities can potentially extend service hours, increase frequency, and offer more flexible first-mile/last-mile solutions. It also addresses driver shortages and can improve service reliability. Right-sizing vehicles for demand and integrating electric powertrains further enhance efficiency and sustainability.",
-        "Pilot programs and limited commercial deployments are active in controlled environments like university campuses and airport terminals. Challenges remain in regulatory approval, public acceptance, and navigating complex, unpredictable mixed-traffic scenarios in full urban deployments. A gradual rollout is expected, starting with geofenced routes and expanding as technology and regulations mature."
+        "Each autonomous bus or shuttle senses its surroundings with LiDAR, radar and cameras, and uses GPS to locate itself. AI software reads these signals and steers the vehicle along its route. It can run in a dedicated bus corridor or share the road with other traffic.",
+        "The aim is to run service without a driver in each vehicle. That makes smaller shuttles, more frequent trips and longer operating hours easier to offer. Mixed traffic is the hard case, because the software must cope with road users who behave unpredictably."
       ],
       "history": [
+        {
+          "level": 2,
+          "reached_on": "1940-08-19",
+          "event": "Paulus and Stout filed a patent for automatic steering that follows a buried energized cable, and proposed it for municipal transit where fleets of buses run on schedules.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US2317400A/en",
+            "title": "US2317400A - Automatic steering and control mechanism"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1953",
+          "event": "RCA Labs showed in the laboratory a miniature car that was guided and controlled by wires laid on the floor, a proof of the automatic driving function.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/History_of_self-driving_cars",
+            "title": "History of self-driving cars"
+          }
+        },
         {
           "level": 6,
           "reached_on": "1997-08",
@@ -5193,11 +5193,20 @@
         "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
       },
       "description": [
-        "Network Digital Twin technology creates a comprehensive virtual replica of physical telecom infrastructure, mirroring real-world conditions in real-time. It ingests continuous data from sensors and network elements to maintain an accurate representation of network state, traffic patterns, and component health. Advanced modeling captures static topology and dynamic behaviors, providing a risk-free environment for simulating proposed changes before production deployment. Machine learning analyzes historical data for predictive maintenance, preventing outages and optimizing traffic routing for maximum throughput and minimal latency.",
-        "This capability is crucial for managing the exponential complexity of modern networks, especially with the demands of 5G and beyond. It enables automated remediation workflows, significantly reducing the mean time to resolution for network incidents. Early deployments by major telecommunications carriers and cloud service providers demonstrate measurable improvements in network reliability and reductions in unplanned downtime.",
-        "The technology aligns with trends toward autonomous network operations, where AI-driven systems handle routine optimization and troubleshooting. As networks densify with edge computing and IoT connectivity expands, the digital twin approach offers a scalable framework for maintaining operational visibility and control, supporting the transition to software-defined networking architectures."
+        "The digital twin takes in data from sensors and network equipment to track traffic and the health of components. Its models capture both how the parts are connected and how they behave over time. Machine learning studies past data to predict failures and suggest better routes for traffic.",
+        "Operators use it to try a proposed change in simulation before touching the real network, so a mistake there does not cause an outage. It also supports maintenance ahead of failures and automated repair of faults."
       ],
       "history": [
+        {
+          "level": 1,
+          "reached_on": "2003-08",
+          "event": "Clark, Partridge, Ramming and Wroclawski propose at SIGCOMM a Knowledge Plane that keeps high-level models of the network, so the network can detect faults and advise its other elements. This states the principle, not yet a digital twin.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/html/2509.26075",
+            "title": null
+          }
+        },
         {
           "level": 3,
           "reached_on": "2019-06-30",
@@ -5310,9 +5319,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
-        "Digital Twin Cities & Regions create comprehensive virtual replicas of urban areas, synchronizing with physical counterparts in real-time. This is achieved by integrating data from IoT sensors, traffic cameras, GIS, utilities, and weather stations. Advanced algorithms process this multi-layered data stream, enabling planners to observe patterns, test hypotheses, and predict outcomes with greater accuracy. The core mechanism involves continuous data ingestion and processing to maintain a living model where real-world changes are reflected virtually.",
-        "This capability allows for the simulation of complex urban scenarios before physical implementation. City officials can model the impact of new transportation routes, test emergency response protocols, or evaluate building developments' effects on local environments. This addresses the critical gap in urban planning by enabling \"real-world\" experiments without significant cost or disruption. Digital twins also foster cross-departmental collaboration and support climate resilience planning by modeling long-term environmental effects.",
-        "Early implementations demonstrate tangible benefits, but widespread adoption faces hurdles. Substantial telecommunications bandwidth and edge computing infrastructure are required for real-time responsiveness. As 5G networks expand and edge computing becomes more prevalent, the feasibility of synchronized digital twins improves. The technology is progressing from visualization to predictive platforms using machine learning, aligning with smart city initiatives."
+        "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
+        "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
       "history": [
         {
@@ -5323,6 +5331,16 @@
           "source": {
             "url": "https://en.wikipedia.org/wiki/Digital_twin",
             "title": "Digital twin"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1999",
+          "event": "Ishida and colleagues propose Digital City Kyoto: an information layer combining web archives with real-time sensor information from the city, viewed through 2D and 3D representations of it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sciweavers.org/node/165780",
+            "title": "Digital City Kyoto: Towards a Social Information Infrastructure"
           }
         },
         {
@@ -5343,6 +5361,16 @@
           "source": {
             "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
             "title": "5 things to know about Virtual Singapore"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-09-27",
+          "event": "imec and TNO launch a digital twin of Antwerp as a city pilot, combining real-time air quality and traffic sensor data with models to predict the effects of planned measures.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.imec-int.com/en/articles/imec-and-tno-launch-digital-twin-of-the-city-of-antwerp",
+            "title": "Imec and TNO launch digital twin of the city of Antwerp"
           }
         },
         {
@@ -5397,9 +5425,8 @@
         "caption": "Planners can explore how routines might shift before they commit significant resources."
       },
       "description": [
-        "Behavioral Digital Twins are sophisticated models that simulate individual or group behavior patterns using real-time data streams. They integrate data analytics, machine learning, and simulation to create evolving virtual representations of how people act, interact, and move. Unlike static demographic models, these systems continuously ingest behavioral data from various sources, such as location traces, social media, and transit usage, to capture nuanced routines, preferences, and social dynamics. Advanced algorithms identify patterns in human activity, translating raw data into predictive models that can simulate responses to environmental or situational changes.",
-        "The primary value lies in predicting the impact of interventions before significant resource commitment. This enables urban planners, policymakers, and service designers to test scenarios virtually, evaluating potential outcomes of changes to transit, public spaces, or cultural events. This is particularly useful for culture-aware service design, ensuring solutions align with specific community norms and routines. Early implementations are seen in smart city initiatives and corporate labs, exploring applications from retail optimization to public health interventions.",
-        "As privacy concerns grow, federated learning and differential privacy are becoming crucial for data handling. Future integration with AR and generative AI could enhance human-centered design. However, ethical considerations regarding consent, representation, and bias mitigation remain significant challenges."
+        "A behavioral digital twin takes in streams such as location traces, social media activity and transit use. Machine learning finds routines, preferences and social patterns in this data. The resulting virtual population is then run in a simulation to estimate how people respond when their surroundings or circumstances change.",
+        "Planners and service designers use it to try a change to transit, public space or a cultural event on the model before committing resources. Unlike a static demographic profile, the twin changes as the behavior it copies changes."
       ],
       "history": [
         {
@@ -5410,6 +5437,16 @@
           "source": {
             "url": "https://arxiv.org/abs/0806.1256",
             "title": "Understanding individual human mobility patterns"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2009-02-01",
+          "event": "The EU FP7 project SOCIONICAL starts. Its design is to model, predict and simulate how people behave and react in large socio-technical systems, with large simulations driven by real-life data, applied to transport and emergency scenarios.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/231288",
+            "title": "SOCIONICAL project fact sheet, CORDIS project 231288"
           }
         },
         {
@@ -5432,11 +5469,20 @@
         "caption": "This lowers waterlogging risk, and the captured water can recharge groundwater and irrigate crops."
       },
       "description": [
-        "Green Roads integrate water management directly into road design, transforming infrastructure into multifunctional assets for capturing, storing, and distributing water. This approach mitigates flooding by directing rainwater to catchment areas, reducing strain on urban drainage systems and lowering waterlogging risks. It also combats drought by storing captured water for irrigation, supporting local agriculture and food security.",
-        "This technology addresses the growing challenges of increased precipitation and aging infrastructure in urban areas. Simple adaptations, like specialized crossbars or converted gravel pits, enable roads to function as water management tools. By incorporating natural water processes, Green Roads contribute to urban cooling and reduce the urban heat island effect, promoting healthier living environments. They align with broader green infrastructure initiatives like Sponge Cities, promoting decentralized water management.",
-        "As urban populations expand and climate change intensifies, the scalability and adaptability of Green Roads make them a vital component of resilient and sustainable urban planning. Prototypes are currently being tested and refined in operational environments, demonstrating their practical application and effectiveness in real-world scenarios."
+        "Crossbars and similar shaping of the road steer rain off the surface toward ditches, retention ponds or old gravel pits beside it. There the water is held for later use or soaks into the soil and refills groundwater.",
+        "Green roads are meant to reduce flooding and waterlogging while saving water for dry periods. Unlike a road that only drains water away, they can supply irrigation for nearby fields."
       ],
       "history": [
+        {
+          "level": 2,
+          "reached_on": "1974-03",
+          "event": "Evans, Woolhiser and Rauzi proposed harvesting runoff from Wyoming highways for livestock water, supplemental forage irrigation and roadside shrubs, in the USDA Water Harvesting Symposium proceedings.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://archive.org/stream/proceedingsofwat22wate/proceedingsofwat22wate_djvu.txt",
+            "title": null
+          }
+        },
         {
           "level": 5,
           "reached_on": "1995",
@@ -5489,25 +5535,44 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
-        "Self-healing grid algorithms leverage AI and machine learning to create autonomous power networks capable of detecting, diagnosing, and responding to faults in milliseconds. These systems continuously monitor grid conditions via distributed sensors and smart meters, analyzing anomalies to identify potential failures before they escalate. Upon detecting a fault, the algorithms rapidly isolate the affected section and calculate optimal power rerouting strategies to restore service while maintaining system stability.",
-        "This technology is crucial for modernizing power infrastructure, especially with increasing grid complexity, distributed energy resources, and the impact of extreme weather. Self-healing algorithms can significantly reduce outage durations, enable predictive maintenance by identifying equipment degradation, and facilitate the integration of variable renewable energy sources. They help balance supply and demand across increasingly decentralized networks.",
-        "Early deployments in pilot programs across North America, Europe, and Asia have demonstrated measurable improvements in reliability and customer satisfaction. The convergence of advanced metering, edge computing, and improved communication networks makes widespread adoption increasingly feasible, positioning these algorithms as essential for resilient power systems."
+        "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
+        "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1998-09-10",
-          "event": "PacifiCorp files a patent for an automated power feeder restoration system. Switch controllers isolate the fault. A substation processor then closes the tie switch to an alternate feeder to restore the load.",
+          "level": 3,
+          "reached_on": "1980-03",
+          "event": "Castro, Bunch and Topka publish algorithms that find the fault location and generate switching instructions for distribution feeders automatically. Fault isolation and service restoration are shown only in simulation.",
           "confidence": "medium",
           "source": {
-            "url": "https://patents.google.com/patent/US5973899",
-            "title": "US5973899A - Automated power feeder restoration system and method"
+            "url": "https://search.isc.ac/inventory/49/1186907.htm",
+            "title": "Generalized Algorithms for Distribution Feeder Deployment and Sectionalizing"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2007-04",
+          "event": "Korean researchers build a new device (MASX) that makes each feeder remote terminal unit an agent, and apply the multi-agent restoration system in a demo distribution automation system. Restoration time falls eightfold.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://koreascience.kr/article/JAKO200714539096331.pub",
+            "title": "Distributed Restoration System based on Multi-Agent for Improving Restoration in Distribution Automation System"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2008-07",
+          "event": "Lim et al. report that their multi-agent restoration method for distribution automation was tested at the Gochang power test field in Korea. The date is that of the conference paper.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://search.isc.ac/inventory/49/2531326.htm",
+            "title": "Distributed Restoration system applying Multi-Agent in distribution automation system"
           }
         },
         {
           "level": 6,
           "reached_on": "2008",
-          "event": "Scottish and Southern Energy runs an automated self-healing feeder pilot on the Isle of Wight. It uses S&C IntelliTeam II with peer-to-peer controls on several 11 kV feeders. The scheme is real operation, so it may count as level 7 and not as a level 6 prototype.",
+          "event": "Scottish and Southern Energy runs an automated self-healing feeder pilot on the Isle of Wight. It uses S&C IntelliTeam II with peer-to-peer controls on several 11 kV feeders.",
           "confidence": "low",
           "source": {
             "url": "https://search.isc.ac/inventory/49/3466506.htm",
@@ -5546,11 +5611,20 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
-        "Augmented reality urban planning transforms city development by enabling full-scale visualization of proposed buildings and infrastructure directly within their real-world locations. This approach uses smartphones, tablets, or AR headsets to overlay 3D models onto live camera feeds, anchored by precise geospatial data. By allowing users to walk around and interact with virtual structures, AR provides an intuitive grasp of scale, massing, and contextual impact that traditional blueprints or renderings cannot match.",
-        "The core benefit lies in bridging the disconnect between planning and lived experience. AR urban planning enhances public consultation by making development proposals tangible, facilitating clearer communication and reducing misunderstandings. For planners and developers, it aids in early identification of design conflicts, potentially reducing costly revisions. Early pilot programs in municipalities have shown improved public engagement and stakeholder satisfaction, particularly for complex infrastructure projects.",
-        "As AR hardware becomes more accessible and network speeds increase, this technology is poised for wider adoption. Its integration with digital twins and participatory design platforms suggests a future of more collaborative and spatially informed urban development, where community input is more effectively integrated into the planning process."
+        "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
+        "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
       "history": [
+        {
+          "level": 2,
+          "reached_on": "1993-09-10",
+          "event": "John and Thomas Ellenby filed a patent describing a position- and attitude-aware vision device that would overlay a proposed building on the live view of its site, so a city planning commission could judge it in the skyline.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US5815411A/en",
+            "title": "US5815411A: Electro-optic vision systems which exploit position and attitude"
+          }
+        },
         {
           "level": 3,
           "reached_on": "1998",
@@ -5833,11 +5907,20 @@
         "caption": "Teams can explore more design options and see their trade-offs before anything is built."
       },
       "description": [
-        "Generative urban design utilizes AI and computational algorithms to rapidly explore numerous neighborhood layout possibilities, addressing the time-intensive nature of traditional urban planning. By inputting specific constraints and objectives, such as density, green space, and transportation, the system generates thousands of configurations. This approach leverages machine learning models trained on successful urban environments and parametric design principles.",
-        "The implications for construction and real estate are significant, enabling exploration of more design options before construction to reduce costly flaws. It also facilitates better community engagement by visualizing trade-offs and supports adaptive reuse for complex sites. Early implementations are appearing in private developments and municipal planning, with research institutions exploring various applications.",
-        "As computational power and AI sophistication grow, generative urban design is expected to become a standard planning tool. The trajectory points toward integrated systems optimizing for environmental, social, economic, and aesthetic factors, influencing how cities grow and adapt while prioritizing human-centered design."
+        "Planners enter constraints and goals, such as density, sunlight hours, building heights, green space and walking distance to transit. Machine learning models trained on existing urban environments work with parametric rules and optimization algorithms to arrange roads, land uses and buildings. The system returns many candidate layouts that can be compared.",
+        "Design teams use it to explore far more options than they could draw by hand, and to catch costly flaws before construction. Visualizing the trade-offs between layouts also gives residents something concrete to discuss."
       ],
       "history": [
+        {
+          "level": 2,
+          "reached_on": "1965-05",
+          "event": "Schlager described a land use plan design model: a computer uses linear programming to produce a complete land use plan that minimises investment cost under the planner's design constraints. The approach was presented as experimental.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1080/01944366508978151",
+            "title": "A Land Use Plan Design Model (Journal of the American Institute of Planners 31(2))"
+          }
+        },
         {
           "level": 3,
           "reached_on": "2011-02",
@@ -5860,12 +5943,12 @@
         },
         {
           "level": 7,
-          "reached_on": "2018-01-12",
-          "event": "The Living (Autodesk) used generative design to produce thousands of neighborhood layouts for developer Van Wijnen's net-zero affordable housing master plan in the Netherlands (Alkmaar); the team was evaluating a shortlist.",
+          "reached_on": "2017-10-12",
+          "event": "Spacemaker reported that its AI site-layout system was in paid pilot projects and market testing. In one housing project it found layouts within the planning rules with more sun hours outdoors and 20 extra apartments.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.architectmagazine.com/?p=324166",
-            "title": "Alkmaar Housing"
+            "url": "https://www.estatenyheter.no/aktuelt/vil-revolusjonere-eiendomsbransjen/227702",
+            "title": "Vil revolusjonere eiendomsbransjen"
           }
         },
         {
@@ -5900,11 +5983,20 @@
         "caption": "Operators get measurable engagement, which helps them show community value beyond physical amenities."
       },
       "description": [
-        "Resident Community Engagement Platforms address social isolation in dense urban housing by creating digital hubs for interaction. These web and mobile applications integrate event calendars, interest groups, and communication channels, often using algorithms to suggest connections and gamification to encourage participation. Property managers use these tools to coordinate activities, broadcast announcements, and gather feedback, fostering a more connected living environment.",
-        "These platforms offer a scalable solution to challenges in resident satisfaction and retention within the property management and student housing sectors. By providing measurable engagement metrics, they help operators differentiate their offerings and demonstrate community value beyond physical amenities. For student housing, they facilitate study groups and peer mentoring, while for young professionals, they offer networking opportunities. This leads to higher renewal rates and premium rental potential.",
-        "Early adoption in purpose-built student accommodation and co-living spaces confirms platform viability, with some considering them essential infrastructure. Integration with smart building technologies for event check-ins and space booking is emerging. As social sustainability gains importance, these platforms are becoming key to residential developments, particularly for younger generations prioritizing connection and experience."
+        "The platform brings an event calendar, interest groups and message channels into one app. Property managers post announcements, organize activities and collect feedback through it. Some versions use algorithms to suggest which residents might connect, and add game-like rewards to encourage them to take part.",
+        "Its job is to reduce isolation in dense housing by giving neighbors a reason and a place to meet. Operators also get a measure of how many residents take part, beyond what physical amenities show."
       ],
       "history": [
+        {
+          "level": 2,
+          "reached_on": "2001-09-13",
+          "event": "A patent application (priority date 2001-09-13, published as US20030050986) described a web system for a residential community such as an apartment complex, with group subscriptions, group calendars, message boards and alerts for members.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US20030050986",
+            "title": "US20030050986A1 - System and method for community interfaces"
+          }
+        },
         {
           "level": 3,
           "reached_on": "2004-08-26",
@@ -5937,11 +6029,20 @@
         "caption": "Consumption shifts to off-peak hours, which helps flatten the demand curve."
       },
       "description": [
-        "Grid-interactive efficient buildings (GEBs) transform passive energy consumers into active grid participants. They utilize control platforms to orchestrate HVAC, battery storage, EV chargers, and other flexible loads, responding dynamically to grid conditions and price signals. These systems determine when to consume, store, or reduce electricity demand, connecting to the grid via automated demand response protocols.",
-        "As renewable energy sources like solar and wind introduce variability, GEBs help flatten demand curves by shifting consumption to off-peak hours when power is abundant and cheaper. They can also provide ancillary services such as frequency regulation and voltage support, offering building owners new revenue streams by monetizing thermal mass, storage, and flexible scheduling.",
-        "As of 2026, early GEB deployments are primarily in commercial and institutional settings with larger loads and sophisticated building management systems, such as universities and corporate campuses. Residential applications are growing with the decreasing cost and increasing interconnection of smart home energy devices. Building codes are increasingly emphasizing grid flexibility, and utilities are developing programs to compensate buildings for grid services."
+        "A control platform coordinates heating and cooling, batteries, vehicle chargers, water heaters and other flexible loads. It receives price signals or automated demand response requests from the utility. In response, it might cool rooms ahead of a peak, discharge stored energy or delay charging until power is plentiful.",
+        "These buildings help flatten demand peaks and absorb variable solar and wind power, whereas an ordinary building draws electricity whenever its occupants and equipment call for it. Owners can also offer this flexibility to the grid as a paid service."
       ],
       "history": [
+        {
+          "level": 1,
+          "reached_on": "1978-07",
+          "event": "Fred Schweppe of MIT published 'Power Systems 2000: hierarchical control strategies' in IEEE Spectrum, the first of the writings that MIT's later frequency-adaptive load patent cites for the idea.",
+          "confidence": "low",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1350403.htm",
+            "title": null
+          }
+        },
         {
           "level": 2,
           "reached_on": "1981",
@@ -5964,12 +6065,12 @@
         },
         {
           "level": 7,
-          "reached_on": "2004-02",
-          "event": "LBNL automated demand response test: an XML price signal automatically shed load at five real California buildings for about two weeks, with no operator action.",
-          "confidence": "medium",
+          "reached_on": "1989",
+          "event": "In winter 1989-90, an automated real-time-price control system ran electric thermal storage heating at customer sites in a New York utility's territory, replacing time-of-use control.",
+          "confidence": "high",
           "source": {
-            "url": "https://www2.lbl.gov/Science-Articles/Archive/EETD-demand-response.html",
-            "title": "Berkeley Lab news, 2004-02-02: automated demand response"
+            "url": "https://www.osti.gov/biblio/5841593",
+            "title": "An experiment in real time pricing for control of electric thermal storage systems"
           }
         }
       ],
@@ -6004,9 +6105,8 @@
         "caption": "Food has less distance to travel and building greywater can help feed the plants, though high initial costs still slow adoption."
       },
       "description": [
-        "Building-integrated agriculture embeds vertical farms, hydroponic, and aeroponic systems directly into urban building structures like facades, rooftops, and interiors. It utilizes precision environmental controls, IoT sensors, and tailored LED lighting to optimize plant growth, minimizing water and energy use. Advanced building management systems integrate these agricultural components with building infrastructure, creating symbiotic relationships.",
-        "This technology addresses the inefficiencies of conventional food supply chains by enabling local food production within cities, reducing transportation emissions and improving food security. Beyond food, it offers environmental benefits such as mitigating urban heat island effects, filtering air pollutants, and sequestering carbon dioxide. Closed-loop systems can utilize building greywater and organic waste for nutrient solutions, further reducing the building's environmental footprint.",
-        "Early implementations are seen in commercial and residential buildings, but widespread adoption is hindered by high initial costs and the need for specialized maintenance. Pilot projects have proven the feasibility of growing greens and certain vegetables, supplying building amenities or local markets. Ongoing research aims to expand crop viability and system efficiency, with modular designs improving accessibility for retrofits."
+        "Hydroponic and aeroponic systems in building-integrated agriculture deliver water and nutrients to plant roots without soil. Sensors and tailored lighting control growing conditions. When linked to the building, the farm can use its waste heat, harvested rainwater and greywater.",
+        "The aim is to grow crops such as leafy greens and herbs inside cities, with shorter transport and less water than conventional farming. Its limit is energy, since indoor vertical farming needs much of it to replace natural growing conditions."
       ],
       "history": [
         {
@@ -6027,6 +6127,16 @@
           "source": {
             "url": "https://news.climate.columbia.edu/2011/10/13/vertical-farms-from-vision-to-reality/",
             "title": "Vertical Farms: From Vision to Reality"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2006",
+          "event": "A 120 m2 low-energy hydroponic greenhouse was built on a barge in the Hudson River Estuary as a test platform for rooftop, building-integrated greenhouses, with staged passive, active and evaporative cooling. Caplow and Nelkin reported it in 2007.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aivc.org/resource/building-integrated-greenhouse-systems-low-energy-cooling",
+            "title": "Building-integrated greenhouse systems for low energy cooling"
           }
         },
         {
@@ -6111,11 +6221,20 @@
         "caption": "Live data keeps the replica current, so when a delivery is late the team sees which later work moves and can replan."
       },
       "description": [
-        "Dynamic virtual replicas of active construction sites, fed by sensors, drones, and project data, represent a significant shift in project management. Unlike static BIM models, these systems ingest live telemetry from drones, IoT sensors, worker trackers, and project management software to create data-rich, continuously updated replicas. Advanced platforms incorporate physics-based simulations to model structural loads, material curing, and equipment movement, enabling virtual testing of changes before on-site implementation.",
-        "These twins address industry challenges like cost overruns and schedule delays by providing a shared, real-time view of project status to all stakeholders. They enable proactive replanning by immediately calculating downstream impacts of disruptions, such as delayed material deliveries or weather-related rescheduling. Safety is also enhanced by identifying congestion zones, flagging hazards, and ensuring clear equipment paths.",
-        "Early deployments on large infrastructure and commercial projects show notable reductions in schedule variance and material waste, with some reporting double-digit percentage improvements in labor productivity. General contractors are increasingly including digital twin capabilities in bids for complex projects. As sensor costs decrease and connectivity improves, construction digital twins are poised to become standard practice for complex projects, driving the industry's digital transformation."
+        "A construction twin combines a three-dimensional model with live data from drones, site sensors, worker trackers, weather stations and schedule software. These feeds update the replica as work proceeds. Some twins also simulate structural loads, concrete curing and equipment movement, so a team can test a change before making it on site.",
+        "Contractors, engineers, suppliers and safety managers use the twin as a shared view of the project. When a delivery slips or a concrete pour moves, it can work out which later tasks are affected, so the team can replan."
       ],
       "history": [
+        {
+          "level": 1,
+          "reached_on": "1991",
+          "event": "David Gelernter's book Mirror Worlds described software models of a real-world setting, kept continually up to date by sensors on site. This is the principle behind a live digital twin, stated before the term existed and not specific to construction.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cs.nyu.edu/~ed1/papers/MirrorWorlds.html",
+            "title": "Review of David Gelernter, Mirror Worlds"
+          }
+        },
         {
           "level": 2,
           "reached_on": "2020-11-27",
@@ -6127,13 +6246,33 @@
           }
         },
         {
-          "level": 7,
-          "reached_on": "2021-08",
-          "event": "Buildots, which overlays hardhat-camera 360-degree site captures on a BIM digital twin to track progress, was in commercial use. Build Group became its first US customer and used it on the M2 tower in San Francisco. The vendor had earlier projects in the Middle East, Asia and Europe.",
+          "level": 4,
+          "reached_on": "2021-04",
+          "event": "University of Michigan researchers tested a lab prototype that linked industrial robots building a small mock-up bridge from prefab bricks to a digital twin in near real time, with each data exchange logged on a blockchain.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.enr.com/articles/52262-build-group-sees-results-with-site-intelligence-app-buildots",
-            "title": "Build Group Sees Results With Site Intelligence App Buildots"
+            "url": "https://doi.org/10.1016/j.autcon.2021.103688",
+            "title": null
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2021-05-21",
+          "event": "Researchers published a test of a digital twin framework for hoisting safety on a large prefabricated building project, fusing data from the hoisting site (cameras, environmental sensors, crane recorders, RFID) with the virtual model.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/1424-8220/21/11/3583",
+            "title": "Digital Twin-Based Safety Risk Coupling of Prefabricated Building Hoisting"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021-05",
+          "event": "Kajima presented 3D K-Field, which shows the live positions of workers and equipment from IoT data on a 3D BIM model of the building site, and reported it was already in use on more than 10 projects.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dev.classmethod.jp/articles/aws-summit-online-2021-cus-37/",
+            "title": "建設現場の遠隔管理をスマートに 〜建設現場のデジタルツインを実現〜 (CUS-37) #AWSSummit"
           }
         }
       ],
@@ -6178,11 +6317,20 @@
         "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
       },
       "description": [
-        "Sponge City design transforms urban areas into permeable landscapes capable of naturally absorbing, purifying, and storing rainwater. Key components include green roofs, permeable pavements, constructed wetlands, rain gardens, and expanded urban greenery. These elements work in concert to capture rainfall, filter pollutants, and retain water, which can then be released or reused, mitigating the impact of heavy precipitation.",
-        "This approach directly addresses the limitations of traditional urban drainage systems, which are often overwhelmed by impervious surfaces, leading to frequent and damaging floods. By reducing the strain on conventional infrastructure, Sponge Cities enhance urban resilience against both excessive water during wet periods and water scarcity during droughts. Furthermore, the integration of green infrastructure promotes biodiversity, increases green spaces, and improves the overall quality of life for residents.",
-        "As of late 2026, Sponge City strategies are experiencing expanding adoption, supported by national and regional policies. However, challenges remain. These measures can become saturated during extreme storm events, and prolonged standing water may create conditions conducive to mosquito breeding, necessitating careful planning and maintenance."
+        "Green roofs, permeable pavements, rain gardens and constructed wetlands let a sponge city take in rain instead of sending it all to drains. Water soaks into these surfaces and plantings, which filter out pollutants. Some of it replenishes groundwater, and stored water can be released or reused later.",
+        "The design eases flooding where hard surfaces would overwhelm ordinary drainage, and it keeps water available for dry periods. Its limit is capacity: an extreme storm can saturate the surfaces and stores."
       ],
       "history": [
+        {
+          "level": 1,
+          "reached_on": "1933",
+          "event": "Robert Horton published the infiltration principle: the ground surface divides rainfall between water that soaks in and water that takes another course.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hess.copernicus.org/articles/25/851/2021/hess-25-851-2021.html",
+            "title": "Beven (2021), review of Horton's 1933 infiltration paper, HESS 25, 851"
+          }
+        },
         {
           "level": 2,
           "reached_on": "1990",
@@ -6191,6 +6339,26 @@
           "source": {
             "url": "https://en.wikipedia.org/wiki/Low-impact_development_(U.S._and_Canada)",
             "title": "Low-impact development (U.S. and Canada)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995",
+          "event": "Washington State researchers ran soil column experiments showing that infiltration soils remove cadmium, copper, lead and zinc from highway runoff.",
+          "confidence": "high",
+          "source": {
+            "url": "https://rosap.ntl.bts.gov/view/dot/13434",
+            "title": "Assessment of Groundwater Pollution Potential Resulting From Stormwater Infiltration BMPs"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1995",
+          "event": "University of Guelph built four instrumented parking pavements, including porous pavers with infiltration cells, and tested them in the laboratory and in a parking lot.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.chijournal.org/R183-24",
+            "title": "Provision of Parking Lot Pavement for Surface Water Pollution Control Studies"
           }
         },
         {
@@ -6255,8 +6423,8 @@
         "caption": "With LED light and climate control, crops can grow all year inside the city, and recirculating the water keeps waste down."
       },
       "description": [
-        "Urban agriculture, also known as urban farming, addresses urban challenges like food insecurity and environmental degradation by producing food within city limits. Techniques include vertical farming in stacked layers, underground farming in repurposed subterranean spaces, rooftop gardens on underutilised surfaces, and hydroponics using nutrient-rich water instead of soil.",
-        "These systems leverage controlled environments with LED lighting and climate control for year-round growth, advanced irrigation for rooftop gardens, and water recirculation in hydroponics to minimise waste and maximise yields. As urban populations expand, these methods offer a sustainable solution for fresh produce, reducing transportation emissions, mitigating urban heat island effects, and fostering community connection to food sources."
+        "City farms use soil plots, rooftop gardens or indoor systems, including repurposed underground spaces. Vertical farms stack crops in layers, and hydroponics feeds the roots with nutrient-rich water instead of soil. Indoors, LED light and climate control allow growth all year, while recirculating the water reduces waste.",
+        "Food grown close to the people who eat it can add to the local supply and travels a shorter distance. Urban farming complements rural agriculture and can also recycle city waste and support biodiversity."
       ],
       "history": [
         {
@@ -6371,11 +6539,30 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
-        "New carbon-accounting platforms plug directly into ERP, procurement, IoT meters, and logistics systems to map Scope 1–3 emissions in near real time. They ingest utility bills, fuel purchases, supplier spend, and even product-level bills of materials, applying emissions factors or requesting primary data via supplier portals. Built-in controls handle CSRD, SEC, and ISSB disclosure formats, generate audit-ready trails, and simulate how efficiency projects, PPAs, or material swaps affect targets.",
-        "Enterprises use these tools to design abatement roadmaps, embed carbon costs into budgeting, and issue sustainability-linked loans with automated KPI tracking. Procurement teams can send surveys or APIs to suppliers, benchmark them, and co-develop reductions. SMEs access simplified workflows and financed services, democratizing access to credible accounting. Integration with carbon marketplaces, offsets, and internal carbon pricing allows smooth execution once reduction opportunities are identified.",
-        "Although TRL 7, challenges remain around data quality, supplier engagement, and assurance. Regulators and investors demand independent verification, pushing platforms to partner with audit firms and adopt open data schemas (WBCSD PACT, OpenFootprint). As supply-chain pressure mounts and digital product passports emerge, next-gen accounting will shift from compliance overhead to a strategic operating system for decarbonization."
+        "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
+        "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
       "history": [
+        {
+          "level": 1,
+          "reached_on": "1970",
+          "event": "Wassily Leontief extended input-output analysis to environmental repercussions, a basic method for attributing pollution to economic activity along supply chains.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dspace.stir.ac.uk/handle/1893/7702",
+            "title": null
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1978",
+          "event": "Ruedi Müller-Wenk developed ecological accounting using the Rorschach food company where they were technical director (Frisco, formerly Roco) as the worked example, and published it in 1978.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.unisg.ch/en/newsdetail/news/obituary-for-ruedi-mueller-wenk/",
+            "title": "Obituary for Ruedi Müller-Wenk"
+          }
+        },
         {
           "level": 8,
           "reached_on": "2007-06-05",
@@ -6420,63 +6607,6 @@
         }
       ]
     },
-    "tech:climate-adaptation-infrastructure-84b77af2-4b66-489b-8798-24d770fd998f": {
-      "level": 6,
-      "explainer": "climate-adaptation-infrastructure",
-      "explainer_text": {
-        "headline": "Permeable concrete lets rain pass through the pavement instead of holding it on top.",
-        "caption": "It is one of the materials that help infrastructure cope with shifting rainfall and extreme weather."
-      },
-      "description": [
-        "This infrastructure is engineered to accommodate dynamic and unpredictable shifts in temperature, precipitation, sea levels, and extreme weather. It incorporates flexibility and redundancy, such as adaptable coastal defenses, drought-resistant agricultural systems, and resilient energy grids with distributed generation. Advanced materials like permeable concrete and corrosion-resistant alloys, informed by climate modeling and sensor networks, are crucial for longevity and responsiveness.",
-        "The strategic imperative arises from environmental disruption threatening state capacity and stability. Coastal cities, agricultural regions, and energy systems face risks from sea-level rise, water scarcity, and extreme temperatures. Adaptive infrastructure maintains territorial integrity, economic productivity, and avoids climate-driven displacement, reducing reliance on costly disaster recovery.",
-        "Deployment varies across areas such as coastal adaptation (for example in the Netherlands) and water management. Agricultural resilience and grid hardening are also advancing. Integration into planning is becoming standard, with multilateral banks conditioning financing on resilience. As climate impacts intensify, adaptive infrastructure is essential for national security and economic competitiveness."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1990-11",
-          "event": "IPCC Response Strategies Working Group report formulates coastal adaptation options: protection with hard structures (sea walls, dikes), accommodation and retreat, and urges design for sea level rise.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://papers.risingsea.net/IPCC-1990-Strategies-for-Adaption-to-Sea-Level-Rise.html",
-            "title": "IPCC 1990 Strategies for Adaption to Sea Level Rise"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1998",
-          "event": "Boston's Deer Island Wastewater Treatment Plant completes its 1989-1998 redesign and construction, with key portions raised 1.9 feet to allow for sea level rise.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://eri.iu.edu/erit/case-studies/boston-raises-wastewater-facility-avoid-inundation.html",
-            "title": "Boston Raises Wastewater Facility to Avoid Inundation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
-        }
-      ]
-    },
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
@@ -6485,11 +6615,20 @@
         "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
       },
       "description": [
-        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
-        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
-        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
+        "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
+        "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
       ],
       "history": [
+        {
+          "level": 2,
+          "reached_on": "2002-10-21",
+          "event": "Rockwell Automation filed (priority date) a patent application on intrusion detection for industrial controller networks, including network-based detection with industrial protocol signatures. It reports no experiment.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/EP1414215A2/en",
+            "title": "System and methodology providing automation security protocols and intrusion detection in an industrial controller environment"
+          }
+        },
         {
           "level": 3,
           "reached_on": "2006-11",
@@ -6508,6 +6647,16 @@
           "source": {
             "url": "https://csl.sri.com/projects/dates/",
             "title": "DATES: Detection and Analysis of Threats to the Energy Sector"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015-04-28",
+          "event": "Darktrace announced that its Industrial Immune System for SCADA threat detection was already rolled out at the power generator Drax, extending monitoring from corporate IT into SCADA.",
+          "confidence": "high",
+          "source": {
+            "url": "https://darktrace.com/news/darktrace-launches-industrial-immune-system-for-critical-infrastructure",
+            "title": "Darktrace Launches Industrial Immune System for Critical Infrastructure"
           }
         },
         {
@@ -6554,6 +6703,79 @@
         }
       ]
     },
+    "tech:daytime-radiative-cooling-surfaces-e3bb0516-e758-5090-a53f-77d7eb965ffe": {
+      "level": 8,
+      "description": [
+        "A daytime radiative cooling surface first reflects most of the sunlight that hits it. It also gives off heat as infrared light at wavelengths that pass through the atmosphere into space. When this loss exceeds the absorbed sunlight, the surface drops below air temperature in full sun without using electricity.",
+        "On buildings, the aim is to reduce the need for air conditioning, going further than cool roofs that only reflect more sunlight. The same effect works against the building in cold weather, where rejecting the sun's warmth raises the need for heating."
+      ]
+    },
+    "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
+      "level": 8,
+      "explainer": "digital-curb-management",
+      "explainer_text": {
+        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
+        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
+      },
+      "description": [
+        "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
+        "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1954",
+          "event": "William Vickrey recommended market pricing for curb parking, with the price varying with demand. This is the basic principle of allocating curb space dynamically. The source is a later account by Donald Shoup, not the 1954 paper.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cato-unbound.org/2011/04/25/donald-shoup/right-price-curb-parking",
+            "title": "The Right Price for Curb Parking"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2012-09-21",
+          "event": "PARC filed a patent for just-in-time loading zone parking: a delivery driver books a curb space ahead of arrival, an occupancy sensor checks the space, and the space returns to short-term parking after the delivery.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US9213957",
+            "title": "US9213957B2 - Computer-implemented system and method for providing just-in-time loading zone parking"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-08",
+          "event": "DDOT ran a three-month curbFlow pilot in Washington, DC. Nine commercial loading zones replaced curb parking, and drivers reserved loading time online, on demand or in advance. DDOT reported a 64% drop in double parking.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.smartcitiesdive.com/news/curbflow-pilot-reduced-double-parking-in-dc-by-64/567268/",
+            "title": "curbFlow pilot reduced double parking in DC by 64%"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-04-06",
+          "event": "Populus won a Sourcewell cooperative Curb Management Contract, so agencies can buy its Curb Manager platform. The platform digitizes curb regulations, offers APIs to monitor curb activity, and provides analytics for dynamic management and digital permits.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.parking-mobility.org/news/populus-awarded-contract-through-sourcewell-to-support-smart-grant-recipients",
+            "title": "Populus Awarded Parking and Curbside Management Contract through Sourcewell to Support SMART Grant Recipients"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "U.S. cities are embracing “curb management” tech as e-commerce, food delivery, and rideshare services crowd building-front spaces.",
+          "verdict": "faded",
+          "about": {
+            "title": "Pricing the Curb",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-249"
+        }
+      ]
+    },
     "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
       "level": 7,
       "explainer": "digital-twin-water-networks",
@@ -6562,11 +6784,30 @@
         "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
       },
       "description": [
-        "Digital twin water networks create precise virtual replicas of physical water distribution systems by integrating advanced hydraulic modeling software with real-time data from IoT sensors. These sensors continuously monitor parameters like flow rates, pressure levels, and water quality, feeding information into computational models that mirror the actual network's behavior. This allows operators to visualize system performance and identify anomalies that signal impending failures, such as unusual pressure fluctuations that precede pipe bursts.",
-        "The primary benefit is shifting water utilities from reactive to predictive operational models. Early warning capabilities enable maintenance teams to address issues before they escalate into costly emergencies or service disruptions. Digital twins also facilitate \"what-if\" scenario testing for proposed changes and optimize pressure management, reducing leakage and energy consumption. This data-driven approach supports more efficient resource allocation and infrastructure investment prioritization.",
-        "Several water utilities are deploying these systems, often starting with pilot programs before expanding. Adoption is driven by aging infrastructure, climate variability, and the need for water conservation. As sensor costs decline and computational capabilities improve, digital twin water networks are becoming integral to smart city infrastructure for holistic resource management and sustainability."
+        "Sensors in the pipe network measure flow, pressure and water quality and feed the readings into a hydraulic model. The model mirrors how the real network behaves and gives operators one view of the whole system. Unusual patterns, such as pressure swings that can precede a burst pipe, point to developing faults.",
+        "Water utilities can use the twin to repair problems early instead of reacting after a failure. Operators can also try proposed changes on the model first and adjust pressure to reduce leaks and energy use."
       ],
       "history": [
+        {
+          "level": 1,
+          "reached_on": "1936-11",
+          "event": "Hardy Cross at the University of Illinois publishes an iterative method for calculating flows in pipe networks, the principle behind computer models of water distribution.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Hardy_Cross_method",
+            "title": "Hardy Cross method"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1975",
+          "event": "Fallside and Perry propose on-line hierarchical control of a water supply network on a central computer, with pumping control, demand forecasting and anomalous-load detection, linked to the plant by telemetry.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1049/piee.1975.0121",
+            "title": "Hierarchial model for water-supply-system control"
+          }
+        },
         {
           "level": 3,
           "reached_on": "1984",
@@ -6579,12 +6820,12 @@
         },
         {
           "level": 6,
-          "reached_on": "1997",
-          "event": "SEDIF and Générale des Eaux put CME phase II into service in the Paris-suburb control centre. It links SCADA to a hydraulic and water-quality simulator, and on-line simulations run in parallel to the real network to detect anomalies. The network serves about 4 million people.",
+          "reached_on": "1989-07",
+          "event": "Coulbeck and Orr report a real-time control scheme with complete system simulation, implemented as part of the management facility of a UK city water distribution network.",
           "confidence": "medium",
           "source": {
-            "url": "https://doi.org/10.1051/lhb/1999027",
-            "title": "Le centre des mouvements de l'eau (CME), simulateur du comportement hydraulique et qualité du réseau du Syndicat des Eaux d'Ile de France (La Houille Blanche, 1999)"
+            "url": "https://api.openaire.eu/search/publications?doi=10.1016/S1474-6670(17)54416-X&format=json",
+            "title": "Real-Time Optimized Control of a Water Distribution System"
           }
         },
         {
@@ -6629,12 +6870,30 @@
         "caption": "Excess water leaves through a drainage layer above a waterproof membrane that keeps the building dry."
       },
       "description": [
-        "These concepts, also known as living roofs or eco-roofs, present an innovative solution to some urban problems. Cities today face challenges such as air pollution, urban heat islands, stormwater runoff, and limited green space. Traditional roofing materials absorb heat and contribute to higher temperatures in urban areas while also offering no benefits for water absorption or air quality improvement. Green roofs address these issues by transforming rooftops into living ecosystems.",
-        "A green roof consists of a vegetative layer grown on a rooftop. This layer typically includes a waterproof membrane, a drainage system, a growing medium, and plants. By replacing conventional roofing materials with greenery, green roofs offer a multitude of benefits. They work by absorbing rainwater, providing insulation, creating a habitat for wildlife, and helping to lower urban air temperatures. Moreover, green roofs can improve the aesthetic appeal of buildings, contributing to a more pleasant urban environment.",
-        "The functioning of green roofs is simple yet highly effective. The waterproof membrane prevents water from leaking into the building, while the drainage layer ensures excess water is efficiently managed. The growing medium supports plant life, and the plants themselves are chosen for their ability to thrive in rooftop conditions. These plants absorb rainwater, reducing runoff and decreasing the burden on urban drainage systems. Additionally, by insulating buildings, green roofs can reduce heating and cooling costs, making them a sustainable option for energy efficiency.",
-        "As urban areas continue to grow, the demand for sustainable infrastructure solutions increases. Green roofs help mitigate the adverse effects of urbanisation, such as increased air pollution and higher temperatures. They also contribute to biodiversity by providing habitats for birds, insects, and other wildlife in densely populated areas. Furthermore, by enhancing the aesthetic value of buildings, green roofs can improve the overall quality of life for city dwellers."
+        "A green roof is built in layers. The waterproof membrane keeps water out of the building, and a drainage layer above it carries off the excess. On top, a growing medium supports plants chosen to thrive in rooftop conditions. The medium and plants take up rain, and the whole assembly insulates the roof.",
+        "Unlike a conventional roof that absorbs heat and sheds rain, a planted one holds back runoff from city drains and helps cool its surroundings. It can also cut heating and cooling needs and give birds and insects a habitat."
       ],
       "history": [
+        {
+          "level": 1,
+          "reached_on": "0065",
+          "event": "Seneca's Moral Letter 122 reports that people grow trees on top of walls and raise whole 'forests' on the roofs and battlements of their houses. It records that vegetation can grow on buildings, in a moral complaint.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_122",
+            "title": "Moral Letters to Lucilius, Letter 122"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1722",
+          "event": "Paul Jacob Marperger's tract 'Altanen' promoted flat roofs as cheaper than pitched roofs and proposed that a small garden could be laid out on them.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.derdichtebau.de/blog/geschichte-des-flachdaches/",
+            "title": "Geschichte des Flachdachs"
+          }
+        },
         {
           "level": 6,
           "reached_on": "1780",
@@ -6697,11 +6956,20 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
-        "Grid digital twins are dynamic virtual replicas of electrical power systems, integrating real-time operational data with advanced simulation and physical modeling. They continuously ingest data from SCADA, AMI, and asset management systems to mirror grid conditions. This fusion of physics-based models and machine learning enables operators to test interventions and predict system responses with high accuracy.",
-        "The increasing complexity of modern grids, driven by variable renewables, distributed generation, and EV charging, challenges traditional planning tools. Digital twins offer a safe virtual environment to test contingency scenarios, evaluate infrastructure investments, validate new control algorithms, and optimize maintenance by predicting equipment degradation. This capability is crucial for maintaining reliability and accommodating cleaner, more flexible power systems.",
-        "Major utilities are deploying these platforms to support planning and operations, with early successes in renewable integration and outage response. As grids become more decentralized, digital twins are vital for stress-testing resilience against extreme weather and coordinating complex interactions across transmission, distribution, and smart devices."
+        "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
+        "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
       "history": [
+        {
+          "level": 2,
+          "reached_on": "2018-06",
+          "event": "Brosinsky, Westermann and Krebs proposed a digital twin centric power system control center architecture, built on a dynamic simulation engine called the dynamic digital mirror.",
+          "confidence": "high",
+          "source": {
+            "url": "https://doi.org/10.1109/ENERGYCON.2018.8398846",
+            "title": "Recent and prospective developments in power system control centers: Adapting the digital twin technology for application in power system control centers"
+          }
+        },
         {
           "level": 3,
           "reached_on": "2019-09-11",
@@ -6766,82 +7034,6 @@
         }
       ]
     },
-    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
-      "level": 9,
-      "explainer": "micromobility",
-      "explainer_text": {
-        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
-        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
-      },
-      "description": [
-        "Micromobility refers to compact, usually electrically assisted vehicles designed for short urban journeys, spanning docked and dockless shared e-scooters, e-bikes, and light electric cargo trikes. Connected fleet telematics and swappable batteries have turned micromobility into an established urban transit layer.",
-        "Cities deploy micromobility to cut short car trips, feed rail and bus corridors, and decarbonize urban parcel delivery. Adoption and safety rely heavily on dedicated street infrastructure, clear municipal permitting, and battery fire-safety standards."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1881-04-19",
-          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
-            "title": "Gustave Trouvé"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1965",
-          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
-            "title": "Bicycle-sharing system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993-11-01",
-          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
-          "confidence": "high",
-          "source": {
-            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
-            "title": "Yamaha Motor history: PAS"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2008",
-          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
-            "title": "Electric bicycle"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Micromobility",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
-        },
-        {
-          "year": 2024,
-          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
-          "verdict": null,
-          "about": {
-            "title": "Micromobility",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
-        }
-      ]
-    },
     "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407": {
       "level": 8,
       "explainer": "mobility-as-a-service-superapps",
@@ -6850,9 +7042,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
-        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
-        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
-        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
+        "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
+        "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
       "history": [
         {
@@ -6867,12 +7058,12 @@
         },
         {
           "level": 7,
-          "reached_on": "2015-05",
-          "event": "SMILE in Vienna, led by Wiener Stadtwerke and ÖBB with 16 mobility partners, presents results of its real-life user test of an integrated mobility app. The page gives May 2015 for the results, not for the trial start.",
-          "confidence": "low",
+          "reached_on": "2013",
+          "event": "UbiGo trial in Gothenburg: households buy a prepaid bundle of public transit, car sharing, taxi and bike trips in one service for about six months (Go:Smart project).",
+          "confidence": "medium",
           "source": {
-            "url": "https://smartcity.wien.gv.at/en/smile-2",
-            "title": "SMILE"
+            "url": "https://its-feed.com/articles/mobility-as-a-service/",
+            "title": "Mobility as a service: what actually stuck"
           }
         },
         {
@@ -6927,9 +7118,8 @@
         "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
       },
       "description": [
-        "Participatory Planning Platforms leverage digital tools to democratize urban planning, moving beyond traditional top-down approaches. These platforms integrate interactive visualizations, surveys, and deliberation features, often using GIS and 3D modeling, to allow residents to engage with spatial development proposals. By making planning documents accessible and visual, they facilitate community input, addressing local needs and potential inequalities.",
-        "The value lies in scaling participation beyond limited public hearings. Web and mobile interfaces allow residents to explore proposals, understand trade-offs, and contribute ideas conveniently. Advanced systems connect with urban digital twins for real-time impact analysis, surfacing concerns early. This transparency and documented feedback provide richer data for planners and empower diverse voices.",
-        "Cities are deploying these platforms with varying sophistication, from feedback gathering to comprehensive digital governance. While challenges like digital access and ensuring representative input persist, these tools are crucial for balancing expert knowledge with local wisdom in urban development, fostering socially legitimate and technically sound projects."
+        "A participation platform puts planning documents online as interactive maps or 3D models, often built on geographic information systems. Residents explore a proposal, then respond through surveys, comments or discussion features. Planners receive these contributions as a documented record of community priorities. Some versions link to a digital twin of the city to show effects on traffic, sunlight or green space.",
+        "These platforms let people take part at times and in formats that suit them, and help planners spot concerns early. Their built-in limit is the online channel itself: residents without digital access are left out, so the comments may not represent the whole community."
       ],
       "history": [
         {
@@ -6992,9 +7182,8 @@
         "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
       },
       "description": [
-        "Predictive maintenance AI uses machine learning to analyze equipment sensor data and forecast failures before they occur. Models are trained on historical failure patterns plus real-time sensor data, from vibration sensors, thermal imaging, acoustic monitors, oil analysis and telemetry. Sensor inputs include vibration, acoustic signatures, temperature and pressure data. The systems detect early signs of equipment degradation and subtle patterns that indicate developing problems. Advanced implementations use anomaly detection, time-series forecasting and classification to diagnose failure modes. The technology also integrates with CMMS to automate work order generation and optimize maintenance schedules.",
-        "Traditional maintenance is either reactive or time-based preventive: reactive maintenance leads to catastrophic failures, and time-based maintenance wastes parts that still have remaining life. Unplanned equipment failures cause production downtime, emergency repairs and safety risks. Predictive maintenance lets operators schedule maintenance proactively during planned downtime instead of reactively. It enables a shift from reactive or time-based maintenance to condition-based and predictive maintenance. Condition-based strategies extend equipment lifespan, cut spare parts inventory costs and let crews plan work.",
-        "As of 2026, manufacturers, utilities and transportation companies are deploying these systems. Early adopters report significant improvements in asset availability. Equipment makers embed sensors and connectivity in new machinery, while retrofit solutions serve legacy assets. Cloud-based platforms offer predictive maintenance as a service, which lowers barriers for mid-sized operators. Digital twin simulations and edge computing analysis on the equipment are evolving parts of the technology. The main limit is cost, since the technology requires significant investment in sensors, data infrastructure and expertise."
+        "Sensors on a machine record signals such as vibration, sound, temperature and pressure, and oil analysis can add more. Models learn from past failures, then search the incoming readings for subtle changes that signal wear. Some also identify the kind of fault and create a work order in the maintenance management system.",
+        "A forecast lets crews repair equipment during planned downtime. The usual alternatives are to wait for a breakdown, or to replace parts on a fixed calendar while they still have useful life."
       ],
       "history": [
         {
@@ -7025,6 +7214,26 @@
           "source": {
             "url": "https://www.osti.gov/biblio/6981648",
             "title": "Early detection of incipient faults in power plants using accelerated neural network learning"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "Siemens Corporate Research (Petsche et al.) reports laboratory tests in which a neural-network autoassociator, trained on healthy motor spectra, flags faulty induction motors to detect imminent failure; the team had designed and built a monitoring system around it.",
+          "confidence": "high",
+          "source": {
+            "url": "https://proceedings.neurips.cc/paper_files/paper/1995/hash/062ddb6c727310e76b6200b7c71f63b5-Abstract.html",
+            "title": "A Neural Network Autoassociator for Induction Motor Failure Prediction"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1997-07",
+          "event": "Argonne National Laboratory and co-authors present the MSET model-based fault detection system applied to operating data from the Crystal River-3 nuclear power plant, detecting a range of signal disturbances.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.osti.gov/biblio/481606",
+            "title": "Application of a model-based fault detection system to nuclear plant signals"
           }
         },
         {
@@ -7067,11 +7276,20 @@
         "caption": "Early deployments show 15-30% energy reductions and improved occupant comfort."
       },
       "description": [
-        "Smart Retrofit Platforms address the challenge of modernizing vast existing building stock, which was built before current energy management and IoT capabilities. These platforms provide standardized, modular kits that integrate sensors, actuators, and connectivity into older structures without extensive construction. The approach aims to reduce costs and complexity, making upgrades accessible beyond premium properties.",
-        "The value proposition includes integrated hardware, pre-validated control strategies, and automated commissioning. Many platforms offer outcome-based models, financing through energy savings, and performance guarantees, removing capital expenditure and ROI uncertainty for building owners. This makes modernization feasible for mid-market commercial, multifamily, and institutional buildings.",
-        "Early deployments show 15-30% energy reductions and improved occupant comfort. These solutions are crucial for regulatory compliance regarding building emissions and energy disclosure, aligning with decarbonization goals and smart city integration. Maturing wireless, edge AI, and interoperability standards will further enhance their cost-effectiveness and adoption."
+        "Wireless sensors in a retrofit kit measure temperature, occupancy and air quality. Computers on site and cloud software analyze the readings. Actuators on the heating, ventilation and lighting systems then change setpoints, match ventilation to demand and adjust equipment schedules.",
+        "The kits are for cutting energy use and improving comfort in buildings that would be costly or wasteful to replace. They rely on standard, pre-tested control methods instead of custom engineering for each site. Better control changes how old equipment runs, but leaves the equipment itself in place."
       ],
       "history": [
+        {
+          "level": 2,
+          "reached_on": "1937",
+          "event": "Stuart Seeley (RCA) filed a patent for switching devices from a remote point by signals sent over a building's existing power wiring, so that no new control wiring has to be installed.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US2177843",
+            "title": "US2177843A - Remote control system over power lines"
+          }
+        },
         {
           "level": 3,
           "reached_on": "2001",
@@ -7124,9 +7342,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
-        "Urban digital twins combine GIS, IoT sensors and simulation to build dynamic 3D replicas of cities or districts. Unlike static architectural models, BIM, static maps and traditional planning models, they continuously ingest live data.",
-        "Planners can use twins to simulate scenarios such as new transit lines, traffic effects and evacuation before building. For climate adaptation, twins can model flooding and urban heat under different scenarios. Urban data and decisions are fragmented across agencies working in silos, and twins provide a common operating picture. Intuitive visualizations support public engagement and inclusive planning.",
-        "As of July 2025, early implementations existed in several municipalities, for uses from construction coordination to energy grid optimization. As of December 2025, adoption is still limited, and the EU Smart Cities Marketplace report states that few EU Smart City projects have integrated digital twins. The report advises phased pilots."
+        "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
+        "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
       "history": [
         {
@@ -7271,11 +7488,20 @@
         "caption": "Sensors time the spray to heat events, and evaporative cooling can lower local temperatures by several degrees."
       },
       "description": [
-        "Urban irrigation uses smart, sensor-controlled sprinkler and misting systems across parks, rooftops, roads and building facades. Modern systems integrate IoT, sensors and cloud platforms to monitor and manage irrigation in real time. They use weather data, temperature sensors and soil moisture monitors to optimize water application. Advanced systems can activate during heat events or before predicted rainfall in response to real-time conditions. The approach extends traditional agricultural irrigation techniques to city environments.",
-        "Irrigation cools surfaces through evaporative cooling, and road sprinklers lower the temperature of asphalt surfaces. On rooftops, irrigation creates cooler microclimates via vegetation that absorbs heat. Urban irrigation can reduce local temperatures by several degrees. This addresses the urban heat island effect, where cities are significantly warmer than their surroundings. Cities also face higher temperatures and more frequent, intense rainfall due to climate change. Irrigation suppresses dust, which improves air quality by reducing particulates. It also maintains vegetation that provides additional cooling and air quality benefits. Applications include supporting urban agriculture and green infrastructure.",
-        "Cities worldwide are deploying urban irrigation systems as part of climate adaptation strategies. As of October 2025, the technology was at TRL 7 and commercially deployed in various cities. Challenges include water availability and cost, water quality, waste and maintenance."
+        "Sensors in the irrigation network track temperature and soil moisture, and a controller combines these readings with weather data. It releases water through sprinklers, misters or drip lines, for example during a heat event. As water evaporates from pavement, soil or plants, it carries heat away.",
+        "Cities use water this way to ease the urban heat island, their extra warmth compared with surrounding land, and to keep vegetation alive. The limit is water itself: the cooling depends on a steady supply of suitable quality."
       ],
       "history": [
+        {
+          "level": 1,
+          "reached_on": "1755",
+          "event": "William Cullen reported in Scotland that evaporating fluids produces cooling, the principle behind cooling surfaces by watering them.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iifiir.org/en/fridoc/scotsman-cullen-built-on-boyle-s-work-105614",
+            "title": "Scotsman Cullen built on Boyle's work"
+          }
+        },
         {
           "level": 2,
           "reached_on": "1910-07-12",
@@ -7338,9 +7564,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
-        "Mobility-as-a-Service (MaaS) superapps address the fragmentation of travel services by consolidating journey planning, ticketing, visa assistance, and payments across all modes of transport into a single digital platform. These platforms act as integration layers, connecting airlines, rail, public transit, ride-hailing, and accommodation providers through standardized APIs.",
-        "They aggregate real-time data to offer optimized multimodal journey options based on user preferences like cost or speed. The architecture combines routing algorithms, payment orchestration, and identity management for seamless transitions between services. By abstracting complexity, users manage entire journeys via one interface, often with unified support. Advanced versions include services like travel insurance and local currency conversion.",
-        "Several MaaS superapp initiatives are active, with early adoption seen in Nordic and Southeast Asian markets. Success hinges on extensive partnerships, robust data infrastructure, and supportive regulatory frameworks for interoperability. These platforms align with platform economies and subscription models, potentially becoming primary interfaces for tourism and business travel."
+        "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
+        "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
       "history": [
         {
@@ -7355,12 +7580,12 @@
         },
         {
           "level": 7,
-          "reached_on": "2015-05",
-          "event": "SMILE in Vienna, led by Wiener Stadtwerke and ÖBB with 16 mobility partners, presents results of its real-life user test of an integrated mobility app. The page gives May 2015 for the results, not for the trial start.",
-          "confidence": "low",
+          "reached_on": "2013",
+          "event": "UbiGo trial in Gothenburg: households buy a prepaid bundle of public transit, car sharing, taxi and bike trips in one service for about six months (Go:Smart project).",
+          "confidence": "medium",
           "source": {
-            "url": "https://smartcity.wien.gv.at/en/smile-2",
-            "title": "SMILE"
+            "url": "https://its-feed.com/articles/mobility-as-a-service/",
+            "title": "Mobility as a service: what actually stuck"
           }
         },
         {
@@ -7415,9 +7640,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
-        "Urban digital twins combine GIS, IoT sensors and simulation to build dynamic 3D replicas of cities or districts. Unlike static architectural models, BIM, static maps and traditional planning models, they continuously ingest live data.",
-        "Planners can use twins to simulate scenarios such as new transit lines, traffic effects and evacuation before building. For climate adaptation, twins can model flooding and urban heat under different scenarios. Urban data and decisions are fragmented across agencies working in silos, and twins provide a common operating picture. Intuitive visualizations support public engagement and inclusive planning.",
-        "As of July 2025, early implementations existed in several municipalities, for uses from construction coordination to energy grid optimization. As of December 2025, adoption is still limited, and the EU Smart Cities Marketplace report states that few EU Smart City projects have integrated digital twins. The report advises phased pilots."
+        "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
+        "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
       "history": [
         {
@@ -7554,69 +7778,150 @@
         }
       ]
     },
-    "tech:aerial-urban-gondola-73476efe-f349-4744-9739-7a5866566f2b": {
-      "level": 9,
-      "explainer": "aerial-urban-gondola",
+    "tech:climate-adaptation-infrastructure-84b77af2-4b66-489b-8798-24d770fd998f": {
+      "level": 6,
+      "explainer": "climate-adaptation-infrastructure",
       "explainer_text": {
-        "headline": "Cabins move continuously along a cable, above the traffic that clogs the street.",
-        "caption": "The trip bypasses road congestion, giving a direct and often faster route."
+        "headline": "Permeable concrete lets rain pass through the pavement instead of holding it on top.",
+        "caption": "It is one of the materials that help infrastructure cope with shifting rainfall and extreme weather."
       },
       "description": [
-        "Aerial urban gondolas, also known as cable cars or aerial trams, are cable-suspended transit systems that move passengers above street-level traffic. These systems consist of cabins suspended on cables anchored to towers, with stations for boarding. The cabins are typically electrically powered and move continuously along the cable, ensuring a steady flow and minimizing wait times. By utilizing underused airspace, gondolas bypass traffic congestion, offering a direct and often faster transit option.",
-        "These systems address the growing challenges of urban congestion and limited space for new road infrastructure. As of April 2025, cable cars have emerged as a viable alternative to traditional public transit, which frequently suffers from delays and overcrowding. Gondolas significantly reduce travel times, alleviate traffic congestion, and contribute to improved air quality by decreasing reliance on fossil-fuel vehicles, as noted in August 2025.",
-        "By January 2026, urban gondolas are increasingly integrated into existing public transport networks, providing crucial last-mile connectivity. They enhance accessibility, particularly in hilly urban environments, and serve as a compact, electric transit solution for dense city centers."
+        "Adaptive designs build in spare capacity and room for later change, so a system can cope with conditions that are hard to predict. Coastal defenses can be adjusted, and power grids draw on generators spread across many sites. Permeable concrete lets rain pass through pavement, while climate models and sensor networks inform the design and its upkeep.",
+        "The purpose is to protect cities, farming regions and energy systems from rising seas, water scarcity and extreme temperatures. Instead of relying on repairs after a disaster, it prepares structures for the damage in advance."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1616",
-          "event": "Fausto Veranzio's Machinae Novae (Venice, 1615/1616) illustrates a bi-cable passenger ropeway, the first recorded design of a passenger aerial lift.",
+          "reached_on": "1990-11",
+          "event": "IPCC Response Strategies Working Group report formulates coastal adaptation options: protection with hard structures (sea walls, dikes), accommodation and retreat, and urges design for sea level rise.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Cable_transport",
-            "title": "Cable transport"
+            "url": "https://papers.risingsea.net/IPCC-1990-Strategies-for-Adaption-to-Sea-Level-Rise.html",
+            "title": "IPCC 1990 Strategies for Adaption to Sea Level Rise"
           }
         },
         {
           "level": 6,
-          "reached_on": "1885",
-          "event": "Leonardo Torres Quevedo built his first aerial cableway prototype at Portolín (Molledo), about 40 m span, carrying one person in a suspended chair, with a pair of cows as traction. Sources differ on the date (1885 or 1887).",
-          "confidence": "low",
+          "reached_on": "1998",
+          "event": "Boston's Deer Island Wastewater Treatment Plant completes its 1989-1998 redesign and construction, with key portions raised 1.9 feet to allow for sea level rise.",
+          "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Leonardo_Torres_Quevedo",
-            "title": "Leonardo Torres Quevedo"
+            "url": "https://eri.iu.edu/erit/case-studies/boston-raises-wastewater-facility-avoid-inundation.html",
+            "title": "Boston Raises Wastewater Facility to Avoid Inundation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
+        }
+      ]
+    },
+    "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
+      "level": 9,
+      "explainer": "micromobility",
+      "explainer_text": {
+        "headline": "A small, light electric vehicle gets through crowded streets by bypassing the traffic.",
+        "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
+      },
+      "description": [
+        "Micromobility vehicles carry one rider or a small load, often with an electric motor that drives or assists the wheels. They are privately owned or shared through fleets, with or without docking stations. Shared fleets use connected telematics to track their vehicles, and swappable batteries let an empty pack be exchanged for a charged one.",
+        "They replace short car trips and delivery vans, and connect riders to rail and bus lines. Their small size lets them move through crowded streets and take little parking space. The same light, slow design confines them mainly to short distances."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1881-04-19",
+          "event": "Gustave Trouvé tested an electric tricycle (Siemens motor, lead-acid batteries on a pedal tricycle) on rue Valois in central Paris.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Gustave_Trouv%C3%A9",
+            "title": "Gustave Trouvé"
           }
         },
         {
           "level": 7,
-          "reached_on": "1907-09-30",
-          "event": "The Mount Ulia aerial ropeway in San Sebastián, designed by Leonardo Torres Quevedo, opened to the public on 30 September 1907 and carried passengers until 1917.",
-          "confidence": "low",
+          "reached_on": "1965",
+          "event": "The Provo group released fifty white bicycles for free public use in Amsterdam, the first bike-sharing trial (most were taken within about a month).",
+          "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Mount_Ulia",
-            "title": "Mount Ulia"
+            "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
+            "title": "Bicycle-sharing system"
           }
         },
         {
           "level": 8,
-          "reached_on": "1976-05-17",
-          "event": "Roosevelt Island Tramway opened in New York City as a commuter transit link. The Swiss firm Von Roll supplied and erected it, and it became permanent.",
-          "confidence": "medium",
+          "reached_on": "1993-11-01",
+          "event": "Yamaha began selling the PAS power-assist bicycle in Kanagawa, Shizuoka and Hyogo prefectures, with national sales in April 1994.",
+          "confidence": "high",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Roosevelt_Island_Tramway",
-            "title": "Roosevelt Island Tramway"
+            "url": "http://global.yamaha-motor.com/stories/history/stories/0035.html",
+            "title": "Yamaha Motor history: PAS"
           }
         },
         {
           "level": 9,
-          "reached_on": "2014-05-30",
-          "event": "Mi Teleférico in La Paz opened Phase One (Doppelmayr, turnkey). It joins Medellín's Metrocable (Poma, 2004) and other cities as routine urban gondola transit from several suppliers.",
+          "reached_on": "2008",
+          "event": "Annual e-bike sales in China rose from 56,000 units in 1998 to over 21 million in 2008, from many manufacturers.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Mi_Telef%C3%A9rico",
-            "title": "Mi Teleférico"
+            "url": "https://en.wikipedia.org/wiki/Electric_bicycle",
+            "title": "Electric bicycle"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The pandemic saw public transit ridership plummet and accelerated the trend toward micromobility options like electric bicycles and scooters.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-642"
+        },
+        {
+          "year": 2024,
+          "statement": "Micromobility refers to compact personal transportation, like bicycles, skates, and scooters, and companies are making it easier for people to use these devices for greener daily commutes.",
+          "verdict": null,
+          "about": {
+            "title": "Micromobility",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-346"
+        }
+      ]
+    },
+    "tech:geoengineering-governance-regimes-efa7bd04-3c2e-477c-8766-458df0e433a3": {
+      "explainer": "geoengineering-governance-regimes",
+      "explainer_text": {
+        "headline": "Governance regimes aim to put a shared decision between one actor and a sky that all nations share.",
+        "caption": "The goal is to stop any one actor from altering global climate patterns alone, though comprehensive global rules do not exist yet."
+      }
+    },
+    "tech:low-carbon-cement-b3cd19f2-cafb-45b5-8576-a1d4dc420401": {
+      "level": 9,
+      "description": [
+        "Low-carbon cement cuts emissions by changing the ingredients or the way they are processed. Ordinary cement releases carbon dioxide when limestone breaks down under heat and when fuel burns. One recipe replaces part of the clinker, the kiln-made core of cement, with heated clay and ground limestone. Other routes use electrochemistry, or take calcium from silicate rocks instead of limestone.",
+        "The purpose is to make the binder that holds concrete together while releasing less of the gas that warms the climate."
       ]
     }
   }
