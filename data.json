@@ -2455,7 +2455,7 @@
       "canonical_title": "Digital Twin Water Networks",
       "canonical_summary": "Virtual water networks simulating real-time flow, pressure, and failures",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46",
@@ -4022,7 +4022,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:06:52.552Z",
+  "built_at": "2026-12-31T09:54:34.547Z",
   "implications": [
     {
       "id": "imp-001-idfm-navigo-90-80",
@@ -4259,7 +4259,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Record heat and drought demand predictive leak detection, source diversification and peak-demand management across Eau de Paris's aqueducts.",
-      "belief_delta": "Previously planned 50-degree heatwave readiness as a 2030s tail risk; summer 2026 ranking as the hottest since 1900 turns aqueduct leak detection and peak-demand management into immediate operational priorities.",
+      "belief_delta": "Summer 2026 ranking as the hottest since 1900 turns aqueduct leak detection and peak-demand management into immediate operational priorities.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4292,7 +4292,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Legislative uncertainty over rent control directly affects tenant affordability and municipal housing enforcement powers.",
-      "belief_delta": "Previously relied on rent control as a permanent baseline for tenant protection; the November 2026 legislative renewal deadline exposes Paris affordability policy to national parliamentary uncertainty.",
+      "belief_delta": "The November 2026 legislative renewal deadline exposes Paris affordability policy to national parliamentary uncertainty.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4309,7 +4309,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "The 2027-2032 plan shifts Paris from rapid lane rollout to junction safety, suburban continuity and active traffic enforcement.",
-      "belief_delta": "Previously focused cycling capital on rapid inner-city lane expansion; the 200M-euro Plan Velo 2027–2032 pivots toward junction safety, suburban continuity and active traffic enforcement.",
+      "belief_delta": "The 200M-euro Plan Velo 2027–2032 pivots toward junction safety, suburban continuity and active traffic enforcement.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -4326,7 +4326,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "SecNumCloud requirements push Paris's DSIN toward European sovereign cloud hosting and open-source stacks for sensitive citizen data.",
-      "belief_delta": "Previously treated SecNumCloud as guidance mainly for central ministries; tightened national procurement rules push Paris DSIN toward European sovereign cloud and open-source stacks for sensitive resident data.",
+      "belief_delta": "Tightened national procurement rules push Paris DSIN toward European sovereign cloud and open-source stacks for sensitive resident data.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4343,7 +4343,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "High turnout validates multi-billion-euro sanitation investments and builds momentum for expanding permanent river bathing sites.",
-      "belief_delta": "Previously regarded Seine swimming as a fragile Olympic legacy showcase; 267,000 summer 2026 bathers prove river bathing is now a mainstream urban cooling asset.",
+      "belief_delta": "More than 267,000 people swam at river and canal sites in Greater Paris in summer 2026, the second season.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4360,7 +4360,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "EU-level quantum legislation reinforces France's national PQC timeline and unlocks European co-funding for public-sector cryptographic upgrades.",
-      "belief_delta": "Previously assumed Paris would self-fund cryptographic upgrades out of tight municipal IT budgets; the proposed EU Quantum Act and Sovereign Tech Equity Fund open European co-financing channels.",
+      "belief_delta": "The proposed EU Quantum Act and Sovereign Tech Equity Fund open European co-financing channels.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -4377,7 +4377,7 @@
       ],
       "direction": "threat",
       "impact_summary": "France's negative sovereign outlook could make Paris's 9.4 billion euro debt more sensitive to borrowing costs when the City refinances it.",
-      "belief_delta": "Previously viewed Paris bond spreads as largely insulated by strong tax revenues; S&P moving France to a negative outlook may raise refinancing sensitivity on the City's 9.4B-euro debt.",
+      "belief_delta": "S&P moving France to a negative outlook may raise refinancing sensitivity on the City's 9.4B-euro debt.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4394,7 +4394,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Interoperable EUDI wallets can streamline resident verification for Mon Paris services, parking permits and housing applications.",
-      "belief_delta": "Previously expected Mon Paris identity upgrades to remain purely national; Paris Week 2026 momentum puts interoperable EUDI wallets on the near-term roadmap for permits and housing portals.",
+      "belief_delta": "Paris Week 2026 momentum puts interoperable EUDI wallets on the near-term roadmap for permits and housing portals.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -4411,7 +4411,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Paris must update IT procurement tenders and cryptographic inventories starting in 2027 to stay aligned with ANSSI-qualified products.",
-      "belief_delta": "Previously treated post-quantum cryptography as a post-2030 research horizon; ANSSI 2027–2028 qualification dates force Paris to rewrite cryptographic procurement tenders starting in 2027.",
+      "belief_delta": "ANSSI 2027–2028 qualification dates force Paris to rewrite cryptographic procurement tenders starting in 2027.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -4428,7 +4428,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "DMA interoperability and anti-lock-in rules give Paris stronger leverage to exit single-vendor cloud dependencies and run hybrid European stacks.",
-      "belief_delta": "Previously saw US hyperscaler switching costs as an immovable barrier for DSIN; EU DMA gatekeeper designations on AWS and Azure hand Paris enforceable interoperability leverage.",
+      "belief_delta": "EU DMA gatekeeper designations on AWS and Azure hand Paris enforceable interoperability leverage.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4446,7 +4446,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Committing 1.85 billion euros in capital spending while holding property tax steady leaves tight fiscal headroom if national transfers drop.",
-      "belief_delta": "Previously assumed rising debt and state cuts would force Paris to scale back social-housing capex; the 11.5B-euro 2027 budget preserves 1.85B in investment and nearly 700M for housing by holding property taxes flat and tightening headroom.",
+      "belief_delta": "The 11.5B-euro 2027 budget preserves 1.85B in investment and nearly 700M for housing by holding property taxes flat and tightening headroom.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4464,7 +4464,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "NIS2 transposition makes municipal leadership directly accountable for cyber resilience across IT, water utilities and urban operational technology.",
-      "belief_delta": "Previously treated municipal cyber hygiene as an IT-department function; Senate adoption of the Resilience Act transposing NIS2 makes municipal leadership directly liable across IT, Eau de Paris and urban OT.",
+      "belief_delta": "Senate adoption of the Resilience Act transposing NIS2 makes municipal leadership directly liable across IT, Eau de Paris and urban OT.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4526,7 +4526,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:france-paris",
-    "checked_at": "2026-12-30T23:06:52.501Z",
+    "checked_at": "2026-12-31T09:54:34.493Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4837,6 +4837,8 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots: 3 approved dMRV pilot projects.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
         "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
@@ -4913,6 +4915,9 @@
         "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
         "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
       ],
@@ -4977,6 +4982,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -5063,6 +5070,8 @@
         "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
       },
       "description": [
+        "It works in real use, and it is the standard choice in the United States.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A demand-responsive service takes trip requests, typically through a mobile app, and gives each rider a pickup time and a virtual stop. Routing software weighs requests, vehicle locations and traffic, then adjusts each vehicle's path as demand changes. People heading in similar directions share a vehicle.",
         "This kind of transit serves suburban, rural and off-peak travel, where scattered starting points and destinations would force awkward transfers between fixed routes."
       ],
@@ -5117,6 +5126,8 @@
         "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Barriers, Dependencies.",
         "Each autonomous bus or shuttle senses its surroundings with LiDAR, radar and cameras, and uses GPS to locate itself. AI software reads these signals and steers the vehicle along its route. It can run in a dedicated bus corridor or share the road with other traffic.",
         "The aim is to run service without a driver in each vehicle. That makes smaller shuttles, more frequent trips and longer operating hours easier to offer. Mixed traffic is the hard case, because the software must cope with road users who behave unpredictably."
       ],
@@ -5193,6 +5204,8 @@
         "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
       },
       "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The digital twin takes in data from sensors and network equipment to track traffic and the health of components. Its models capture both how the parts are connected and how they behave over time. Machine learning studies past data to predict failures and suggest better routes for traffic.",
         "Operators use it to try a proposed change in simulation before touching the real network, so a mistake there does not cause an outage. It also supports maintenance ahead of failures and automated repair of faults."
       ],
@@ -5319,6 +5332,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
         "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
@@ -5425,6 +5440,9 @@
         "caption": "Planners can explore how routines might shift before they commit significant resources."
       },
       "description": [
+        "A proof of concept works in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A behavioral digital twin takes in streams such as location traces, social media activity and transit use. Machine learning finds routines, preferences and social patterns in this data. The resulting virtual population is then run in a simulation to estimate how people respond when their surroundings or circumstances change.",
         "Planners and service designers use it to try a change to transit, public space or a cultural event on the model before committing resources. Unlike a static demographic profile, the twin changes as the behavior it copies changes."
       ],
@@ -5469,6 +5487,8 @@
         "caption": "This lowers waterlogging risk, and the captured water can recharge groundwater and irrigate crops."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Crossbars and similar shaping of the road steer rain off the surface toward ditches, retention ponds or old gravel pits beside it. There the water is held for later use or soaks into the soil and refills groundwater.",
         "Green roads are meant to reduce flooding and waterlogging while saving water for dry periods. Unlike a road that only drains water away, they can supply irrigation for nearby fields."
       ],
@@ -5535,6 +5555,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -5611,6 +5633,9 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
         "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
@@ -5907,6 +5932,8 @@
         "caption": "Teams can explore more design options and see their trade-offs before anything is built."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
         "Planners enter constraints and goals, such as density, sunlight hours, building heights, green space and walking distance to transit. Machine learning models trained on existing urban environments work with parametric rules and optimization algorithms to arrange roads, land uses and buildings. The system returns many candidate layouts that can be compared.",
         "Design teams use it to explore far more options than they could draw by hand, and to catch costly flaws before construction. Visualizing the trade-offs between layouts also gives residents something concrete to discuss."
       ],
@@ -5983,6 +6010,9 @@
         "caption": "Operators get measurable engagement, which helps them show community value beyond physical amenities."
       },
       "description": [
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "The platform brings an event calendar, interest groups and message channels into one app. Property managers post announcements, organize activities and collect feedback through it. Some versions use algorithms to suggest which residents might connect, and add game-like rewards to encourage them to take part.",
         "Its job is to reduce isolation in dense housing by giving neighbors a reason and a place to meet. Operators also get a measure of how many residents take part, beyond what physical amenities show."
       ],
@@ -6022,13 +6052,15 @@
       ]
     },
     "tech:grid-interactive-efficient-buildings-80eb2130-2010-4f7e-bcbf-f684e7236939": {
-      "level": 7,
+      "level": 8,
       "explainer": "grid-interactive-efficient-buildings",
       "explainer_text": {
         "headline": "A control platform decides when a building uses, stores or cuts electricity, based on what the grid signals.",
         "caption": "Consumption shifts to off-peak hours, which helps flatten the demand curve."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "A control platform coordinates heating and cooling, batteries, vehicle chargers, water heaters and other flexible loads. It receives price signals or automated demand response requests from the utility. In response, it might cool rooms ahead of a peak, discharge stored energy or delay charging until power is plentiful.",
         "These buildings help flatten demand peaks and absorb variable solar and wind power, whereas an ordinary building draws electricity whenever its occupants and equipment call for it. Owners can also offer this flexibility to the grid as a paid service."
       ],
@@ -6072,6 +6104,16 @@
             "url": "https://www.osti.gov/biblio/5841593",
             "title": "An experiment in real time pricing for control of electric thermal storage systems"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "1996-09-16",
+          "event": "Gulf Power signed an agreement to buy a two-way Advanced Energy Management system from Scientific-Atlanta, which was to install it so that home heating, cooling and water heating respond automatically to time-of-use and critical prices.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1372664/000119312507000742/dex101.htm",
+            "title": "Advanced Energy Management Agreement, dated September 16, 1996"
+          }
         }
       ],
       "forecasts": [
@@ -6105,6 +6147,8 @@
         "caption": "Food has less distance to travel and building greywater can help feed the plants, though high initial costs still slow adoption."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Hydroponic and aeroponic systems in building-integrated agriculture deliver water and nutrients to plant roots without soil. Sensors and tailored lighting control growing conditions. When linked to the building, the farm can use its waste heat, harvested rainwater and greywater.",
         "The aim is to grow crops such as leafy greens and herbs inside cities, with shorter transport and less water than conventional farming. Its limit is energy, since indoor vertical farming needs much of it to replace natural growing conditions."
       ],
@@ -6214,13 +6258,15 @@
       ]
     },
     "tech:construction-digital-twins-327e53a3-4a61-41c6-b637-9b1a4f444863": {
-      "level": 7,
+      "level": 8,
       "explainer": "construction-digital-twins",
       "explainer_text": {
         "headline": "A digital twin is a model of the building site that changes as the site does.",
         "caption": "Live data keeps the replica current, so when a delivery is late the team sees which later work moves and can replan."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A construction twin combines a three-dimensional model with live data from drones, site sensors, worker trackers, weather stations and schedule software. These feeds update the replica as work proceeds. Some twins also simulate structural loads, concrete curing and equipment movement, so a team can test a change before making it on site.",
         "Contractors, engineers, suppliers and safety managers use the twin as a shared view of the project. When a delivery slips or a concrete pour moves, it can work out which later tasks are affected, so the team can replan."
       ],
@@ -6274,6 +6320,16 @@
             "url": "https://dev.classmethod.jp/articles/aws-summit-online-2021-cus-37/",
             "title": "建設現場の遠隔管理をスマートに 〜建設現場のデジタルツインを実現〜 (CUS-37) #AWSSummit"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-06-08",
+          "event": "Komatsu released Smart Construction Dashboard, a commercial web application that combines design plans, drone surveys and machine data into an up-to-date 3D view of a construction site.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cesium.com/blog/2021/06/08/smart-construction-dashboard-now-available",
+            "title": "Smart Construction Dashboard Now Available"
+          }
         }
       ],
       "forecasts": [
@@ -6317,6 +6373,8 @@
         "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Green roofs, permeable pavements, rain gardens and constructed wetlands let a sponge city take in rain instead of sending it all to drains. Water soaks into these surfaces and plantings, which filter out pollutants. Some of it replenishes groundwater, and stored water can be released or reused later.",
         "The design eases flooding where hard surfaces would overwhelm ordinary drainage, and it keeps water available for dry periods. Its limit is capacity: an extreme storm can saturate the surfaces and stores."
       ],
@@ -6423,6 +6481,8 @@
         "caption": "With LED light and climate control, crops can grow all year inside the city, and recirculating the water keeps waste down."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
         "City farms use soil plots, rooftop gardens or indoor systems, including repurposed underground spaces. Vertical farms stack crops in layers, and hydroponics feeds the roots with nutrient-rich water instead of soil. Indoors, LED light and climate control allow growth all year, while recirculating the water reduces waste.",
         "Food grown close to the people who eat it can add to the local supply and travels a shorter distance. Urban farming complements rural agriculture and can also recycle city waste and support biodiversity."
       ],
@@ -6539,6 +6599,8 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 66.7% of global corporate market capitalization.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
         "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
@@ -6615,6 +6677,8 @@
         "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 13% of surveyed industrial organizations.",
+        "No record yet: Cost, Dependencies.",
         "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
         "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
       ],
@@ -6706,6 +6770,8 @@
     "tech:daytime-radiative-cooling-surfaces-e3bb0516-e758-5090-a53f-77d7eb965ffe": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A daytime radiative cooling surface first reflects most of the sunlight that hits it. It also gives off heat as infrared light at wavelengths that pass through the atmosphere into space. When this loss exceeds the absorbed sunlight, the surface drops below air temperature in full sun without using electricity.",
         "On buildings, the aim is to reduce the need for air conditioning, going further than cool roofs that only reflect more sunlight. The same effect works against the building in cold weather, where rejecting the sun's warmth raises the need for heating."
       ]
@@ -6718,6 +6784,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -6777,13 +6845,15 @@
       ]
     },
     "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
-      "level": 7,
+      "level": 8,
       "explainer": "digital-twin-water-networks",
       "explainer_text": {
         "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
         "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors in the pipe network measure flow, pressure and water quality and feed the readings into a hydraulic model. The model mirrors how the real network behaves and gives operators one view of the whole system. Unusual patterns, such as pressure swings that can precede a burst pipe, point to developing faults.",
         "Water utilities can use the twin to repair problems early instead of reacting after a failure. Operators can also try proposed changes on the model first and adjust pressure to reduce leaks and energy use."
       ],
@@ -6837,6 +6907,16 @@
             "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
             "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011",
+          "event": "Innovyze introduces IWLive, a commercial product for water distribution control rooms that runs hydraulic simulations fed by SCADA telemetry and warns operators of predicted network problems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.wateronline.com/doc/innovyze-launches-new-product-and-new-name-0001",
+            "title": "Innovyze Launches New Product And New Name At Asia Pacific Conference"
+          }
         }
       ],
       "forecasts": [
@@ -6870,6 +6950,8 @@
         "caption": "Excess water leaves through a drainage layer above a waterproof membrane that keeps the building dry."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 10% of flat roofs in Germany.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A green roof is built in layers. The waterproof membrane keeps water out of the building, and a drainage layer above it carries off the excess. On top, a growing medium supports plants chosen to thrive in rooftop conditions. The medium and plants take up rain, and the whole assembly insulates the roof.",
         "Unlike a conventional roof that absorbs heat and sheds rain, a planted one holds back runoff from city drains and helps cool its surroundings. It can also cut heating and cooling needs and give birds and insects a habitat."
       ],
@@ -6956,6 +7038,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -7042,6 +7126,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -7118,6 +7204,8 @@
         "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A participation platform puts planning documents online as interactive maps or 3D models, often built on geographic information systems. Residents explore a proposal, then respond through surveys, comments or discussion features. Planners receive these contributions as a documented record of community priorities. Some versions link to a digital twin of the city to show effects on traffic, sunlight or green space.",
         "These platforms let people take part at times and in formats that suit them, and help planners spot concerns early. Their built-in limit is the online channel itself: residents without digital access are left out, so the comments may not represent the whole community."
       ],
@@ -7182,6 +7270,8 @@
         "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Sensors on a machine record signals such as vibration, sound, temperature and pressure, and oil analysis can add more. Models learn from past failures, then search the incoming readings for subtle changes that signal wear. Some also identify the kind of fault and create a work order in the maintenance management system.",
         "A forecast lets crews repair equipment during planned downtime. The usual alternatives are to wait for a breakdown, or to replace parts on a fixed calendar while they still have useful life."
       ],
@@ -7276,6 +7366,9 @@
         "caption": "Early deployments show 15-30% energy reductions and improved occupant comfort."
       },
       "description": [
+        "A proof of concept works in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Wireless sensors in a retrofit kit measure temperature, occupancy and air quality. Computers on site and cloud software analyze the readings. Actuators on the heating, ventilation and lighting systems then change setpoints, match ventilation to demand and adjust equipment schedules.",
         "The kits are for cutting energy use and improving comfort in buildings that would be costly or wasteful to replace. They rely on standard, pre-tested control methods instead of custom engineering for each site. Better control changes how old equipment runs, but leaves the equipment itself in place."
       ],
@@ -7342,6 +7435,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
         "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
@@ -7488,6 +7583,8 @@
         "caption": "Sensors time the spray to heat events, and evaporative cooling can lower local temperatures by several degrees."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors in the irrigation network track temperature and soil moisture, and a controller combines these readings with weather data. It releases water through sprinklers, misters or drip lines, for example during a heat event. As water evaporates from pavement, soil or plants, it carries heat away.",
         "Cities use water this way to ease the urban heat island, their extra warmth compared with surrounding land, and to keep vegetation alive. The limit is water itself: the cooling depends on a steady supply of suitable quality."
       ],
@@ -7564,6 +7661,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -7640,6 +7739,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
         "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
@@ -7778,62 +7879,6 @@
         }
       ]
     },
-    "tech:climate-adaptation-infrastructure-84b77af2-4b66-489b-8798-24d770fd998f": {
-      "level": 6,
-      "explainer": "climate-adaptation-infrastructure",
-      "explainer_text": {
-        "headline": "Permeable concrete lets rain pass through the pavement instead of holding it on top.",
-        "caption": "It is one of the materials that help infrastructure cope with shifting rainfall and extreme weather."
-      },
-      "description": [
-        "Adaptive designs build in spare capacity and room for later change, so a system can cope with conditions that are hard to predict. Coastal defenses can be adjusted, and power grids draw on generators spread across many sites. Permeable concrete lets rain pass through pavement, while climate models and sensor networks inform the design and its upkeep.",
-        "The purpose is to protect cities, farming regions and energy systems from rising seas, water scarcity and extreme temperatures. Instead of relying on repairs after a disaster, it prepares structures for the damage in advance."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1990-11",
-          "event": "IPCC Response Strategies Working Group report formulates coastal adaptation options: protection with hard structures (sea walls, dikes), accommodation and retreat, and urges design for sea level rise.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://papers.risingsea.net/IPCC-1990-Strategies-for-Adaption-to-Sea-Level-Rise.html",
-            "title": "IPCC 1990 Strategies for Adaption to Sea Level Rise"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1998",
-          "event": "Boston's Deer Island Wastewater Treatment Plant completes its 1989-1998 redesign and construction, with key portions raised 1.9 feet to allow for sea level rise.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://eri.iu.edu/erit/case-studies/boston-raises-wastewater-facility-avoid-inundation.html",
-            "title": "Boston Raises Wastewater Facility to Avoid Inundation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
-        }
-      ]
-    },
     "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
       "level": 9,
       "explainer": "micromobility",
@@ -7842,8 +7887,10 @@
         "caption": "It typically stays below 25 km/h, serving urban trips and last-mile delivery with less demand for parking."
       },
       "description": [
-        "Micromobility vehicles carry one rider or a small load, often with an electric motor that drives or assists the wheels. They are privately owned or shared through fleets, with or without docking stations. Shared fleets use connected telematics to track their vehicles, and swappable batteries let an empty pack be exchanged for a charged one.",
-        "They replace short car trips and delivery vans, and connect riders to rail and bus lines. Their small size lets them move through crowded streets and take little parking space. The same light, slow design confines them mainly to short distances."
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "A micromobility vehicle carries one rider or a small load, often with an electric motor that drives or assists the wheels. People own these vehicles or share them through fleets, with or without docking stations. Shared fleets track them through connected telematics, and swappable batteries let an empty pack be exchanged for a charged one.",
+        "These vehicles can replace short car trips and delivery vans, and connect riders to rail and bus lines. Their small size lets them move through crowded streets and park in little space. The same light, low-speed design confines them mainly to short distances."
       ],
       "history": [
         {
@@ -7910,6 +7957,64 @@
         }
       ]
     },
+    "tech:climate-adaptation-infrastructure-84b77af2-4b66-489b-8798-24d770fd998f": {
+      "level": 6,
+      "explainer": "climate-adaptation-infrastructure",
+      "explainer_text": {
+        "headline": "Permeable concrete lets rain pass through the pavement instead of holding it on top.",
+        "caption": "It is one of the materials that help infrastructure cope with shifting rainfall and extreme weather."
+      },
+      "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
+        "Adaptive designs build in spare capacity and room for later change, so a system can cope with conditions that are hard to predict. Coastal defenses can be adjusted, and power grids draw on generators spread across many sites. Permeable concrete lets rain pass through pavement, while climate models and sensor networks inform the design and its upkeep.",
+        "The purpose is to protect cities, farming regions and energy systems from rising seas, water scarcity and extreme temperatures. Instead of relying on repairs after a disaster, it prepares structures for the damage in advance."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1990-11",
+          "event": "IPCC Response Strategies Working Group report formulates coastal adaptation options: protection with hard structures (sea walls, dikes), accommodation and retreat, and urges design for sea level rise.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://papers.risingsea.net/IPCC-1990-Strategies-for-Adaption-to-Sea-Level-Rise.html",
+            "title": "IPCC 1990 Strategies for Adaption to Sea Level Rise"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1998",
+          "event": "Boston's Deer Island Wastewater Treatment Plant completes its 1989-1998 redesign and construction, with key portions raised 1.9 feet to allow for sea level rise.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://eri.iu.edu/erit/case-studies/boston-raises-wastewater-facility-avoid-inundation.html",
+            "title": "Boston Raises Wastewater Facility to Avoid Inundation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
+          "verdict": null,
+          "about": {
+            "title": "Resilient Design",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
+        }
+      ]
+    },
     "tech:geoengineering-governance-regimes-efa7bd04-3c2e-477c-8766-458df0e433a3": {
       "explainer": "geoengineering-governance-regimes",
       "explainer_text": {
@@ -7920,9 +8025,43 @@
     "tech:low-carbon-cement-b3cd19f2-cafb-45b5-8576-a1d4dc420401": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Low-carbon cement cuts emissions by changing the ingredients or the way they are processed. Ordinary cement releases carbon dioxide when limestone breaks down under heat and when fuel burns. One recipe replaces part of the clinker, the kiln-made core of cement, with heated clay and ground limestone. Other routes use electrochemistry, or take calcium from silicate rocks instead of limestone.",
         "The purpose is to make the binder that holds concrete together while releasing less of the gas that warms the climate."
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "line": "Overnight stays per resident",
+    "since": 2019,
+    "share": false,
+    "maps": {
+      "netherlands-amsterdam": {
+        "from": 21.299,
+        "to": 23.755
+      },
+      "austria-vienna": {
+        "from": 9.275,
+        "to": 9.905
+      },
+      "france-paris": {
+        "from": 17.558,
+        "to": 20.304
+      },
+      "us-nyc": {
+        "from": 4.654,
+        "to": 4.438
+      },
+      "japan-tokyo": {
+        "from": 5.64,
+        "to": 7.579
+      },
+      "uae-dubai-city": {
+        "from": 9.568,
+        "to": 9.793
+      }
     }
   }
 }
