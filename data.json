@@ -5174,12 +5174,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
+          "reached_on": "2014-01-06",
+          "event": "Induct launched Navia, an electric driverless shuttle, in the United States and announced it as commercially available.",
+          "confidence": "high",
           "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
+            "url": "https://prnewswire.com/news-releases/induct-launches-navia-the-first-100-percent-electric-self-driving-shuttle-in-the-us-238980311.html",
+            "title": "Induct launches Navia, the first 100 percent electric self-driving shuttle in the US"
           }
         }
       ],
@@ -5950,12 +5950,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2011-02",
-          "event": "Yusuf, Georgakis and Nwagboso (Univ. of Wolverhampton) published an L-system plus genetic-algorithm method that generates and optimizes urban regeneration layouts (lot subdivision and building placement).",
-          "confidence": "medium",
+          "reached_on": "1999-06",
+          "event": "Richard Balling and colleagues at Brigham Young University used a genetic algorithm to generate and compare land-use and street-corridor plans for Provo, Utah, and published the work in the Journal of Urban Planning and Development.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.itcon.org/paper/2011/22",
-            "title": "Procedural lot generation for evolutionary urban layout optimization in urban regeneration decision support"
+            "url": "https://magazine.byu.edu/article/propagating-city-plans",
+            "title": "Propagating City Plans: A Genetic Approach to the Problems of Urban Growth"
           }
         },
         {
@@ -6365,232 +6365,6 @@
         }
       ]
     },
-    "tech:sponge-city-6a538679-f3d1-46ee-af55-c6c344401826": {
-      "level": 8,
-      "explainer": "sponge-city",
-      "explainer_text": {
-        "headline": "A sponge city soaks up rain where it lands, instead of sending it all straight to the drains.",
-        "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
-      },
-      "description": [
-        "It works in real use, but commercial use is at an early stage.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "Green roofs, permeable pavements, rain gardens and constructed wetlands let a sponge city take in rain instead of sending it all to drains. Water soaks into these surfaces and plantings, which filter out pollutants. Some of it replenishes groundwater, and stored water can be released or reused later.",
-        "The design eases flooding where hard surfaces would overwhelm ordinary drainage, and it keeps water available for dry periods. Its limit is capacity: an extreme storm can saturate the surfaces and stores."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1933",
-          "event": "Robert Horton published the infiltration principle: the ground surface divides rainfall between water that soaks in and water that takes another course.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hess.copernicus.org/articles/25/851/2021/hess-25-851-2021.html",
-            "title": "Beven (2021), review of Horton's 1933 infiltration paper, HESS 25, 851"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1990",
-          "event": "Prince George's County, Maryland began the Low Impact Development approach as an alternative to conventional stormwater practice, starting with bioretention.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Low-impact_development_(U.S._and_Canada)",
-            "title": "Low-impact development (U.S. and Canada)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995",
-          "event": "Washington State researchers ran soil column experiments showing that infiltration soils remove cadmium, copper, lead and zinc from highway runoff.",
-          "confidence": "high",
-          "source": {
-            "url": "https://rosap.ntl.bts.gov/view/dot/13434",
-            "title": "Assessment of Groundwater Pollution Potential Resulting From Stormwater Infiltration BMPs"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1995",
-          "event": "University of Guelph built four instrumented parking pavements, including porous pavers with infiltration cells, and tested them in the laboratory and in a parking lot.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.chijournal.org/R183-24",
-            "title": "Provision of Parking Lot Pavement for Surface Water Pollution Control Studies"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2002-12",
-          "event": "Seattle Public Utilities' 2nd Avenue SEA Street pilot (bioswales, trees and shrubs in place of curbs and gutters) was monitored in a real street: 99% cut in potential surface runoff, no runoff recorded since December 2002.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.fema.gov/node/452570",
-            "title": "2nd Avenue SEA Street, Seattle, Washington"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2015-04",
-          "event": "China selected the first 16 pilot sponge cities, which built and ran sponge measures in real urban areas under the finance, housing and water ministries.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2073-4441/9/9/594",
-            "title": "Sponge city program review (Water 2017, 9, 594)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-09",
-          "event": "Guyuan city signed a sponge city PPP agreement with a consortium led by Beijing Capital for a 44 km2 project; this is a commercial contract for sponge city construction.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.infrapppworld.com/update/beijing-capitals-first-sponge-city-ppp-project-signs-contract-and-breaks-ground",
-            "title": "Beijing Capital's first Sponge City PPP project signs contract and breaks ground"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, sensor networks, and nature-based solutions to manage stormwater and reduce flood risks in the face of climate change.",
-          "verdict": null,
-          "about": {
-            "title": "Water Resilience & Flood Management",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-371"
-        }
-      ]
-    },
-    "tech:urban-agriculture-f44ab1a1-c2c0-42ba-93d4-e3bbd4570bf4": {
-      "level": 8,
-      "explainer": "urban-agriculture",
-      "explainer_text": {
-        "headline": "Stacked indoor farms grow food without soil by circulating nutrient-rich water past the roots.",
-        "caption": "With LED light and climate control, crops can grow all year inside the city, and recirculating the water keeps waste down."
-      },
-      "description": [
-        "It works in real use.",
-        "No record yet: Cost, Barriers, Adoption, Dependencies.",
-        "City farms use soil plots, rooftop gardens or indoor systems, including repurposed underground spaces. Vertical farms stack crops in layers, and hydroponics feeds the roots with nutrient-rich water instead of soil. Indoors, LED light and climate control allow growth all year, while recirculating the water reduces waste.",
-        "Food grown close to the people who eat it can add to the local supply and travels a shorter distance. Urban farming complements rural agriculture and can also recycle city waste and support biodiversity."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1699",
-          "event": "John Woodward published water-culture experiments with spearmint, showing plants grow in water carrying dissolved matter.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hydroponics",
-            "title": "Hydroponics"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1860",
-          "event": "Julius von Sachs published experiments showing land plants take up nutrients from water solutions without soil. Sachs and Knop's soilless culture work ran 1859–1875.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hydroponics",
-            "title": "Hydroponics"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1929",
-          "event": "William Gericke at UC Berkeley grew crop plants, including 25 ft tomato vines, in mineral nutrient solution tanks and proposed solution culture for crop production (Aquiculture, American Journal of Botany, Dec 1929).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hydroponics",
-            "title": "Hydroponics"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1977",
-          "event": "A government-funded rooftop agriculture demonstration in Montreal (St. Louis Sud) compared 36 hydroponic and 36 soil-grown tomato plants in rooftop cold frames. The hydroponic plants gave about a third more fruit.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.motherearthnews.com/organic-gardening/homegrown-hydroponics-zmaz77mazbon/",
-            "title": "Homegrown Hydroponics"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007-05-04",
-          "event": "New York Sun Works opened the Science Barge, a full urban hydroponic greenhouse prototype on a barge, to the public at Pier 84 in New York City (built 2006 in Red Hook, Brooklyn).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Science_Barge",
-            "title": "Science Barge"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009-09",
-          "event": "Valcent's VertiCrop pilot vertical hydroponic system was launched at Paignton Zoo Environmental Park, growing lettuce and feed in real operation (about 100 sq m).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Vertical_farming",
-            "title": "Vertical farming"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2011-06",
-          "event": "Gotham Greens' rooftop hydroponic greenhouse in Greenpoint, Brooklyn began delivering its first harvest to NYC retailers including Whole Foods, Eataly and FreshDirect.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://eponline.com/articles/2011/06/29/nations-first-commercial-urban-hydroponic-greenhouse-opens.aspx",
-            "title": "Nation's First Commercial Urban Hydroponic Greenhouse Opens"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "Vertical agriculture becomes mainstream around 2025",
-          "verdict": null,
-          "about": {
-            "title": "Vertical farming",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-037"
-        },
-        {
-          "year": 2012,
-          "statement": "Vertical farming becomes mainstream around 2026",
-          "verdict": "miss",
-          "about": {
-            "title": "Vertical farming",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2012-089"
-        },
-        {
-          "year": 2014,
-          "statement": "Products and services using Vertical farming are generally available around 2027",
-          "verdict": null,
-          "about": {
-            "title": "Vertical farming",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-042"
-        }
-      ]
-    },
     "tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85": {
       "level": 8,
       "explainer": "carbon-accounting-platforms",
@@ -6774,6 +6548,48 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A daytime radiative cooling surface first reflects most of the sunlight that hits it. It also gives off heat as infrared light at wavelengths that pass through the atmosphere into space. When this loss exceeds the absorbed sunlight, the surface drops below air temperature in full sun without using electricity.",
         "On buildings, the aim is to reduce the need for air conditioning, going further than cool roofs that only reflect more sunlight. The same effect works against the building in cold weather, where rejecting the sun's warmth raises the need for heating."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2014-11-26",
+          "event": "Stanford engineers reported a prototype multilayer mirror coating that stayed cooler than the surrounding air in daytime sunlight.",
+          "confidence": "high",
+          "source": {
+            "url": "https://engineering.stanford.edu/news/stanford-engineers-invent-high-tech-mirror-beam-heat-away-buildings-space",
+            "title": "Stanford engineers invent high-tech mirror to beam heat away from buildings into space"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2015-05-28",
+          "event": "University of Technology Sydney researchers reported a polymer and silver roof surface that stayed below air temperature in summer sun on top of a university building.",
+          "confidence": "high",
+          "source": {
+            "url": "https://phys.org/news/2015-05-super-cool-roof-solution-hot.amp",
+            "title": "A super cool roof solution to being hot in the city"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019",
+          "event": "SkyCool Systems' rooftop panels ran on the refrigeration system of a Grocery Outlet store in Stockton, California, cutting its energy use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
+            "title": "This California company wants to make modern AC obsolete"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2019-06-11",
+          "event": "At its Japan launch event, Radi-Cool said it had already started selling its radiative cooling products in Singapore, Malaysia and China.",
+          "confidence": "high",
+          "source": {
+            "url": "https://car.watch.impress.co.jp/docs/news/1189798.html",
+            "title": "ラディ クール ジャパン、クルマへの応用も可能な「Radi-Cool放射冷却技術」発表会"
+          }
+        }
       ]
     },
     "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
@@ -7463,12 +7279,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -7767,12 +7583,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -7879,6 +7695,232 @@
         }
       ]
     },
+    "tech:sponge-city-6a538679-f3d1-46ee-af55-c6c344401826": {
+      "level": 8,
+      "explainer": "sponge-city",
+      "explainer_text": {
+        "headline": "A sponge city soaks up rain where it lands, instead of sending it all straight to the drains.",
+        "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
+      },
+      "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Green roofs, permeable pavements, rain gardens and constructed wetlands let a sponge city take in rain instead of sending it all to drains. Water soaks into these surfaces and plantings, which filter out pollutants. Some of it replenishes groundwater, and stored water can be released or reused later.",
+        "The design eases flooding where hard surfaces would overwhelm ordinary drainage, and it keeps water available for dry periods. Its limit is capacity: an extreme storm can saturate the surfaces and stores."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1933",
+          "event": "Robert Horton published the infiltration principle: the ground surface divides rainfall between water that soaks in and water that takes another course.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hess.copernicus.org/articles/25/851/2021/hess-25-851-2021.html",
+            "title": "Beven (2021), review of Horton's 1933 infiltration paper, HESS 25, 851"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1990",
+          "event": "Prince George's County, Maryland began the Low Impact Development approach as an alternative to conventional stormwater practice, starting with bioretention.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Low-impact_development_(U.S._and_Canada)",
+            "title": "Low-impact development (U.S. and Canada)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995",
+          "event": "Washington State researchers ran soil column experiments showing that infiltration soils remove cadmium, copper, lead and zinc from highway runoff.",
+          "confidence": "high",
+          "source": {
+            "url": "https://rosap.ntl.bts.gov/view/dot/13434",
+            "title": "Assessment of Groundwater Pollution Potential Resulting From Stormwater Infiltration BMPs"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1995",
+          "event": "University of Guelph built four instrumented parking pavements, including porous pavers with infiltration cells, and tested them in the laboratory and in a parking lot.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.chijournal.org/R183-24",
+            "title": "Provision of Parking Lot Pavement for Surface Water Pollution Control Studies"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2002-12",
+          "event": "Seattle Public Utilities' 2nd Avenue SEA Street pilot (bioswales, trees and shrubs in place of curbs and gutters) was monitored in a real street: 99% cut in potential surface runoff, no runoff recorded since December 2002.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.fema.gov/node/452570",
+            "title": "2nd Avenue SEA Street, Seattle, Washington"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015-04",
+          "event": "China selected the first 16 pilot sponge cities, which built and ran sponge measures in real urban areas under the finance, housing and water ministries.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2073-4441/9/9/594",
+            "title": "Sponge city program review (Water 2017, 9, 594)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-09",
+          "event": "Guyuan city signed a sponge city PPP agreement with a consortium led by Beijing Capital for a 44 km2 project; this is a commercial contract for sponge city construction.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.infrapppworld.com/update/beijing-capitals-first-sponge-city-ppp-project-signs-contract-and-breaks-ground",
+            "title": "Beijing Capital's first Sponge City PPP project signs contract and breaks ground"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "verdict": null,
+          "about": {
+            "title": "Cooling & Green Infrastructure",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+        },
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, sensor networks, and nature-based solutions to manage stormwater and reduce flood risks in the face of climate change.",
+          "verdict": null,
+          "about": {
+            "title": "Water Resilience & Flood Management",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-371"
+        }
+      ]
+    },
+    "tech:urban-agriculture-f44ab1a1-c2c0-42ba-93d4-e3bbd4570bf4": {
+      "level": 8,
+      "explainer": "urban-agriculture",
+      "explainer_text": {
+        "headline": "Stacked indoor farms grow food without soil by circulating nutrient-rich water past the roots.",
+        "caption": "With LED light and climate control, crops can grow all year inside the city, and recirculating the water keeps waste down."
+      },
+      "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
+        "Hydroponic and aeroponic systems in building-integrated agriculture deliver water and nutrients to plant roots without soil. Sensors and tailored lighting control growing conditions. When linked to the building, the farm can use its waste heat, harvested rainwater and greywater.",
+        "The aim is to grow crops such as leafy greens and herbs inside cities, with shorter transport and less water than conventional farming. Its limit is energy, since indoor vertical farming needs much of it to replace natural growing conditions."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1964",
+          "event": "Engineer Othmar Ruthner showed a 41 m greenhouse tower at the Vienna International Garden Show (WIG 64). It presented the principle of vertical gardening as a way to do agriculture in the city.",
+          "confidence": "low",
+          "source": {
+            "url": "https://wien.orf.at/v2/news/stories/2640893/",
+            "title": "WIG 64: Der Start in die Modernität"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1999",
+          "event": "Dickson Despommier and 105 Columbia graduate students formulated the multi-storey vertical farm building concept for urban food production.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.climate.columbia.edu/2011/10/13/vertical-farms-from-vision-to-reality/",
+            "title": "Vertical Farms: From Vision to Reality"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2006",
+          "event": "A 120 m2 low-energy hydroponic greenhouse was built on a barge in the Hudson River Estuary as a test platform for rooftop, building-integrated greenhouses, with staged passive, active and evaporative cooling. Caplow and Nelkin reported it in 2007.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aivc.org/resource/building-integrated-greenhouse-systems-low-energy-cooling",
+            "title": "Building-integrated greenhouse systems for low energy cooling"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2007-11-23",
+          "event": "Pasona Inc. ran an underground farm (Pasona O2) in the basement of the Otemachi Nomura Building, Tokyo, growing rice and vegetables under computer-controlled light and temperature as a job-training project; the harvest went to the company cafeteria.",
+          "confidence": "low",
+          "source": {
+            "url": "https://makezine.com/article/science/energy/underground-farm-in-japan",
+            "title": "Underground farm in Japanese office building"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2010-12-06",
+          "event": "NY Sun Works and parent volunteers opened a recirculating hydroponic greenhouse with solar panels and composting on the roof of the Manhattan School for Children (PS 333), New York. The school ran it for science lessons and to grow produce for its cafeteria.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.dnainfo.com/new-york/20101206/upper-west-side/rooftop-greenhouse-at-upper-west-side-school-will-provide-cafeteria-food-science-lessons",
+            "title": "Rooftop Greenhouse at Upper West Side School Will Provide Cafeteria Food, Science Lessons"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011",
+          "event": "Lufa Farms opened a commercial rooftop greenhouse in Montreal (Ahuntsic) and began delivering weekly baskets of its own produce to paying customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://phys.org/news/2011-04-huge-rooftop-greenhouse-montreal-local.amp",
+            "title": null
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Many countries lack the land mass or infrastructure to produce high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Indoor Plant Factories",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-242"
+        },
+        {
+          "year": 2021,
+          "statement": "Many countries lack the land mass or infrastructure to grow high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Indoor Plant Factories",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-486"
+        },
+        {
+          "year": 2022,
+          "statement": "New technologies allow growers to produce plants and insects using alternative techniques, which include aquaponics, hydroponics, and vertical farming.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Indoor Farms",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-514"
+        },
+        {
+          "year": 2023,
+          "statement": "New technologies allow growers to produce plants and insects using alternative techniques, which include aquaponics, hydroponics, and vertical farming.",
+          "verdict": "faded",
+          "about": {
+            "title": "Indoor Farms",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-057"
+        }
+      ]
+    },
     "tech:micromobility-29dda8e2-53c0-4b29-a21e-0e62d9add147": {
       "level": 9,
       "explainer": "micromobility",
@@ -7957,6 +7999,13 @@
         }
       ]
     },
+    "tech:geoengineering-governance-regimes-efa7bd04-3c2e-477c-8766-458df0e433a3": {
+      "explainer": "geoengineering-governance-regimes",
+      "explainer_text": {
+        "headline": "Governance regimes aim to put a shared decision between one actor and a sky that all nations share.",
+        "caption": "The goal is to stop any one actor from altering global climate patterns alone, though comprehensive global rules do not exist yet."
+      }
+    },
     "tech:climate-adaptation-infrastructure-84b77af2-4b66-489b-8798-24d770fd998f": {
       "level": 6,
       "explainer": "climate-adaptation-infrastructure",
@@ -8015,13 +8064,6 @@
         }
       ]
     },
-    "tech:geoengineering-governance-regimes-efa7bd04-3c2e-477c-8766-458df0e433a3": {
-      "explainer": "geoengineering-governance-regimes",
-      "explainer_text": {
-        "headline": "Governance regimes aim to put a shared decision between one actor and a sky that all nations share.",
-        "caption": "The goal is to stop any one actor from altering global climate patterns alone, though comprehensive global rules do not exist yet."
-      }
-    },
     "tech:low-carbon-cement-b3cd19f2-cafb-45b5-8576-a1d4dc420401": {
       "level": 9,
       "description": [
@@ -8029,11 +8071,53 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Low-carbon cement cuts emissions by changing the ingredients or the way they are processed. Ordinary cement releases carbon dioxide when limestone breaks down under heat and when fuel burns. One recipe replaces part of the clinker, the kiln-made core of cement, with heated clay and ground limestone. Other routes use electrochemistry, or take calcium from silicate rocks instead of limestone.",
         "The purpose is to make the binder that holds concrete together while releasing less of the gas that warms the climate."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1984-06-25",
+          "event": "A French patent filing described heating clay with limestone at 700 to 900 °C to make a hydraulic binder, and reported mortar strength tests of a blend with 20% conventional clinker.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4737191A/en",
+            "title": "US4737191A: process for the production of hydraulic binders"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2011-02",
+          "event": "Lafarge ran a first industrial feasibility trial of Aether, a lower-carbon cement clinker, in one of its kilns and produced about 5,000 tonnes.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.globalcement.com/magazine/articles/782-lafarge-project-aetherr-a-new-avenue-for-cement-co2-mitigation",
+            "title": "Lafarge project Aether: A new avenue for cement CO2 mitigation"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2014",
+          "event": "Wagners laid heavy-duty aircraft pavements at Wellcamp airport in Australia with its geopolymer Earth Friendly Concrete, which contains no Portland cement. The airport opened in November 2014.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.wagner.com.au/?p=663",
+            "title": "Client Wagners and Wagner Corporation"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2020-02-14",
+          "event": "Cementos Argos began making and distributing its lower-carbon cement in Colombia, using a new line for thermally activated clay at its Rio Claro plant.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.larepublica.co/empresas/con-una-inversion-superior-a-los-us-78-millones-argos-empieza-a-producir-cemento-verde-2964894",
+            "title": "Con una inversión superior a los US$78 millones, Argos empieza a producir cemento verde"
+          }
+        }
       ]
     }
   },
   "compare_finding": {
-    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "text": "New York has 4.6% fewer overnight stays per resident than in 2019, Tokyo 34% more.",
     "line": "Overnight stays per resident",
     "since": 2019,
     "share": false,
